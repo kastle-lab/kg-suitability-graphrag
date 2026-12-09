@@ -1,0 +1,2 @@
+task,n_records,TP_correct_rejection,FP_false_rejection,TN_correct_acceptance,FN_false_acceptance,Rejection_Precision,Rejection_Recall,Rejection_F1,Answerable_Specificity,False_Rejection_Rate,False_Acceptance_Rate
+no_kg_vs_answerable,10080,1453,433,6767,1427,0.7704,0.5045,0.6097,0.9399,0.0601,0.4955

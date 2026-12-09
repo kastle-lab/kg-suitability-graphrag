@@ -17,5 +17,5 @@ This directory contains JSON assets used to fill KG selection prompt templates w
 * `3bridge_kwg_currkg_core_scholar.json` — Prompt asset examples for bridging the KnowWhereGraph, Curriculum KG, and rich Core Scholar schemas.
 * `3bridge_kwg_enslaved_core_scholar.json` — Prompt asset examples for bridging the KnowWhereGraph, Enslaved, and rich Core Scholar schemas.
 * `3bridge_kwg_gmo_core_scholar.json` — Prompt asset examples for bridging the KnowWhereGraph, Geolink Modular Ontology, and rich Core Scholar schemas.
-* `default.json` — Generic fallback SPARQL prompt asset.
+* `default.json` — Generic fallback KG-selection prompt asset.
 * `README.md` — Readme file for this directory.

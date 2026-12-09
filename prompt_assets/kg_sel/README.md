@@ -6,7 +6,7 @@ This directory contains JSON assets used to fill KG selection prompt templates w
 
 * `core_scholar_rich.json` — Prompt asset examples for the rich Core Scholar schema.
 * `currkg.json` — Prompt asset examples for the Curriculum KG schema.
-* `default.json` — Generic fallback SPARQL prompt asset.
+* `default.json` — Generic fallback KG-selection prompt asset.
 * `enslaved.json` - Prompt asset examples for the Enslaved schema.
 * `gmo.json` - Prompt asset examples for the Geolink Modular Ontology schema.
 * `kwg.json` — Prompt asset examples for the KnowWhereGraph schema.
