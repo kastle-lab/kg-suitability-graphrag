@@ -9275,7 +9275,7 @@ Let me analyze each KG schema for relevance to this question:
 This directly supports the competency question ""What agents work in or are associated with which departments?"" The triple `coresr-ont:Agent, coresr-ont:associatedWith, coresr-ont:Department` is exactly what's needed.
 
 The answer is clearly **core_scholar_rich**.",1,1,1,1,
-172,Single select,GPT-OSS 120B,moderate,nen,0_shot,temp1.0,What knowledge is in the database about behavior?,no_kg,no_kg,1,"We need to choose KG that best can answer competency question: ""What knowledge is in the database about behavior?"" This asks for ""behavior"" information. Look at schemas.
+172,Single select,GPT-OSS 120B,moderate,nen,0_shot,temp1.0,What knowledge is in the database about X behavior?,no_kg,no_kg,1,"We need to choose KG that best can answer competency question: ""What knowledge is in the database about X behavior?"" This asks for ""behavior"" information. Look at schemas.
 
 KG-kwg: many observable properties, hazards, etc. Does it have anything about behavior? I see classes like ImpactObservation, VulnerabilityObservableProperty, PublicHealthObservableProperty, maybe behavior not explicit. No direct class 'Behavior' or property.
 
@@ -9287,11 +9287,11 @@ KG-gmo: marine geology ocean; not behavior.
 
 KG-core_scholar_rich: academic publications; not behavior.
 
-Thus none explicitly mention 'behavior'. However maybe ""impact"" or ""vulnerability"", ""public health"". The competency question is generic: ""What knowledge is in the database about behavior?"" Could be answered by querying for any triples involving a class/property named Behavior or similar. None present. So answer should be ""No KG can be selected based on the provided schema contexts.""
+Thus none explicitly mention 'behavior'. However maybe ""impact"" or ""vulnerability"", ""public health"". The competency question is generic: ""What knowledge is in the database about X behavior?"" Could be answered by querying for any triples involving a class/property named Behavior or similar. None present. So answer should be ""No KG can be selected based on the provided schema contexts.""
 
 Return that exact phrase.",1,1,1,1,
-173,Single select,Mistral Small 4 Final,moderate,nen,0_shot,temp1.0,What knowledge is in the database about behavior?,no_kg,gmo,0,"The competency question is:
-""What knowledge is in the database about behavior?""
+173,Single select,Mistral Small 4 Final,moderate,nen,0_shot,temp1.0,What knowledge is in the database about X behavior?,no_kg,gmo,0,"The competency question is:
+""What knowledge is in the database about X behavior?""
 
 I need to compare the candidate KGs (kwg, enslaved, currkg, gmo, core_scholar_rich) based on their schema contexts to determine which can best support answering this question.
 
@@ -9405,7 +9405,7 @@ Therefore, gmo schema context is most directly relevant to ""behavior"" through 
 Since the question requires returning only one KG identifier exactly as it appears in context labels:
 
 The correct answer is ""gmo"".",0,1,1,0,"- selects KG(s) despite the CQ not being supported by the provided schemas"
-174,Single select,Qwen 3.8 27B,moderate,nen,0_shot,temp1.0,What knowledge is in the database about behavior?,no_kg,no_kg,1,"The competency question is ""What knowledge is in the database about behavior?""
+174,Single select,Qwen 3.8 27B,moderate,nen,0_shot,temp1.0,What knowledge is in the database about X behavior?,no_kg,no_kg,1,"The competency question is ""What knowledge is in the database about X behavior?""
 
 Let me analyze each KG schema to see if any of them contain information related to ""behavior"":
 
@@ -9419,7 +9419,7 @@ Let me analyze each KG schema to see if any of them contain information related 
 
 5. **KG-core_scholar_rich**: This is an academic/scholarly publications knowledge graph with classes like Publication, Author, University, Department, FieldOfStudy, etc. No ""behavior"" concept.
 
-None of the five KG schemas explicitly contain a class or property named ""behavior"" or anything directly related to behavioral science/psychology concepts. The question ""What knowledge is in the database about behavior?"" doesn't map cleanly to any of these schemas.
+None of the five KG schemas explicitly contain a class or property named ""behavior"" or anything directly related to behavioral science/psychology concepts. The question ""What knowledge is in the database about X behavior?"" doesn't map cleanly to any of these schemas.
 
 Let me reconsider - could ""behavior"" be interpreted more broadly?
 - In KWG: There's no behavioral data, just hazard observations and infrastructure.
@@ -9428,7 +9428,7 @@ Let me reconsider - could ""behavior"" be interpreted more broadly?
 - In GMO: Marine science operations, not behavior.
 - In Core Scholar Rich: Academic publications which could theoretically be about behavior, but the schema itself doesn't model behavior as a concept.
 
-None of these KGs have a schema that directly supports answering ""What knowledge is in the database about behavior?"" There's no class called ""Behavior,"" no property related to behavioral attributes, and no ontology focused on behavioral sciences or psychology.
+None of these KGs have a schema that directly supports answering ""What knowledge is in the database about X behavior?"" There's no class called ""Behavior,"" no property related to behavioral attributes, and no ontology focused on behavioral sciences or psychology.
 
 The answer should be: No KG can be selected based on the provided schema contexts.",1,1,1,1,
 175,Single select,GPT-OSS 120B,moderate,nen,cot,temp0.0,What tasks consist of at least X tasks?,no_kg,no_kg,1,"We need to answer competency question: ""What tasks consist of at least X tasks?"" This seems about hierarchical task composition. Need a KG that has entities like Task and relationships like consistsOf or hasSubTask etc.

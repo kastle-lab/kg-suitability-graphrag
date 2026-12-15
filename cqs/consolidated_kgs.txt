@@ -8,7 +8,7 @@ What set of agents are required to complete primary goal y?
 Which tasks directly follow task x?
 Which tasks directly precede task x?
 What archetype does agent A fulfill?
-What knowledge is in the database about behavior?
+What knowledge is in the database about X behavior?
 Which agent can perform task z?
 What agents are required to complete task x?
 What goals can be achieved from task X?
