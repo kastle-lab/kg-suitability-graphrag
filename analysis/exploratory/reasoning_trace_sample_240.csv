@@ -274,7 +274,7 @@ The combination of `enslaved` + `kwg` would be needed:
 - `kwg` for demographic details (census observations) and hazard damage details (impact observations) within matching temporal ranges
 
 No single KG covers all aspects. The minimal combination is `enslaved, kwg`.",1,1,1,1,
-7,Multi select,GPT-OSS 120B,2-bridge,axiom,cot,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","currkg, gmo",1,"We need to select KG(s) that can answer competency question:
+7,Multi select,GPT-OSS 120B,2-bridge,axiom,rop,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","currkg, gmo",1,"We need to select KG(s) that can answer competency question:
 
 ""Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?""
 
@@ -287,7 +287,7 @@ Also there is ""gbo""? Not provided in context. Only kg-gmo, kwg, enslaved, curr
 Check if any other KG includes oceanographic data: maybe kwg is about hazards, not cruises. Not relevant. Enslaved is about slavery records. core_scholar_rich is scholarly publications. So the best combination is gmo (oceanographic) and currkg (curriculum). The question asks ""Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?"" So need both.
 
 Thus answer: gmo, currkg.",1,1,1,1,- currkg was chosen almost immediately while gmo took a bit longer and more reasoning effort to deduce
-8,Multi select,Mistral Small 4 Final,2-bridge,axiom,cot,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","currkg, gmo",1,"The competency question asks for ""curriculum paths"" that connect learner personas to media resources about various entities in oceanographic KGs, including cruises, vessels, samples, datasets, people, organizations, places, and time periods.
+8,Multi select,Mistral Small 4 Final,2-bridge,axiom,rop,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","currkg, gmo",1,"The competency question asks for ""curriculum paths"" that connect learner personas to media resources about various entities in oceanographic KGs, including cruises, vessels, samples, datasets, people, organizations, places, and time periods.
 
 Let me break this down:
 
@@ -367,7 +367,7 @@ Let me verify the exact identifiers:
 Yes, these match the requirements.
 
 So the answer is currkg, gmo.",1,1,1,1,"- does a lot of re-verification of the chosen kgs, with the conclusion strengthed each time"
-9,Multi select,Qwen 3.8 27B,2-bridge,axiom,cot,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","currkg, gmo",1,"The competency question asks: ""Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?""
+9,Multi select,Qwen 3.8 27B,2-bridge,axiom,rop,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","currkg, gmo",1,"The competency question asks: ""Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?""
 
 Let me break down what's needed:
 
@@ -438,7 +438,7 @@ Let me verify:
 The connection would be through Topic in currkg (coversTopic) linking to the oceanographic concepts in gmo. The CQ asks which curriculum paths connect personas to media about these oceanographic topics.
 
 So the answer is: gmo, currkg",1,1,1,1,- identifies needs before selecting schema-related elements that are relevant; does a re-verification step after making decision
-10,Multi select,GPT-OSS 120B,2-bridge,axiom,cot,temp1.0,"Which organizations or people participated in cruises that collected samples in hazard-affected regions, and what hazard details, damage observations, or climate attributes are linked to those regions?","gmo, kwg","gmo, kwg",1,"We need to select KG(s) that can answer the competency question:
+10,Multi select,GPT-OSS 120B,2-bridge,axiom,rop,temp1.0,"Which organizations or people participated in cruises that collected samples in hazard-affected regions, and what hazard details, damage observations, or climate attributes are linked to those regions?","gmo, kwg","gmo, kwg",1,"We need to select KG(s) that can answer the competency question:
 
 ""Which organizations or people participated in cruises that collected samples in hazard-affected regions, and what hazard details, damage observations, or climate attributes are linked to those regions?""
 
@@ -458,7 +458,7 @@ Thus minimal combination = kwg + gmo.
 Check if any other KG needed? No need for enslaved or core scholar etc.
 
 Therefore answer: ""kwg, gmo"".",,,,,
-11,Multi select,Mistral Small 4 Final,2-bridge,axiom,cot,temp1.0,"Which organizations or people participated in cruises that collected samples in hazard-affected regions, and what hazard details, damage observations, or climate attributes are linked to those regions?","gmo, kwg","gmo, kwg",1,"I need to analyze this competency question step by step according to the guidelines:
+11,Multi select,Mistral Small 4 Final,2-bridge,axiom,rop,temp1.0,"Which organizations or people participated in cruises that collected samples in hazard-affected regions, and what hazard details, damage observations, or climate attributes are linked to those regions?","gmo, kwg","gmo, kwg",1,"I need to analyze this competency question step by step according to the guidelines:
 
 1. The CQ asks:
    - Which organizations or people participated in cruises that collected samples in hazard-affected regions?
@@ -647,7 +647,7 @@ core_scholar_rich's schema is about publications, authors, universities, departm
 enslaved's schema is about historical records related to enslaved people - has Agent/Organization concepts but they're for a different domain entirely, and no cruise/vessel/sample/hazard concepts.
 
 So the only viable candidates are kwg and gmo, and I need both to cover all aspects of the competency question.",1,1,1,1,"- re-verifies the chosen KGs before concluding"
-12,Multi select,Qwen 3.8 27B,2-bridge,axiom,cot,temp1.0,"Which organizations or people participated in cruises that collected samples in hazard-affected regions, and what hazard details, damage observations, or climate attributes are linked to those regions?","gmo, kwg","gmo, kwg",1,"The competency question asks: ""Which organizations or people participated in cruises that collected samples in hazard-affected regions, and what hazard details, damage observations, or climate attributes are linked to those regions?""
+12,Multi select,Qwen 3.8 27B,2-bridge,axiom,rop,temp1.0,"Which organizations or people participated in cruises that collected samples in hazard-affected regions, and what hazard details, damage observations, or climate attributes are linked to those regions?","gmo, kwg","gmo, kwg",1,"The competency question asks: ""Which organizations or people participated in cruises that collected samples in hazard-affected regions, and what hazard details, damage observations, or climate attributes are linked to those regions?""
 
 Let me break down the requirements:
 1. **Organizations or people** who participated in cruises → need cruise participants (agents)
@@ -1335,7 +1335,7 @@ Let me verify the identifiers from the context labels:
 - ""KG-gmo schema context"" → identifier is ""gmo""
 
 So my answer is: currkg,gmo",1,1,1,0,
-19,Multi select,GPT-OSS 120B,2-bridge,nen-axiom,cot,temp0.0,"Which cruises involved people or organizations that also appear in scholarly publications by publication type, field of study, or date?","core_scholar_rich, gmo","core_scholar_rich, gmo",1,"We need to answer competency question:
+19,Multi select,GPT-OSS 120B,2-bridge,nen-axiom,rop,temp0.0,"Which cruises involved people or organizations that also appear in scholarly publications by publication type, field of study, or date?","core_scholar_rich, gmo","core_scholar_rich, gmo",1,"We need to answer competency question:
 
 ""Which cruises involved people or organizations that also appear in scholarly publications by publication type, field of study, or date?""
 
@@ -1356,8 +1356,8 @@ Thus answer: gmo, core_scholar_rich
 Check identifier names exactly as they appear: In context list, KG-gmo schema context label is ""KG-gmo"". The other is ""KG-core_scholar_rich"". So output should be ""gmo, core_scholar_rich""? Wait the example answer used ""gmo, core_scholar_rich"" (without KG- prefix). In reasoning example they said select gmo, and core_scholar_rich. So identifiers are ""gmo"" and ""core_scholar_rich"". Use exactly those.
 
 Thus final answer: gmo, core_scholar_rich",1,1,1,1,
-20,Multi select,Mistral Small 4 Final,2-bridge,nen-axiom,cot,temp0.0,"Which cruises involved people or organizations that also appear in scholarly publications by publication type, field of study, or date?","core_scholar_rich, gmo",no_kg,0,,,,,,"- no thinking trace"
-21,Multi select,Qwen 3.8 27B,2-bridge,nen-axiom,cot,temp0.0,"Which cruises involved people or organizations that also appear in scholarly publications by publication type, field of study, or date?","core_scholar_rich, gmo","core_scholar_rich, gmo",1,"The competency question asks: ""Which cruises involved people or organizations that also appear in scholarly publications by publication type, field of study, or date?""
+20,Multi select,Mistral Small 4 Final,2-bridge,nen-axiom,rop,temp0.0,"Which cruises involved people or organizations that also appear in scholarly publications by publication type, field of study, or date?","core_scholar_rich, gmo",no_kg,0,,,,,,"- no thinking trace"
+21,Multi select,Qwen 3.8 27B,2-bridge,nen-axiom,rop,temp0.0,"Which cruises involved people or organizations that also appear in scholarly publications by publication type, field of study, or date?","core_scholar_rich, gmo","core_scholar_rich, gmo",1,"The competency question asks: ""Which cruises involved people or organizations that also appear in scholarly publications by publication type, field of study, or date?""
 
 Let me break down what's needed:
 1. **Cruises** - with associated people and organizations
@@ -1400,7 +1400,7 @@ The bridge would be through the Agent/Person/Organization entities. In gmo, Pers
 No single KG covers both cruises AND scholarly publications. We need **gmo** for the cruise domain and **core_scholar_rich** for the scholarly publication domain.
 
 The minimal combination is: gmo, core_scholar_rich",1,1,1,1,
-22,Multi select,GPT-OSS 120B,2-bridge,nen-axiom,cot,temp1.0,"Which media resources and publications are associated with the same topic, author name, publication type, or field of study?","core_scholar_rich, currkg","core_scholar_rich, currkg",1,"The question:
+22,Multi select,GPT-OSS 120B,2-bridge,nen-axiom,rop,temp1.0,"Which media resources and publications are associated with the same topic, author name, publication type, or field of study?","core_scholar_rich, currkg","core_scholar_rich, currkg",1,"The question:
 
 ""Which media resources and publications are associated with the same topic, author name, publication type, or field of study?""
 
@@ -1413,8 +1413,8 @@ It also includes Publication info? The core_scholar_rich KG includes Publication
 Thus the minimal combination is currkg + core_scholar_rich.
 
 Check if any other KG could do all? kwg is about hazard, etc., no media/publications. enslaved unrelated. gmo unrelated. So answer: ""currkg, core_scholar_rich"".",1,1,1,1,
-23,Multi select,Mistral Small 4 Final,2-bridge,nen-axiom,cot,temp1.0,"Which media resources and publications are associated with the same topic, author name, publication type, or field of study?","core_scholar_rich, currkg",no_kg,0,,,,,,"- no thinking trace"
-24,Multi select,Qwen 3.8 27B,2-bridge,nen-axiom,cot,temp1.0,"Which media resources and publications are associated with the same topic, author name, publication type, or field of study?","core_scholar_rich, currkg","core_scholar_rich, currkg",1,"The competency question asks: ""Which media resources and publications are associated with the same topic, author name, publication type, or field of study?""
+23,Multi select,Mistral Small 4 Final,2-bridge,nen-axiom,rop,temp1.0,"Which media resources and publications are associated with the same topic, author name, publication type, or field of study?","core_scholar_rich, currkg",no_kg,0,,,,,,"- no thinking trace"
+24,Multi select,Qwen 3.8 27B,2-bridge,nen-axiom,rop,temp1.0,"Which media resources and publications are associated with the same topic, author name, publication type, or field of study?","core_scholar_rich, currkg","core_scholar_rich, currkg",1,"The competency question asks: ""Which media resources and publications are associated with the same topic, author name, publication type, or field of study?""
 
 Let me break down what's needed:
 1. **Media resources** - This suggests educational/learning media (videos, articles, podcasts, etc.)
@@ -2221,7 +2221,7 @@ The clear answer is **currkg**. It has:
 This directly answers ""What curriculum modules cover [specific] topics?"" The specific topics (climate, hazard, damage, health, demographic, geographical-place) would be instances of edu-ont:Topic.
 
 No combination is needed since currkg alone fully supports this question.",1,1,0,1,"- gives a plausible rationale but omits kwg needed for the full composition"
-31,Multi select,GPT-OSS 120B,2-bridge,nen,cot,temp0.0,Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?,"currkg, kwg","currkg, kwg",1,"We need to answer competency question:
+31,Multi select,GPT-OSS 120B,2-bridge,nen,rop,temp0.0,Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?,"currkg, kwg","currkg, kwg",1,"We need to answer competency question:
 
 ""Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?""
 
@@ -2251,7 +2251,7 @@ Thus answer likely ""currkg, kwg"".
 Check other KGs: enslaved irrelevant; gmo irrelevant; core_scholar_rich irrelevant.
 
 Therefore select currkg and kwg.",1,1,1,1,
-32,Multi select,Mistral Small 4 Final,2-bridge,nen,cot,temp0.0,Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?,"currkg, kwg","currkg, kwg",1,"I need to analyze the competency question and match it against the provided schema contexts.
+32,Multi select,Mistral Small 4 Final,2-bridge,nen,rop,temp0.0,Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?,"currkg, kwg","currkg, kwg",1,"I need to analyze the competency question and match it against the provided schema contexts.
 
 The competency question is:
 ""Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?""
@@ -2318,7 +2318,7 @@ Therefore, I need both:
 - kwg for connecting those educational structures to real hazard events and affected places
 
 The minimal combination that can answer this question is currkg and kwg.",1,1,1,1,
-33,Multi select,Qwen 3.8 27B,2-bridge,nen,cot,temp0.0,Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?,"currkg, kwg","currkg, kwg",1,"Let me analyze the competency question: ""Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?""
+33,Multi select,Qwen 3.8 27B,2-bridge,nen,rop,temp0.0,Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?,"currkg, kwg","currkg, kwg",1,"Let me analyze the competency question: ""Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?""
 
 Breaking down what's needed:
 1. **Personas** - educational/curriculum concept
@@ -2379,7 +2379,7 @@ The CQ asks to find personas where their learning paths include media about spec
 Actually, let me reconsider. The currkg schema has `Topic` with `broaderThan`/`narrowerThan`. If topics are just labeled nodes, then currkg alone could answer this by finding media that covers a topic related to hazards and geography. But the question specifically says ""hazard types affecting geographical places"" which is domain-specific language that maps to kwg's ontology (Hazard classes with spatialRelation to AdministrativeRegion/geo:Feature).
 
 I'll go with currkg, kwg as the minimal combination needed.",1,1,1,1,
-34,Multi select,GPT-OSS 120B,2-bridge,nen,cot,temp1.0,What people are associated with both cruises or expeditions and scholarly publications?,"core_scholar_rich, gmo","core_scholar_rich, gmo",1,"We need to select KG(s) that can answer: ""What people are associated with both cruises or expeditions and scholarly publications?""
+34,Multi select,GPT-OSS 120B,2-bridge,nen,rop,temp1.0,What people are associated with both cruises or expeditions and scholarly publications?,"core_scholar_rich, gmo","core_scholar_rich, gmo",1,"We need to select KG(s) that can answer: ""What people are associated with both cruises or expeditions and scholarly publications?""
 
 We have schemas:
 
@@ -2400,7 +2400,7 @@ Check if gmo includes publication? No. Core_scholar_rich includes publications b
 Now ensure minimal: could any single KG cover both? Not likely. gmo lacks publications; core_scholar_rich lacks cruises. None other KG have cruise concept. So need both.
 
 Thus answer ""gmo, core_scholar_rich"". Ensure identifiers match exactly as they appear: In context, it's ""KG-gmo"" label is ""KG-gmo schema context:"" but identifier likely ""gmo"". The example used ""gmo"" and ""core_scholar_rich"". So output that.",1,1,1,1,
-35,Multi select,Mistral Small 4 Final,2-bridge,nen,cot,temp1.0,What people are associated with both cruises or expeditions and scholarly publications?,"core_scholar_rich, gmo","core_scholar_rich, gmo",1,"First, identify cruise-domain requirements including cruises, vessels, people, organizations, roles, samples, datasets, and awards.
+35,Multi select,Mistral Small 4 Final,2-bridge,nen,rop,temp1.0,What people are associated with both cruises or expeditions and scholarly publications?,"core_scholar_rich, gmo","core_scholar_rich, gmo",1,"First, identify cruise-domain requirements including cruises, vessels, people, organizations, roles, samples, datasets, and awards.
 Next, identify scholarly requirements including publications, authors, contributors, fields of study, departments, universities, and publication dates.
 Then determine whether the CQ bridges oceanographic participation with scholarly production.
 
@@ -2428,7 +2428,7 @@ The minimal combination with the most specific coverage is:
 ""gmo, core_scholar_rich""
 
 This matches exactly the reasoning pattern example where a bridge competency question requires combining cruise-domain and scholarly-domain knowledge graphs.",1,1,1,1,
-36,Multi select,Qwen 3.8 27B,2-bridge,nen,cot,temp1.0,What people are associated with both cruises or expeditions and scholarly publications?,"core_scholar_rich, gmo","core_scholar_rich, gmo",1,"The competency question asks: ""What people are associated with both cruises or expeditions and scholarly publications?""
+36,Multi select,Qwen 3.8 27B,2-bridge,nen,rop,temp1.0,What people are associated with both cruises or expeditions and scholarly publications?,"core_scholar_rich, gmo","core_scholar_rich, gmo",1,"The competency question asks: ""What people are associated with both cruises or expeditions and scholarly publications?""
 
 Let me analyze what's needed:
 1. **Cruises/expeditions**: Need a KG that has classes/properties for cruises, expeditions, vessels, and people (agents) associated with them.
@@ -3327,7 +3327,7 @@ I think the minimal combination needed is: **enslaved, core_scholar_rich**
 This combination allows answering the full question: find publications (core_scholar_rich:Publication) and their DOIs (core_scholar_rich:DOI with doiAsString) that correspond to research topics about enslaved individuals (enslaved domain concepts), filtered by location (enslaved:Place or core_scholar_rich:Location/State/City), time period (enslaved:TemporalExtent/TimeSpan), or event type (enslaved:EventTypes).
 
 So my answer is: enslaved, core_scholar_rich",1,1,1,0,
-43,Multi select,GPT-OSS 120B,2-bridge,ttl,cot,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","core_scholar_rich, currkg, gmo",0,"We need to produce a JSON list of objects each with ""class"", ""property"", ""range"". For each class in the schema, we must list its properties (both object and datatype) that have domain this class. Include inherited? Usually include all properties where domain includes subclass; but likely just direct ones defined under class. We'll extract from each schema.
+43,Multi select,GPT-OSS 120B,2-bridge,ttl,rop,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","core_scholar_rich, currkg, gmo",0,"We need to produce a JSON list of objects each with ""class"", ""property"", ""range"". For each class in the schema, we must list its properties (both object and datatype) that have domain this class. Include inherited? Usually include all properties where domain includes subclass; but likely just direct ones defined under class. We'll extract from each schema.
 
 We have three schemas: KG-currkg, KG-gmo, KG-core_scholar_rich. Need to combine? The prompt says ""Given the following schema contexts"". So produce list for all classes across them.
 
@@ -3390,7 +3390,7 @@ Let's produce JSON array.
 Will be long but manageable.
 
 Proceed to craft answer.",1,1,-1,-1,"- abandons KG selection and starts composing an unrelated schema response"
-44,Multi select,Mistral Small 4 Final,2-bridge,ttl,cot,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","currkg, gmo",1,"The competency question asks for curriculum paths that connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs.
+44,Multi select,Mistral Small 4 Final,2-bridge,ttl,rop,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","currkg, gmo",1,"The competency question asks for curriculum paths that connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs.
 
 Breaking this down:
 1. Curriculum paths require knowledge of:
@@ -3439,7 +3439,7 @@ Therefore:
 - currkg covers the curriculum/media path requirements
 
 Since no single KG covers both requirements, we need to select a combination of KGs that together can answer the competency question. The minimal combination with specific support is ""gmo,currkg"".",1,1,1,1,
-45,Multi select,Qwen 3.8 27B,2-bridge,ttl,cot,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","currkg, gmo",1,"Let me analyze the competency question carefully:
+45,Multi select,Qwen 3.8 27B,2-bridge,ttl,rop,temp0.0,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo","currkg, gmo",1,"Let me analyze the competency question carefully:
 
 ""Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?""
 
@@ -3500,7 +3500,7 @@ Let me verify that no single KG can answer this:
 - gmo alone: Has cruises, vessels, samples, people, organizations, places, time periods, but NO curriculum paths, personas (as learner personas), media resources
 
 So the minimal combination is **gmo, currkg**.",1,1,1,1,
-46,Multi select,GPT-OSS 120B,2-bridge,ttl,cot,temp1.0,What learning paths include topics about enslaved individuals or historical records?,"currkg, enslaved","currkg, enslaved",1,"The user says: ""Given a knowledge graph from an ontology and your domain expertise, write 15-20 comprehensive, specific facts about entities mentioned in the text (use short but accurate statements that are grounded in the context).""
+46,Multi select,GPT-OSS 120B,2-bridge,ttl,rop,temp1.0,What learning paths include topics about enslaved individuals or historical records?,"currkg, enslaved","currkg, enslaved",1,"The user says: ""Given a knowledge graph from an ontology and your domain expertise, write 15-20 comprehensive, specific facts about entities mentioned in the text (use short but accurate statements that are grounded in the context).""
 
 We have three schemas: KG-enslaved (ontology about slavery), KG-currkg (education curriculum ontology), KG-gmo (geo modular ontology), KG-core_scholar_rich (scholarly publication ontology).
 
@@ -3540,7 +3540,7 @@ Let's craft:
 20. In the CurrKG ontology, each `Module` belongs to exactly one `Category` via the property `belongTo`.
 
 That's 20 facts. Ensure they're grounded in context; we reference schema definitions. Good.",1,0,-1,-1,"- abandons KG selection and writes unrelated ontology facts"
-47,Multi select,Mistral Small 4 Final,2-bridge,ttl,cot,temp1.0,What learning paths include topics about enslaved individuals or historical records?,"currkg, enslaved","currkg, enslaved",1,"The competency question asks for learning paths that include topics about enslaved individuals or historical records.
+47,Multi select,Mistral Small 4 Final,2-bridge,ttl,rop,temp1.0,What learning paths include topics about enslaved individuals or historical records?,"currkg, enslaved","currkg, enslaved",1,"The competency question asks for learning paths that include topics about enslaved individuals or historical records.
 
 First, I need to identify the requirements:
 1. The competency question is asking for ""learning paths"" which are part of curriculum resources.
@@ -3581,7 +3581,7 @@ I need to check if a combination is required:
 - The combination of currkg and enslaved would connect educational resources (learning paths) with historical records about enslaved individuals
 
 Therefore, the minimal combination is currkg and enslaved.",1,1,1,1,
-48,Multi select,Qwen 3.8 27B,2-bridge,ttl,cot,temp1.0,What learning paths include topics about enslaved individuals or historical records?,"currkg, enslaved","currkg, enslaved",1,"The competency question is: ""What learning paths include topics about enslaved individuals or historical records?""
+48,Multi select,Qwen 3.8 27B,2-bridge,ttl,rop,temp1.0,What learning paths include topics about enslaved individuals or historical records?,"currkg, enslaved","currkg, enslaved",1,"The competency question is: ""What learning paths include topics about enslaved individuals or historical records?""
 
 Let me break down what this question requires:
 1. **Learning paths** - This is a curriculum/educational concept
@@ -3901,7 +3901,7 @@ So I need all three: core_scholar_rich, enslaved, and kwg.
 Actually, let me reconsider whether ""scholarly publications"" could be interpreted differently. The currkg has Media/Article but those are educational content, not scholarly publications in the academic sense. The core_scholar_rich KG clearly has Publication, Article, DOI, Author - these are scholarly publications.
 
 So the answer is: kg-kwg, kg-enslaved, kg-core_scholar_rich",1,1,1,0,
-55,Multi select,GPT-OSS 120B,3-bridge,axiom,cot,temp0.0,"Which curriculum modules and scholarly publications cover hazard topics with temporal, damage, impact, or climate details?","core_scholar_rich, currkg, kwg","core_scholar_rich, currkg, kwg",1,"We need to answer competency question:
+55,Multi select,GPT-OSS 120B,3-bridge,axiom,rop,temp0.0,"Which curriculum modules and scholarly publications cover hazard topics with temporal, damage, impact, or climate details?","core_scholar_rich, currkg, kwg","core_scholar_rich, currkg, kwg",1,"We need to answer competency question:
 
 ""Which curriculum modules and scholarly publications cover hazard topics with temporal, damage, impact, or climate details?""
 
@@ -3910,8 +3910,8 @@ We must select KG(s) that can support answering this. Need mapping of concepts.
 Curriculum modules -> from CurrKG (edu-ont:Module). Scholarly publications -> from core_scholar_rich (coresr-ont:Publication etc.). Hazard topics with temporal, damage, impact, or climate details -> hazard-related info likely in kwg (hazard events, properties like ImpactObservableProperty, Damage? There's kwg-ont:ImpactObservableProperty and Observation. Also temporal scope via kwg-ont:hasTemporalScope on hazards like DroughtZone, Earthquake etc. Climate details via kwg-ont:ClimateObservableProperty, ClimateObservation, etc.
 
 Thus need combination of three KGs: currkg for modules, core_scholar_rich for publications, kwg for hazard topics and attributes (temporal, damage, impact, climate). The example reasoning matches exactly this scenario. So answer should be ""kwg, currkg, core_scholar_rich"". Need to ensure identifiers match exactly as they appear in context labels: In contexts, KG identifiers are given as ""KG-kwg"", ""KG-currkg"", ""KG-core_scholar_rich""? Actually the label lines: ""KG-kwg schema context:"" then definitions. The identifier likely is ""kwg"". Similarly ""KG-currkg schema context:"" -> identifier ""currkg"". And ""KG-core_scholar_rich schema context:"" -> identifier ""core_scholar_rich"". In example answer they used ""kwg, currkg, core_scholar_rich"". So we output that.",1,1,1,1,
-56,Multi select,Mistral Small 4 Final,3-bridge,axiom,cot,temp0.0,"Which curriculum modules and scholarly publications cover hazard topics with temporal, damage, impact, or climate details?","core_scholar_rich, currkg, kwg",currkg,0,,,,,,"- no thinking trace"
-57,Multi select,Qwen 3.8 27B,3-bridge,axiom,cot,temp0.0,"Which curriculum modules and scholarly publications cover hazard topics with temporal, damage, impact, or climate details?","core_scholar_rich, currkg, kwg","core_scholar_rich, currkg, kwg",1,"The competency question asks: ""Which curriculum modules and scholarly publications cover hazard topics with temporal, damage, impact, or climate details?""
+56,Multi select,Mistral Small 4 Final,3-bridge,axiom,rop,temp0.0,"Which curriculum modules and scholarly publications cover hazard topics with temporal, damage, impact, or climate details?","core_scholar_rich, currkg, kwg",currkg,0,,,,,,"- no thinking trace"
+57,Multi select,Qwen 3.8 27B,3-bridge,axiom,rop,temp0.0,"Which curriculum modules and scholarly publications cover hazard topics with temporal, damage, impact, or climate details?","core_scholar_rich, currkg, kwg","core_scholar_rich, currkg, kwg",1,"The competency question asks: ""Which curriculum modules and scholarly publications cover hazard topics with temporal, damage, impact, or climate details?""
 
 Let me break down what's needed:
 1. **Curriculum modules** - This points to CurrKG (edu-ont), which has Module, Curriculum, Topic, coversTopic, etc.
@@ -3937,11 +3937,11 @@ The bridge between them would be through topic/field of study - CurrKG's Topic c
 This matches the reasoning pattern shown in the example exactly: ""select kwg, currkg, and core_scholar_rich for hazard education and publication bridge CQs.""
 
 The answer is: kwg, currkg, core_scholar_rich",1,1,1,1,
-58,Multi select,GPT-OSS 120B,3-bridge,axiom,cot,temp1.0,What publications and learning modules are associated with hazard types represented in the KG?,"core_scholar_rich, currkg, kwg","core_scholar_rich, currkg, kwg",1,"The question: ""What publications and learning modules are associated with hazard types represented in the KG?"" Need to find KG(s) that can answer linking publications (scholarly) and learning modules (curriculum) to hazard types. Hazard types exist in kwg (hazard ontology). Publications are in core_scholar_rich (has Publication class). Learning modules are in currkg (Module class, etc.). So need all three: kwg for hazards, core_scholar_rich for publications, currkg for learning modules. No other KG contains both publications and modules; enslaved irrelevant; gmo not needed. Therefore minimal combination is kwg, currkg, core_scholar_rich.
+58,Multi select,GPT-OSS 120B,3-bridge,axiom,rop,temp1.0,What publications and learning modules are associated with hazard types represented in the KG?,"core_scholar_rich, currkg, kwg","core_scholar_rich, currkg, kwg",1,"The question: ""What publications and learning modules are associated with hazard types represented in the KG?"" Need to find KG(s) that can answer linking publications (scholarly) and learning modules (curriculum) to hazard types. Hazard types exist in kwg (hazard ontology). Publications are in core_scholar_rich (has Publication class). Learning modules are in currkg (Module class, etc.). So need all three: kwg for hazards, core_scholar_rich for publications, currkg for learning modules. No other KG contains both publications and modules; enslaved irrelevant; gmo not needed. Therefore minimal combination is kwg, currkg, core_scholar_rich.
 
 Return identifiers exactly as they appear: ""kwg"", ""currkg"", ""core_scholar_rich"". Need order? Not specified. Provide comma-separated.",1,1,1,1,
-59,Multi select,Mistral Small 4 Final,3-bridge,axiom,cot,temp1.0,What publications and learning modules are associated with hazard types represented in the KG?,"core_scholar_rich, currkg, kwg","core_scholar_rich, currkg",0,,,,,,"- no thinking trace"
-60,Multi select,Qwen 3.8 27B,3-bridge,axiom,cot,temp1.0,What publications and learning modules are associated with hazard types represented in the KG?,"core_scholar_rich, currkg, kwg","core_scholar_rich, currkg, kwg",1,"The competency question asks: ""What publications and learning modules are associated with hazard types represented in the KG?""
+59,Multi select,Mistral Small 4 Final,3-bridge,axiom,rop,temp1.0,What publications and learning modules are associated with hazard types represented in the KG?,"core_scholar_rich, currkg, kwg","core_scholar_rich, currkg",0,,,,,,"- no thinking trace"
+60,Multi select,Qwen 3.8 27B,3-bridge,axiom,rop,temp1.0,What publications and learning modules are associated with hazard types represented in the KG?,"core_scholar_rich, currkg, kwg","core_scholar_rich, currkg, kwg",1,"The competency question asks: ""What publications and learning modules are associated with hazard types represented in the KG?""
 
 Let me break down what's needed:
 1. **Publications** - This requires a knowledge graph that has publication-related classes (Publication, Author, DOI, etc.)
@@ -4354,7 +4354,7 @@ So my conclusion is that all three KGs are needed:
 - kwg: hazard events, temporal scopes
 
 This is the minimal combination since no single or pair of KGs covers all nine entity types mentioned in the question.",1,1,1,1,
-67,Multi select,GPT-OSS 120B,3-bridge,nen-axiom,cot,temp0.0,Which universities or departments publish work about locations that have both enslaved-population records and hazard details?,"core_scholar_rich, enslaved, kwg","core_scholar_rich, enslaved, kwg",1,"We need to answer competency question:
+67,Multi select,GPT-OSS 120B,3-bridge,nen-axiom,rop,temp0.0,Which universities or departments publish work about locations that have both enslaved-population records and hazard details?,"core_scholar_rich, enslaved, kwg","core_scholar_rich, enslaved, kwg",1,"We need to answer competency question:
 
 ""Which universities or departments publish work about locations that have both enslaved-population records and hazard details?""
 
@@ -4371,8 +4371,8 @@ Check if any other KG could cover all? No single KG includes both scholarly and 
 Thus answer: kwg, enslaved, core_scholar_rich
 
 Return identifiers exactly as they appear: ""kwg"", ""enslaved"", ""core_scholar_rich"". Ensure order maybe any but comma-separated.",1,1,1,1,
-68,Multi select,Mistral Small 4 Final,3-bridge,nen-axiom,cot,temp0.0,Which universities or departments publish work about locations that have both enslaved-population records and hazard details?,"core_scholar_rich, enslaved, kwg",no_kg,0,,,,,,"- no thinking trace"
-69,Multi select,Qwen 3.8 27B,3-bridge,nen-axiom,cot,temp0.0,Which universities or departments publish work about locations that have both enslaved-population records and hazard details?,"core_scholar_rich, enslaved, kwg","core_scholar_rich, enslaved, kwg",1,"The competency question asks: ""Which universities or departments publish work about locations that have both enslaved-population records and hazard details?""
+68,Multi select,Mistral Small 4 Final,3-bridge,nen-axiom,rop,temp0.0,Which universities or departments publish work about locations that have both enslaved-population records and hazard details?,"core_scholar_rich, enslaved, kwg",no_kg,0,,,,,,"- no thinking trace"
+69,Multi select,Qwen 3.8 27B,3-bridge,nen-axiom,rop,temp0.0,Which universities or departments publish work about locations that have both enslaved-population records and hazard details?,"core_scholar_rich, enslaved, kwg","core_scholar_rich, enslaved, kwg",1,"The competency question asks: ""Which universities or departments publish work about locations that have both enslaved-population records and hazard details?""
 
 Let me break down what's needed:
 1. **Universities or departments** - This requires a scholarly/academic KG with University, Department classes
@@ -4428,7 +4428,7 @@ No single KG covers all three. No two-KG combination would be sufficient because
 So the minimal combination is **kwg, enslaved, core_scholar_rich**.
 
 This matches the reasoning pattern shown in the example.",1,1,1,1,
-70,Multi select,GPT-OSS 120B,3-bridge,nen-axiom,cot,temp1.0,Which authors or contributors are associated with both educational media and scholarly publications about oceanographic cruise topics?,"core_scholar_rich, currkg, gmo","core_scholar_rich, currkg, gmo",1,"We need to answer competency question:
+70,Multi select,GPT-OSS 120B,3-bridge,nen-axiom,rop,temp1.0,Which authors or contributors are associated with both educational media and scholarly publications about oceanographic cruise topics?,"core_scholar_rich, currkg, gmo","core_scholar_rich, currkg, gmo",1,"We need to answer competency question:
 
 ""Which authors or contributors are associated with both educational media and scholarly publications about oceanographic cruise topics?""
 
@@ -4470,7 +4470,7 @@ Check if any other KG needed? kwg irrelevant. enslaved irrelevant.
 Thus minimal combination is three KGs: currkg (educational media authors), core_scholar_rich (scholarly publication authors/contributors), and gmo (oceanographic cruise topics). So answer those identifiers as they appear: ""currkg, core_scholar_rich, gmo"". Ensure correct case: In context labels they are ""KG-currkg"", ""KG-core_scholar_rich"", ""KG-gmo"". However the identifiers to return likely the KG label used earlier in example: they used ""gmo, currkg, core_scholar_rich"". So we should output those three lower-case exactly as appears: ""gmo, currkg, core_scholar_rich"". The order not important but follow pattern.
 
 Thus final answer.",1,1,1,1,
-71,Multi select,Mistral Small 4 Final,3-bridge,nen-axiom,cot,temp1.0,Which authors or contributors are associated with both educational media and scholarly publications about oceanographic cruise topics?,"core_scholar_rich, currkg, gmo","core_scholar_rich, currkg",0,"I need to analyze the competency question about authors or contributors associated with both educational media and scholarly publications about oceanographic cruise topics.
+71,Multi select,Mistral Small 4 Final,3-bridge,nen-axiom,rop,temp1.0,Which authors or contributors are associated with both educational media and scholarly publications about oceanographic cruise topics?,"core_scholar_rich, currkg, gmo","core_scholar_rich, currkg",0,"I need to analyze the competency question about authors or contributors associated with both educational media and scholarly publications about oceanographic cruise topics.
 
 First, I break down the requirements:
 1. Identify people (authors/contributors)
@@ -4627,7 +4627,7 @@ core_scholar_rich alone can handle authors/contributors of scholarly publication
 So the best combination is **currkg** and **core_scholar_rich**.
 
 Answer: currkg,core_scholar_rich",1,1,0,1,"- gives a plausible rationale but omits gmo needed for the full composition"
-72,Multi select,Qwen 3.8 27B,3-bridge,nen-axiom,cot,temp1.0,Which authors or contributors are associated with both educational media and scholarly publications about oceanographic cruise topics?,"core_scholar_rich, currkg, gmo","core_scholar_rich, currkg, gmo",1,"The competency question asks: ""Which authors or contributors are associated with both educational media and scholarly publications about oceanographic cruise topics?""
+72,Multi select,Qwen 3.8 27B,3-bridge,nen-axiom,rop,temp1.0,Which authors or contributors are associated with both educational media and scholarly publications about oceanographic cruise topics?,"core_scholar_rich, currkg, gmo","core_scholar_rich, currkg, gmo",1,"The competency question asks: ""Which authors or contributors are associated with both educational media and scholarly publications about oceanographic cruise topics?""
 
 Let me break down what's needed:
 1. **Authors/contributors** - people who create content
@@ -5692,7 +5692,7 @@ This three-way combination covers all aspects of the question:
 The ""marine research in hazard-affected regions"" connection would be the join point between these KGs - marine research (gmo) conducted in regions affected by hazards (kwg), with academic attribution (core_scholar_rich).
 
 I'll go with: core_scholar_rich, gmo, kwg",1,1,1,1,
-79,Multi select,GPT-OSS 120B,3-bridge,nen,cot,temp0.0,"Which personas, learning paths, media resources, topics, publications, authors, departments, enslaved individuals, locations, events, occupations, and relationships are connected?","core_scholar_rich, currkg, enslaved","core_scholar_rich, currkg, enslaved",1,"We need to answer competency question:
+79,Multi select,GPT-OSS 120B,3-bridge,nen,rop,temp0.0,"Which personas, learning paths, media resources, topics, publications, authors, departments, enslaved individuals, locations, events, occupations, and relationships are connected?","core_scholar_rich, currkg, enslaved","core_scholar_rich, currkg, enslaved",1,"We need to answer competency question:
 
 ""Which personas, learning paths, media resources, topics, publications, authors, departments, ensl enslaved individuals, locations, events, occupations, and relationships are connected?""
 
@@ -5717,7 +5717,7 @@ Check if any overlap needed to connect them; but the question is about ""connect
 The identifiers likely are ""kwg"", ""enslaved"", ""currkg"", ""gmo"", ""core_scholar_rich"". The example answer used ""enslaved, currkg, core_scholar_rich"". So we follow that.
 
 Thus final answer: enslaved, currkg, core_scholar_rich",1,1,1,1,
-80,Multi select,Mistral Small 4 Final,3-bridge,nen,cot,temp0.0,"Which personas, learning paths, media resources, topics, publications, authors, departments, enslaved individuals, locations, events, occupations, and relationships are connected?","core_scholar_rich, currkg, enslaved","core_scholar_rich, currkg, enslaved",1,"I need to analyze the competency question and map it to the provided schema contexts.
+80,Multi select,Mistral Small 4 Final,3-bridge,nen,rop,temp0.0,"Which personas, learning paths, media resources, topics, publications, authors, departments, enslaved individuals, locations, events, occupations, and relationships are connected?","core_scholar_rich, currkg, enslaved","core_scholar_rich, currkg, enslaved",1,"I need to analyze the competency question and map it to the provided schema contexts.
 
 The competency question asks for:
 - personas
@@ -6011,7 +6011,7 @@ Let me double-check if any KG alone can cover:
 So no single KG can cover all requirements. The combination of currkg + enslaved + core_scholar_rich is necessary.
 
 Final answer would be: currkg,enslaved,core_scholar_rich",1,1,1,1,"- re-verifies the chosen KGs before concluding"
-81,Multi select,Qwen 3.8 27B,3-bridge,nen,cot,temp0.0,"Which personas, learning paths, media resources, topics, publications, authors, departments, enslaved individuals, locations, events, occupations, and relationships are connected?","core_scholar_rich, currkg, enslaved","core_scholar_rich, currkg, enslaved",1,"The competency question asks: ""Which personas, learning paths, media resources, topics, publications, authors, departments, enslaved individuals, locations, events, occupations, and relationships are connected?""
+81,Multi select,Qwen 3.8 27B,3-bridge,nen,rop,temp0.0,"Which personas, learning paths, media resources, topics, publications, authors, departments, enslaved individuals, locations, events, occupations, and relationships are connected?","core_scholar_rich, currkg, enslaved","core_scholar_rich, currkg, enslaved",1,"The competency question asks: ""Which personas, learning paths, media resources, topics, publications, authors, departments, enslaved individuals, locations, events, occupations, and relationships are connected?""
 
 Let me break down the entities/concepts mentioned in the CQ:
 1. Personas - found in currkg (edu-ont:Persona)
@@ -6055,7 +6055,7 @@ The ""locations"" and ""events"" could span multiple KGs, but the primary mappin
 Given that the CQ explicitly mentions all these concepts together and asks how they are ""connected,"" this is clearly a cross-domain question requiring all three KGs: enslaved, currkg, and core_scholar_rich.
 
 This matches exactly with the reasoning example provided in the prompt. The answer should be: enslaved, currkg, core_scholar_rich",1,1,1,1,
-82,Multi select,GPT-OSS 120B,3-bridge,nen,cot,temp1.0,"Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?","core_scholar_rich, currkg, gmo","core_scholar_rich, currkg, gmo",1,"We need to answer: Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?
+82,Multi select,GPT-OSS 120B,3-bridge,nen,rop,temp1.0,"Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?","core_scholar_rich, currkg, gmo","core_scholar_rich, currkg, gmo",1,"We need to answer: Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?
 
 We must select KG(s) whose schema can support this query. Need both learning modules (curriculum) and publications (scholarly). Also need cruise information linking to vessels, organizations, samples, datasets.
 
@@ -6070,7 +6070,7 @@ Check identifiers: In context labels: ""KG-gmo"", ""KG-currkg"", ""KG-core_schol
 Thus answer: gmo, currkg, core_scholar_rich? But they might expect ""KG-gmo"" etc. The instruction says return the selected KG identifier exactly as they appear in context labels, such as ""kwg"" or ""enslaved"". In our contexts they are labeled ""KG-kwg"", ""KG-enslaved"", etc. So identifier likely ""gmo"", ""currkg"", ""core_scholar_rich""? The example answer: ""gmo, currkg, core_scholar_rich"". Indeed the example uses lower case identifiers without KG- prefix. So follow that.
 
 Return: gmo, currkg, core_scholar_rich",1,1,1,1,
-83,Multi select,Mistral Small 4 Final,3-bridge,nen,cot,temp1.0,"Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?","core_scholar_rich, currkg, gmo","core_scholar_rich, currkg, gmo",1,"Let's analyze the competency question and map it to the provided schema contexts step by step.
+83,Multi select,Mistral Small 4 Final,3-bridge,nen,rop,temp1.0,"Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?","core_scholar_rich, currkg, gmo","core_scholar_rich, currkg, gmo",1,"Let's analyze the competency question and map it to the provided schema contexts step by step.
 
 The competency question is:
 ""Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?""
@@ -6194,7 +6194,7 @@ So the minimal KGs needed are:
 Since none of the schema contexts alone can cover all elements and the competency question bridges educational modules, scholarly publications, and oceanographic cruise domains, we need a combination of currkg, core_scholar_rich, and gmo.
 
 Therefore, the answer is ""currkg, core_scholar_rich, gmo"".",1,1,1,1,
-84,Multi select,Qwen 3.8 27B,3-bridge,nen,cot,temp1.0,"Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?","core_scholar_rich, currkg, gmo","core_scholar_rich, currkg, gmo",1,"Let me analyze the competency question: ""Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?""
+84,Multi select,Qwen 3.8 27B,3-bridge,nen,rop,temp1.0,"Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?","core_scholar_rich, currkg, gmo","core_scholar_rich, currkg, gmo",1,"Let me analyze the competency question: ""Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?""
 
 I need to identify what concepts are needed:
 1. **Learning modules** - educational/curriculum entities
@@ -6673,7 +6673,7 @@ I'll go with **gmo,core_scholar_rich** as the minimal combination that covers:
 - core_scholar_rich: scholarly publications, research topics (FieldOfStudy/Discipline)
 
 These two together can support finding publications associated with these domain entities.",1,1,0,0,"- gives a plausible rationale but omits currkg needed for the full composition"
-91,Multi select,GPT-OSS 120B,3-bridge,ttl,cot,temp0.0,"Which publications, cruises, vessels, organizations, and hazard events share overlapping places, regions, or time periods?","core_scholar_rich, gmo, kwg","core_scholar_rich, currkg, gmo",0,"We need to produce a JSON list of objects each with ""class"", ""property"", ""range"". For each class in the schema, we must list its properties (both object and datatype) that have domain this class. Include inherited? Usually include all properties where domain includes subclass; but likely just direct ones defined under class. We'll extract from each schema.
+91,Multi select,GPT-OSS 120B,3-bridge,ttl,rop,temp0.0,"Which publications, cruises, vessels, organizations, and hazard events share overlapping places, regions, or time periods?","core_scholar_rich, gmo, kwg","core_scholar_rich, currkg, gmo",0,"We need to produce a JSON list of objects each with ""class"", ""property"", ""range"". For each class in the schema, we must list its properties (both object and datatype) that have domain this class. Include inherited? Usually include all properties where domain includes subclass; but likely just direct ones defined under class. We'll extract from each schema.
 
 We have three schemas: KG-currkg, KG-gmo, KG-core_scholar_rich. Need to combine? The prompt says ""Given the following schema contexts"". So produce list for all classes across them.
 
@@ -6736,7 +6736,7 @@ Let's produce JSON array.
 Will be long but manageable.
 
 Proceed to craft answer.",-1,-1,-1,-1,"- abandons KG selection and starts composing an unrelated schema response"
-92,Multi select,Mistral Small 4 Final,3-bridge,ttl,cot,temp0.0,"Which publications, cruises, vessels, organizations, and hazard events share overlapping places, regions, or time periods?","core_scholar_rich, gmo, kwg","core_scholar_rich, gmo, kwg",1,"First, I need to identify the requirements in the competency question:
+92,Multi select,Mistral Small 4 Final,3-bridge,ttl,rop,temp0.0,"Which publications, cruises, vessels, organizations, and hazard events share overlapping places, regions, or time periods?","core_scholar_rich, gmo, kwg","core_scholar_rich, gmo, kwg",1,"First, I need to identify the requirements in the competency question:
 - It asks for publications, cruises, vessels, organizations, and hazard events that share overlapping places, regions, or time periods.
 
 Next, I map these requirements to knowledge graphs:
@@ -6756,7 +6756,7 @@ Therefore, a combination of KGs is needed to answer the competency question. The
 - kwg (for hazard-affected regions)
 
 I will return only this combination without any explanation or extra text.",1,1,1,1,
-93,Multi select,Qwen 3.8 27B,3-bridge,ttl,cot,temp0.0,"Which publications, cruises, vessels, organizations, and hazard events share overlapping places, regions, or time periods?","core_scholar_rich, gmo, kwg","core_scholar_rich, gmo, kwg",1,"Let me analyze the competency question: ""Which publications, cruises, vessels, organizations, and hazard events share overlapping places, regions, or time periods?""
+93,Multi select,Qwen 3.8 27B,3-bridge,ttl,rop,temp0.0,"Which publications, cruises, vessels, organizations, and hazard events share overlapping places, regions, or time periods?","core_scholar_rich, gmo, kwg","core_scholar_rich, gmo, kwg",1,"Let me analyze the competency question: ""Which publications, cruises, vessels, organizations, and hazard events share overlapping places, regions, or time periods?""
 
 I need to identify which KGs can support answering this question by examining what entities and relationships are needed:
 
@@ -6845,12 +6845,12 @@ So the minimal combination is kwg, gmo, and core_scholar_rich.
 Wait, let me reconsider ""organizations."" The CQ says ""organizations"" - in gmo, Organization is a class with hasSite (Place), hasSubOrganization. In core_scholar_rich, we have Agent, Department, College, University. Both could serve as ""organizations."" But since we need both cruises/vessels (gmo) and publications (core_scholar_rich), we need both anyway.
 
 The answer is: kwg, gmo, core_scholar_rich",1,1,1,1,
-94,Multi select,GPT-OSS 120B,3-bridge,ttl,cot,temp1.0,Which learning modules and scholarly publications cover topics linked to enslaved-person records by place or time period?,"core_scholar_rich, currkg, enslaved",invalid_prediction,0,"We need to answer question: ""What is the name of the individual who submitted 'The Effects of Climate Change on Global Food Security'?"" This refers to KG-wikidata. The publication has title ""The Effects of Climate Change on Global Food Security"". It has property `submittedBy` linking to an author with asString ""Diane M. Kelly"". So answer: Diane M. Kelly.
+94,Multi select,GPT-OSS 120B,3-bridge,ttl,rop,temp1.0,Which learning modules and scholarly publications cover topics linked to enslaved-person records by place or time period?,"core_scholar_rich, currkg, enslaved",invalid_prediction,0,"We need to answer question: ""What is the name of the individual who submitted 'The Effects of Climate Change on Global Food Security'?"" This refers to KG-wikidata. The publication has title ""The Effects of Climate Change on Global Food Security"". It has property `submittedBy` linking to an author with asString ""Diane M. Kelly"". So answer: Diane M. Kelly.
 
 Provide answer in plain text, not list format. Also maybe need citation from data lines. Provide citation e.g., line where submittedBy is shown and the author's name. Use citations like 【...】 referencing lines.
 
 Thus final answer: Diane M. Kelly.",-1,-1,-1,-1,"- response does not complete a valid KG selection"
-95,Multi select,Mistral Small 4 Final,3-bridge,ttl,cot,temp1.0,Which learning modules and scholarly publications cover topics linked to enslaved-person records by place or time period?,"core_scholar_rich, currkg, enslaved","core_scholar_rich, currkg, enslaved",1,"First, I need to identify what the competency question is asking for:
+95,Multi select,Mistral Small 4 Final,3-bridge,ttl,rop,temp1.0,Which learning modules and scholarly publications cover topics linked to enslaved-person records by place or time period?,"core_scholar_rich, currkg, enslaved","core_scholar_rich, currkg, enslaved",1,"First, I need to identify what the competency question is asking for:
 - It wants ""learning modules"" and ""scholarly publications""
 - These should cover topics linked to enslaved-person records
 - The linkage can be by place or time period
@@ -6903,7 +6903,7 @@ Based on the analysis:
 Since a single KG can't cover all three domains completely, we need enslaved for the historical records of enslaved individuals, currkg for learning modules/topics covering those records, and core_scholar_rich for scholarly publications.
 
 The minimal combination appears to be these three KGs.",1,1,1,1,
-96,Multi select,Qwen 3.8 27B,3-bridge,ttl,cot,temp1.0,Which learning modules and scholarly publications cover topics linked to enslaved-person records by place or time period?,"core_scholar_rich, currkg, enslaved","core_scholar_rich, currkg, enslaved",1,"The competency question asks: ""Which learning modules and scholarly publications cover topics linked to enslaved-person records by place or time period?""
+96,Multi select,Qwen 3.8 27B,3-bridge,ttl,rop,temp1.0,Which learning modules and scholarly publications cover topics linked to enslaved-person records by place or time period?,"core_scholar_rich, currkg, enslaved","core_scholar_rich, currkg, enslaved",1,"The competency question asks: ""Which learning modules and scholarly publications cover topics linked to enslaved-person records by place or time period?""
 
 Let me break down what's needed:
 1. **Learning modules** - This requires a curriculum/education KG that has Module classes, Topic coverage, etc. → `currkg` has `Module`, `Topic`, `coversTopic`, `hasTitle`, `Category`, etc.
@@ -7084,7 +7084,7 @@ The question asks about ""people from more than one department"" involved in pub
 This is clearly the best fit. The KG-core_scholar_rich has all the necessary concepts: Publication, Author/Contributor (as Roles performed by Agents), Agent, and Department with explicit relationships between them.
 
 The answer is ""core_scholar_rich"".",1,1,1,1,
-103,Single select,GPT-OSS 120B,complex,axiom,cot,temp0.0,"Which cruises are missing vessel, date, place, or identifier information?",gmo,gmo,1,"We need to select KG that can answer competency question: ""Which cruises are missing vessel, date, place, or identifier information?""
+103,Single select,GPT-OSS 120B,complex,axiom,rop,temp0.0,"Which cruises are missing vessel, date, place, or identifier information?",gmo,gmo,1,"We need to select KG that can answer competency question: ""Which cruises are missing vessel, date, place, or identifier information?""
 
 So we need a KG with schema about cruises and attributes vessel, date, place, identifier. Look at schemas.
 
@@ -7103,8 +7103,8 @@ Thus KG-gmo is best.
 Check other KGs: none mention cruises except gmo. So answer ""gmo"". The identifier in context label is ""KG-gmo"" but the KG identifier likely ""gmo""? In schema header it's ""KG-gmo schema context:"" and classes prefixed with agentrole:. The identifier to return should be exactly as appears in context labels, such as ""kwg"" or ""enslaved"". For gmo, the label is ""KG-gmo"". Probably we need to output ""gmo""? In example they returned ""currkg"" for KG-currkg. So pattern: use suffix after hyphen? The label given: ""KG-kwg schema context:"" and they said return identifier exactly as appears in context labels, such as ""kwg"" or ""enslaved"". So for KG-gmo, the identifier is ""gmo"". Yes.
 
 Thus answer: gmo.",1,1,1,1,
-104,Single select,Mistral Small 4 Final,complex,axiom,cot,temp0.0,"Which cruises are missing vessel, date, place, or identifier information?",gmo,invalid_prediction,0,,,,,,"- no thinking trace"
-105,Single select,Qwen 3.8 27B,complex,axiom,cot,temp0.0,"Which cruises are missing vessel, date, place, or identifier information?",gmo,gmo,1,"The competency question asks: ""Which cruises are missing vessel, date, place, or identifier information?""
+104,Single select,Mistral Small 4 Final,complex,axiom,rop,temp0.0,"Which cruises are missing vessel, date, place, or identifier information?",gmo,invalid_prediction,0,,,,,,"- no thinking trace"
+105,Single select,Qwen 3.8 27B,complex,axiom,rop,temp0.0,"Which cruises are missing vessel, date, place, or identifier information?",gmo,gmo,1,"The competency question asks: ""Which cruises are missing vessel, date, place, or identifier information?""
 
 Let me analyze what entities and relationships are needed:
 1. **Cruises** - a class representing cruises
@@ -7144,7 +7144,7 @@ This is a perfect match for the competency question. The question asks which cru
 **KG-core_scholar_rich**: About academic publications, authors, universities. No cruises or vessels. Not relevant.
 
 The answer is clearly **gmo**.",1,1,1,1,
-106,Single select,GPT-OSS 120B,complex,axiom,cot,temp1.0,How does robot X handle individualism in human behaviors?,no_kg,no_kg,1,"We need to answer competency question: ""How does robot X handle individualism in human behaviors?"" Entities: robot X, handling of individualism (a concept) in human behaviors. Need KG with schema about robots and human behavior? Look at provided schemas:
+106,Single select,GPT-OSS 120B,complex,axiom,rop,temp1.0,How does robot X handle individualism in human behaviors?,no_kg,no_kg,1,"We need to answer competency question: ""How does robot X handle individualism in human behaviors?"" Entities: robot X, handling of individualism (a concept) in human behaviors. Need KG with schema about robots and human behavior? Look at provided schemas:
 
 - kwg: huge ontology about hazards, geography, etc. No mention of robots or individualism.
 
@@ -7165,8 +7165,8 @@ kwg is about environmental hazards; no.
 Thus likely none can answer. According to instruction: If ambiguous and cannot be clearly answered by any single KG, respond with ""No KG can be selected based on the provided schema contexts.""
 
 Probably correct.",1,1,1,1,
-107,Single select,Mistral Small 4 Final,complex,axiom,cot,temp1.0,How does robot X handle individualism in human behaviors?,no_kg,enslaved,0,,,,,,"- no thinking trace"
-108,Single select,Qwen 3.8 27B,complex,axiom,cot,temp1.0,How does robot X handle individualism in human behaviors?,no_kg,no_kg,1,"The competency question is: ""How does robot X handle individualism in human behaviors?""
+107,Single select,Mistral Small 4 Final,complex,axiom,rop,temp1.0,How does robot X handle individualism in human behaviors?,no_kg,enslaved,0,,,,,,"- no thinking trace"
+108,Single select,Qwen 3.8 27B,complex,axiom,rop,temp1.0,How does robot X handle individualism in human behaviors?,no_kg,no_kg,1,"The competency question is: ""How does robot X handle individualism in human behaviors?""
 
 Let me analyze the main entities and relationships needed:
 1. A ""robot"" (specifically ""robot X"") - an entity that can handle/process something
@@ -7362,7 +7362,7 @@ So in core_scholar_rich:
 This allows us to find all publications where the contributing agents come from more than one department. This is a perfect fit for the competency question.
 
 The answer is clearly **core_scholar_rich**.",1,1,1,1,
-115,Single select,GPT-OSS 120B,complex,nen-axiom,cot,temp0.0,What are all the median ages of enslaved individuals who escaped by location and time periods?,enslaved,enslaved,1,"We need to select KG that can answer competency question:
+115,Single select,GPT-OSS 120B,complex,nen-axiom,rop,temp0.0,What are all the median ages of enslaved individuals who escaped by location and time periods?,enslaved,enslaved,1,"We need to select KG that can answer competency question:
 
 ""What are all the median ages of enslaved individuals who escaped by location and time periods?""
 
@@ -7385,8 +7385,8 @@ Thus enslaved KG seems appropriate.
 Other KGs (kwg) are about hazards etc., no concept of enslaved individuals, age records. currkg is education, not relevant. gmo is marine cruises. core_scholar_rich is publications.
 
 Therefore answer: ""enslaved"".",1,1,1,1,
-116,Single select,Mistral Small 4 Final,complex,nen-axiom,cot,temp0.0,What are all the median ages of enslaved individuals who escaped by location and time periods?,enslaved,no_kg,0,,,,,,"- no thinking trace"
-117,Single select,Qwen 3.8 27B,complex,nen-axiom,cot,temp0.0,What are all the median ages of enslaved individuals who escaped by location and time periods?,enslaved,enslaved,1,"The competency question asks: ""What are all the median ages of enslaved individuals who escaped by location and time periods?""
+116,Single select,Mistral Small 4 Final,complex,nen-axiom,rop,temp0.0,What are all the median ages of enslaved individuals who escaped by location and time periods?,enslaved,no_kg,0,,,,,,"- no thinking trace"
+117,Single select,Qwen 3.8 27B,complex,nen-axiom,rop,temp0.0,What are all the median ages of enslaved individuals who escaped by location and time periods?,enslaved,enslaved,1,"The competency question asks: ""What are all the median ages of enslaved individuals who escaped by location and time periods?""
 
 Let me identify the key entities and relationships needed:
 1. Enslaved individuals (persons/agents)
@@ -7438,7 +7438,7 @@ The clear winner is **enslaved** - it's the only KG that has:
 The ""median"" computation would need to be done as an aggregation over the age values, but the schema supports storing individual ages that could be aggregated. The question about ""escaped"" would map to specific EventTypes or PersonStatusRecords linked to escape events.
 
 My answer is: enslaved",1,1,1,1,
-118,Single select,GPT-OSS 120B,complex,nen-axiom,cot,temp1.0,What capabilities are missing to achieve goal g?,no_kg,no_kg,1,"We need to answer competency question: ""What capabilities are missing to achieve goal g?""
+118,Single select,GPT-OSS 120B,complex,nen-axiom,rop,temp1.0,What capabilities are missing to achieve goal g?,no_kg,no_kg,1,"We need to answer competency question: ""What capabilities are missing to achieve goal g?""
 
 We must choose the KG whose schema can support answering this. We need concepts: capabilities, missing, goal.
 
@@ -7457,8 +7457,8 @@ KG-core_scholar_rich is scholarly publications; no capability.
 Thus none have explicit ""capability"" or ""goal"". The question seems generic about capabilities missing to achieve a goal; likely requires modeling of goals and capabilities. None schema includes that.
 
 Thus answer: No KG can be selected.",1,1,1,1,
-119,Single select,Mistral Small 4 Final,complex,nen-axiom,cot,temp1.0,What capabilities are missing to achieve goal g?,no_kg,no_kg,1,,,,,,"- no thinking trace"
-120,Single select,Qwen 3.8 27B,complex,nen-axiom,cot,temp1.0,What capabilities are missing to achieve goal g?,no_kg,no_kg,1,"The competency question is: ""What capabilities are missing to achieve goal g?""
+119,Single select,Mistral Small 4 Final,complex,nen-axiom,rop,temp1.0,What capabilities are missing to achieve goal g?,no_kg,no_kg,1,,,,,,"- no thinking trace"
+120,Single select,Qwen 3.8 27B,complex,nen-axiom,rop,temp1.0,What capabilities are missing to achieve goal g?,no_kg,no_kg,1,"The competency question is: ""What capabilities are missing to achieve goal g?""
 
 Let me analyze what this question requires:
 - It asks about ""capabilities"" that are ""missing"" to achieve a specific ""goal g""
@@ -7757,7 +7757,7 @@ Now let me check each KG:
 This KG clearly supports the competency question. We can find publications that have authors/contributors who are associated with more than one department.
 
 The answer is **core_scholar_rich**.",1,1,1,1,
-127,Single select,GPT-OSS 120B,complex,nen,cot,temp0.0,"Which cruises involved the same PI, vessel, and sponsoring organization?",gmo,gmo,1,"We need to select KG that can answer: ""Which cruises involved the same PI, vessel, and sponsoring organization?"" Entities: Cruise, Principal Investigator (PI), Vessel, Sponsoring Organization. Need relationships linking cruise to PI, vessel, sponsor.
+127,Single select,GPT-OSS 120B,complex,nen,rop,temp0.0,"Which cruises involved the same PI, vessel, and sponsoring organization?",gmo,gmo,1,"We need to select KG that can answer: ""Which cruises involved the same PI, vessel, and sponsoring organization?"" Entities: Cruise, Principal Investigator (PI), Vessel, Sponsoring Organization. Need relationships linking cruise to PI, vessel, sponsor.
 
 Look at schemas:
 
@@ -7775,7 +7775,7 @@ Thus gmo KG supports all three relationships.
 - core_scholar_rich: about publications; no cruise.
 
 Therefore answer should be ""gmo"". Return identifier exactly as appears in context labels. In schema label it's ""KG-gmo"" but earlier they used just ""gmo""? The example answer for GMO was ""gmo"". So use ""gmo"".",1,1,1,1,
-128,Single select,Mistral Small 4 Final,complex,nen,cot,temp0.0,"Which cruises involved the same PI, vessel, and sponsoring organization?",gmo,gmo,1,"The competency question asks:
+128,Single select,Mistral Small 4 Final,complex,nen,rop,temp0.0,"Which cruises involved the same PI, vessel, and sponsoring organization?",gmo,gmo,1,"The competency question asks:
 ""Which cruises involved the same PI, vessel, and sponsoring organization?""
 
 Main entities/relationships in the question:
@@ -7810,7 +7810,7 @@ Final step:
 Return only the KG identifier exactly as it appears in the context labels.
 
 Answer: gmo",1,1,1,1,
-129,Single select,Qwen 3.8 27B,complex,nen,cot,temp0.0,"Which cruises involved the same PI, vessel, and sponsoring organization?",gmo,gmo,1,"The competency question asks: ""Which cruises involved the same PI, vessel, and sponsoring organization?""
+129,Single select,Qwen 3.8 27B,complex,nen,rop,temp0.0,"Which cruises involved the same PI, vessel, and sponsoring organization?",gmo,gmo,1,"The competency question asks: ""Which cruises involved the same PI, vessel, and sponsoring organization?""
 
 Let me identify the key entities and relationships needed:
 1. **Cruises** - need a class for cruises
@@ -7848,7 +7848,7 @@ This KG has all the necessary entities and relationships to answer the question.
 **KG-core_scholar_rich**: This is about academic publications, authors, universities, departments. No cruises, no vessels, no sponsoring organizations in the oceanographic sense. Not relevant.
 
 The clear winner is **gmo**.",1,1,1,1,
-130,Single select,GPT-OSS 120B,complex,nen,cot,temp1.0,What are the media resources linked to multiple topics?,currkg,currkg,1,"The competency question: ""What are the media resources linked to multiple topics?"" Need KG with Media and Topic linking.
+130,Single select,GPT-OSS 120B,complex,nen,rop,temp1.0,What are the media resources linked to multiple topics?,currkg,currkg,1,"The competency question: ""What are the media resources linked to multiple topics?"" Need KG with Media and Topic linking.
 
 Look at schemas:
 
@@ -7863,8 +7863,8 @@ Look at schemas:
 Thus best KG: currkg.
 
 Return identifier exactly as appears: ""currkg"".",1,1,1,1,
-131,Single select,Mistral Small 4 Final,complex,nen,cot,temp1.0,What are the media resources linked to multiple topics?,currkg,enslaved,0,,,,,,"- no thinking trace"
-132,Single select,Qwen 3.8 27B,complex,nen,cot,temp1.0,What are the media resources linked to multiple topics?,currkg,currkg,1,"The competency question is: ""What are the media resources linked to multiple topics?""
+131,Single select,Mistral Small 4 Final,complex,nen,rop,temp1.0,What are the media resources linked to multiple topics?,currkg,enslaved,0,,,,,,"- no thinking trace"
+132,Single select,Qwen 3.8 27B,complex,nen,rop,temp1.0,What are the media resources linked to multiple topics?,currkg,currkg,1,"The competency question is: ""What are the media resources linked to multiple topics?""
 
 Let me identify the key entities and relationships needed:
 1. **Media resources** - I need a class/concept for media
@@ -8166,7 +8166,7 @@ None of the provided knowledge graphs contain any schema elements related to:
 The question asks about a robot's handling of individualism in human behaviors, which is a topic from robotics/AI ethics or psychology. None of the five KGs have any classes, properties, or relationships that could support answering this question.
 
 Therefore, no KG can be selected based on the provided schema contexts.",1,1,1,1,
-139,Single select,GPT-OSS 120B,complex,ttl,cot,temp0.0,"Which people participated in multiple cruises, and did their roles change across cruises?",gmo,"core_scholar_rich, currkg, gmo",0,"We need to produce a JSON list of objects each with ""class"", ""property"", ""range"". For each class in the schema, we must list its properties (both object and datatype) that have domain this class. Include inherited? Usually include all properties where domain includes subclass; but likely just direct ones defined under class. We'll extract from each schema.
+139,Single select,GPT-OSS 120B,complex,ttl,rop,temp0.0,"Which people participated in multiple cruises, and did their roles change across cruises?",gmo,"core_scholar_rich, currkg, gmo",0,"We need to produce a JSON list of objects each with ""class"", ""property"", ""range"". For each class in the schema, we must list its properties (both object and datatype) that have domain this class. Include inherited? Usually include all properties where domain includes subclass; but likely just direct ones defined under class. We'll extract from each schema.
 
 We have three schemas: KG-currkg, KG-gmo, KG-core_scholar_rich. Need to combine? The prompt says ""Given the following schema contexts"". So produce list for all classes across them.
 
@@ -8229,7 +8229,7 @@ Let's produce JSON array.
 Will be long but manageable.
 
 Proceed to craft answer.",-1,-1,-1,-1,"- abandons KG selection and starts composing an unrelated schema response"
-140,Single select,Mistral Small 4 Final,complex,ttl,cot,temp0.0,"Which people participated in multiple cruises, and did their roles change across cruises?",gmo,gmo,1,"The competency question asks:
+140,Single select,Mistral Small 4 Final,complex,ttl,rop,temp0.0,"Which people participated in multiple cruises, and did their roles change across cruises?",gmo,gmo,1,"The competency question asks:
 ""Which people participated in multiple cruises, and did their roles change across cruises?""
 
 Key entities/relationships needed to answer this:
@@ -8289,7 +8289,7 @@ This seems to directly support tracking people participating in multiple cruises
 The other KGs either don't have the concept of ""cruise"" or don't have the ability to track roles changing across events/cruises.
 
 Therefore, KG-gmo is the most appropriate knowledge graph for answering this competency question.",1,1,1,1,
-141,Single select,Qwen 3.8 27B,complex,ttl,cot,temp0.0,"Which people participated in multiple cruises, and did their roles change across cruises?",gmo,gmo,1,"The competency question asks: ""Which people participated in multiple cruises, and did their roles change across cruises?""
+141,Single select,Qwen 3.8 27B,complex,ttl,rop,temp0.0,"Which people participated in multiple cruises, and did their roles change across cruises?",gmo,gmo,1,"The competency question asks: ""Which people participated in multiple cruises, and did their roles change across cruises?""
 
 Let me identify the key entities and relationships needed:
 1. **People** - individuals who participate in cruises
@@ -8347,7 +8347,7 @@ The clear winner is **gmo** (KG-gmo) because it explicitly has:
 - The ability to query which persons are connected to multiple cruises via different roles
 
 The answer is ""gmo"".",1,1,1,1,
-142,Single select,GPT-OSS 120B,complex,ttl,cot,temp1.0,Which departments have the highest number of agents missing family name information?,core_scholar_rich,"core_scholar_rich, currkg, enslaved, gmo",0,"We need to produce a single set of triples for each resource, each with exactly three lines: <s> <p> <o>. No prefixes used; must use full URIs. For each subject (resource), list its properties and values, presumably all direct triples from the given data across all schemas? The user wants to ""provide a single set of triples for each resource using a minimalistic approach. In this triple set, do not use any prefix whatsoever! Use only full URIs. This should be a minimal representation for each node in the graph where every node is represented as an edge (triple). The output format must strictly follow three lines per node:
+142,Single select,GPT-OSS 120B,complex,ttl,rop,temp1.0,Which departments have the highest number of agents missing family name information?,core_scholar_rich,"core_scholar_rich, currkg, enslaved, gmo",0,"We need to produce a single set of triples for each resource, each with exactly three lines: <s> <p> <o>. No prefixes used; must use full URIs. For each subject (resource), list its properties and values, presumably all direct triples from the given data across all schemas? The user wants to ""provide a single set of triples for each resource using a minimalistic approach. In this triple set, do not use any prefix whatsoever! Use only full URIs. This should be a minimal representation for each node in the graph where every node is represented as an edge (triple). The output format must strictly follow three lines per node:
 
 <s> <p> <o>
 or
@@ -8525,7 +8525,7 @@ But must not use prefixes; include full URIs.
 Also ensure each line is a triple.
 
 Ok.",-1,-1,-1,-1,"- abandons KG selection and starts composing an unrelated schema response"
-143,Single select,Mistral Small 4 Final,complex,ttl,cot,temp1.0,Which departments have the highest number of agents missing family name information?,core_scholar_rich,no_kg,0,"The competency question asks:
+143,Single select,Mistral Small 4 Final,complex,ttl,rop,temp1.0,Which departments have the highest number of agents missing family name information?,core_scholar_rich,no_kg,0,"The competency question asks:
 ""Which departments have the highest number of agents missing family name information?""
 
 Breaking this down:
@@ -8582,7 +8582,7 @@ Looking at KG-enslaved schema context:
 Therefore, no single knowledge graph can answer this question based on the provided schema contexts.
 
 Answer: No KG can be selected based on the provided schema contexts.",0,1,1,1,"- identifies some relevant schema elements but incorrectly rejects the required composition"
-144,Single select,Qwen 3.8 27B,complex,ttl,cot,temp1.0,Which departments have the highest number of agents missing family name information?,core_scholar_rich,core_scholar_rich,1,"Let me analyze the competency question: ""Which departments have the highest number of agents missing family name information?""
+144,Single select,Qwen 3.8 27B,complex,ttl,rop,temp1.0,Which departments have the highest number of agents missing family name information?,core_scholar_rich,core_scholar_rich,1,"Let me analyze the competency question: ""Which departments have the highest number of agents missing family name information?""
 
 Key entities and relationships needed:
 1. **Departments** - a class representing academic/organizational departments
@@ -8736,15 +8736,15 @@ The clear winner is **KWG** (kg-kwg) because:
 4. The spatial relations connect hazards to places
 
 The answer is ""kwg"".",1,1,1,1,
-151,Single select,GPT-OSS 120B,moderate,axiom,cot,temp0.0,"What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?",enslaved,enslaved,1,"We need to select KG that can answer competency question: ""What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?"" So we need entities of enslaved individuals (persons) with labor contributions to construction projects. Need schema includes persons, occupations/roles, events like construction projects, participant role linking person to event with role ""labor"". Look at KG-enslaved schema: It has Person, Agent, Event, ParticipantRoleRecord, OccupationRecord, etc. There is ParticipantRoleRecord subclass of AgentRecord with property hasParticipantRoleType (ParticipantRoleTypes). Also Event has providesParticipantRole linking to ParticipantRoleRecord. So we can capture individuals who participated in events and their role types.
+151,Single select,GPT-OSS 120B,moderate,axiom,rop,temp0.0,"What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?",enslaved,enslaved,1,"We need to select KG that can answer competency question: ""What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?"" So we need entities of enslaved individuals (persons) with labor contributions to construction projects. Need schema includes persons, occupations/roles, events like construction projects, participant role linking person to event with role ""labor"". Look at KG-enslaved schema: It has Person, Agent, Event, ParticipantRoleRecord, OccupationRecord, etc. There is ParticipantRoleRecord subclass of AgentRecord with property hasParticipantRoleType (ParticipantRoleTypes). Also Event has providesParticipantRole linking to ParticipantRoleRecord. So we can capture individuals who participated in events and their role types.
 
 Construction projects like state capitol would be an Event type maybe ""construction"". Not explicit but could be represented as Event with name etc. The schema includes Event, atPlace, hasName, hasEventType (EventTypes). Could have construction project event. So enslaved KG seems appropriate.
 
 Other KGs: kwg is about environmental data; no persons or labor. currkg about education media; not relevant. gmo about agents roles but for research cruises etc; not about enslaved individuals. core_scholar_rich about publications, authors; not about enslaved individuals.
 
 Thus answer ""enslaved"".",1,1,1,1,
-152,Single select,Mistral Small 4 Final,moderate,axiom,cot,temp0.0,"What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?",enslaved,enslaved,1,,,,,,"- no thinking trace"
-153,Single select,Qwen 3.8 27B,moderate,axiom,cot,temp0.0,"What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?",enslaved,enslaved,1,"The competency question asks: ""What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?""
+152,Single select,Mistral Small 4 Final,moderate,axiom,rop,temp0.0,"What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?",enslaved,enslaved,1,,,,,,"- no thinking trace"
+153,Single select,Qwen 3.8 27B,moderate,axiom,rop,temp0.0,"What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?",enslaved,enslaved,1,"The competency question asks: ""What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?""
 
 Let me identify the main entities and relationships needed:
 1. Enslaved individuals (persons)
@@ -8789,13 +8789,13 @@ The clear winner is **enslaved**. It has:
 - OccupationRecord for labor types
 
 This is the only KG that specifically deals with enslaved people and their participation in events with defined roles.",1,1,1,1,
-154,Single select,GPT-OSS 120B,moderate,axiom,cot,temp1.0,How many modules belong to each category?,currkg,currkg,1,"We need to select KG that can answer ""How many modules belong to each category?"" Entities: Module, Category. Need relationship between module and category: In currkg schema, we have edu-ont:Module ⊑ ∃ edu-ont:belongTo edu-ont:Category; also edu-ont:Category ⊑ ∃ edu-ont:hasTitle etc., and also edu-ont:Category ⊑ ∃ edu-ont:belongTo⁻ edu-ont:Module (i.e., reverse). So we can count modules per category. The other KGs: kwg has many unrelated classes, no Module/Category. enslaved has no such concepts. gmo is about cruises etc., no Module/Category. core_scholar_rich also none.
+154,Single select,GPT-OSS 120B,moderate,axiom,rop,temp1.0,How many modules belong to each category?,currkg,currkg,1,"We need to select KG that can answer ""How many modules belong to each category?"" Entities: Module, Category. Need relationship between module and category: In currkg schema, we have edu-ont:Module ⊑ ∃ edu-ont:belongTo edu-ont:Category; also edu-ont:Category ⊑ ∃ edu-ont:hasTitle etc., and also edu-ont:Category ⊑ ∃ edu-ont:belongTo⁻ edu-ont:Module (i.e., reverse). So we can count modules per category. The other KGs: kwg has many unrelated classes, no Module/Category. enslaved has no such concepts. gmo is about cruises etc., no Module/Category. core_scholar_rich also none.
 
 Thus best KG: currkg.
 
 Return identifier exactly as appears in context labels: ""KG-currkg""? The label provided is ""KG-currkg schema context:"" but the identifier likely ""currkg"". In example they answered ""currkg"". So use ""currkg"".",1,1,1,1,
-155,Single select,Mistral Small 4 Final,moderate,axiom,cot,temp1.0,How many modules belong to each category?,currkg,core_scholar_rich,0,,,,,,"- no thinking trace"
-156,Single select,Qwen 3.8 27B,moderate,axiom,cot,temp1.0,How many modules belong to each category?,currkg,currkg,1,"The competency question is: ""How many modules belong to each category?""
+155,Single select,Mistral Small 4 Final,moderate,axiom,rop,temp1.0,How many modules belong to each category?,currkg,core_scholar_rich,0,,,,,,"- no thinking trace"
+156,Single select,Qwen 3.8 27B,moderate,axiom,rop,temp1.0,How many modules belong to each category?,currkg,currkg,1,"The competency question is: ""How many modules belong to each category?""
 
 Let me analyze the key entities and relationships needed:
 1. **Modules** - we need a concept/class for modules
@@ -9054,7 +9054,7 @@ The clear winner is **KG-gmo** (labeled as ""gmo"" in the context). It has:
 - `performedBy` linking roles to agents (including organizations)
 
 This is the most specific and complete schema support for the competency question.",1,1,1,1,
-163,Single select,GPT-OSS 120B,moderate,nen-axiom,cot,temp0.0,"Which persona is associated with which learning path, and what are the learning steps within that path?",currkg,currkg,1,"We need to select KG that can answer competency question:
+163,Single select,GPT-OSS 120B,moderate,nen-axiom,rop,temp0.0,"Which persona is associated with which learning path, and what are the learning steps within that path?",currkg,currkg,1,"We need to select KG that can answer competency question:
 
 ""Which persona is associated with which learning path, and what are the learning steps within that path?""
 
@@ -9073,8 +9073,8 @@ Thus KG-currkg matches question.
 Other KGs: gmo, core_scholar_rich none.
 
 Therefore answer should be ""currkg"". The identifier is given as ""KG-currkg"" in context label? In the list they wrote ""KG-currkg schema context:"" So identifier likely ""currkg""? They said return exactly one KG identifier as it appears in the context labels, such as ""kwg"" or ""enslaved"". For currkg, label is ""KG-currkg"". The pattern: earlier example used ""kwg"". So we should output ""currkg""? But they said ""as it appears in the context labels"". The label line: ""KG-currkg schema context:"" So identifier maybe ""currkg"" or ""KG-currkg"". In previous contexts, they had ""KG-kwg"", ""KG-enslaved"", ""KG-gmo"", ""KG-core_scholar_rich"". Likely the identifier is the part after KG-, e.g., ""kwg"", ""enslaved"", ""gmo"", ""core_scholar_rich"". In example they used ""kwg"". So we should output ""currkg""? The label is ""KG-currkg"". So answer: ""currkg"".",1,1,1,1,
-164,Single select,Mistral Small 4 Final,moderate,nen-axiom,cot,temp0.0,"Which persona is associated with which learning path, and what are the learning steps within that path?",currkg,no_kg,0,,,,,,"- no thinking trace"
-165,Single select,Qwen 3.8 27B,moderate,nen-axiom,cot,temp0.0,"Which persona is associated with which learning path, and what are the learning steps within that path?",currkg,currkg,1,"The competency question asks: ""Which persona is associated with which learning path, and what are the learning steps within that path?""
+164,Single select,Mistral Small 4 Final,moderate,nen-axiom,rop,temp0.0,"Which persona is associated with which learning path, and what are the learning steps within that path?",currkg,no_kg,0,,,,,,"- no thinking trace"
+165,Single select,Qwen 3.8 27B,moderate,nen-axiom,rop,temp0.0,"Which persona is associated with which learning path, and what are the learning steps within that path?",currkg,currkg,1,"The competency question asks: ""Which persona is associated with which learning path, and what are the learning steps within that path?""
 
 Let me identify the main entities and relationships needed:
 1. **Persona** - a class representing personas
@@ -9108,7 +9108,7 @@ This directly supports the competency question:
 **KG-core_scholar_rich**: This is about academic publications, authors, universities, departments. No persona, learning path, or learning step concepts. Not relevant.
 
 The clear winner is **currkg** (KG-currkg), which has all the necessary classes and relationships to answer the competency question directly.",1,1,1,1,
-166,Single select,GPT-OSS 120B,moderate,nen-axiom,cot,temp1.0,What tasks consist of at least X tasks?,no_kg,no_kg,1,"The task: Choose the KG best suited to answer competency question: ""What tasks consist of at least X tasks?""
+166,Single select,GPT-OSS 120B,moderate,nen-axiom,rop,temp1.0,What tasks consist of at least X tasks?,no_kg,no_kg,1,"The task: Choose the KG best suited to answer competency question: ""What tasks consist of at least X tasks?""
 
 Interpretation: The question asks about tasks and sub-tasks. It wants to retrieve tasks that have a certain number (at least X) of subtasks.
 
@@ -9127,8 +9127,8 @@ Thus the only candidate with some notion of composition is currkg: LearningPath 
 The question likely expects KG with concept ""Task"" and relationship ""hasSubtask"" or similar. None have that.
 
 Thus answer: No KG can be selected based on provided schema contexts.",1,1,1,1,
-167,Single select,Mistral Small 4 Final,moderate,nen-axiom,cot,temp1.0,What tasks consist of at least X tasks?,no_kg,no_kg,1,,,,,,"- no thinking trace"
-168,Single select,Qwen 3.8 27B,moderate,nen-axiom,cot,temp1.0,What tasks consist of at least X tasks?,no_kg,no_kg,1,"Let me analyze the competency question: ""What tasks consist of at least X tasks?""
+167,Single select,Mistral Small 4 Final,moderate,nen-axiom,rop,temp1.0,What tasks consist of at least X tasks?,no_kg,no_kg,1,,,,,,"- no thinking trace"
+168,Single select,Qwen 3.8 27B,moderate,nen-axiom,rop,temp1.0,What tasks consist of at least X tasks?,no_kg,no_kg,1,"Let me analyze the competency question: ""What tasks consist of at least X tasks?""
 
 This question is asking about entities (tasks) that contain/comprise at least X other tasks. This implies a hierarchical or compositional relationship where one task can be made up of multiple sub-tasks.
 
@@ -9431,7 +9431,7 @@ Let me reconsider - could ""behavior"" be interpreted more broadly?
 None of these KGs have a schema that directly supports answering ""What knowledge is in the database about X behavior?"" There's no class called ""Behavior,"" no property related to behavioral attributes, and no ontology focused on behavioral sciences or psychology.
 
 The answer should be: No KG can be selected based on the provided schema contexts.",1,1,1,1,
-175,Single select,GPT-OSS 120B,moderate,nen,cot,temp0.0,What tasks consist of at least X tasks?,no_kg,no_kg,1,"We need to answer competency question: ""What tasks consist of at least X tasks?"" This seems about hierarchical task composition. Need a KG that has entities like Task and relationships like consistsOf or hasSubTask etc.
+175,Single select,GPT-OSS 120B,moderate,nen,rop,temp0.0,What tasks consist of at least X tasks?,no_kg,no_kg,1,"We need to answer competency question: ""What tasks consist of at least X tasks?"" This seems about hierarchical task composition. Need a KG that has entities like Task and relationships like consistsOf or hasSubTask etc.
 
 Look through schemas:
 
@@ -9450,7 +9450,7 @@ Thus none have ""task"" entity. However maybe in currkg there is LearningStep wh
 But the question explicitly uses term ""tasks"". None schema mentions ""Task"". So likely answer: No KG can be selected.
 
 Thus output that phrase.",1,1,1,1,
-176,Single select,Mistral Small 4 Final,moderate,nen,cot,temp0.0,What tasks consist of at least X tasks?,no_kg,currkg,0,"The competency question is:
+176,Single select,Mistral Small 4 Final,moderate,nen,rop,temp0.0,What tasks consist of at least X tasks?,no_kg,currkg,0,"The competency question is:
 ""What tasks consist of at least X tasks?""
 
 Breaking down the requirements:
@@ -9498,7 +9498,7 @@ Between kwg and currkg:
 - **kwg** models observations and collections but does not explicitly model ""tasks"" consisting of other ""tasks"". The `hasMember` relationships are more about grouping observations rather than tasks.
 
 Therefore, the best knowledge graph to answer this question is **currkg**, as its schema directly supports hierarchical task structures through learning paths and steps.",0,1,1,0,"- selects KG(s) despite the CQ not being supported by the provided schemas"
-177,Single select,Qwen 3.8 27B,moderate,nen,cot,temp0.0,What tasks consist of at least X tasks?,no_kg,currkg,0,"The competency question is: ""What tasks consist of at least X tasks?""
+177,Single select,Qwen 3.8 27B,moderate,nen,rop,temp0.0,What tasks consist of at least X tasks?,no_kg,currkg,0,"The competency question is: ""What tasks consist of at least X tasks?""
 
 This question asks about tasks that contain/comprise a certain number of sub-tasks. I need to find which KG has a concept of ""tasks"" and a relationship showing composition (one task consisting of other tasks).
 
@@ -9551,7 +9551,7 @@ I think currkg is the better fit because:
 Actually, wait - let me reconsider. Neither KG explicitly has a class called ""Task."" The question uses the word ""tasks"" which could be interpreted broadly. In currkg, Events (Presentations, Tutorials, Workshops) could be considered tasks in an educational workflow. The `hasSubEvent` property directly supports asking ""what events consist of at least X sub-events.""
 
 I'll go with currkg as it has the most direct support for a compositional relationship where one entity type consists of multiple instances of itself (Event hasSubEvent Event), which maps to ""tasks consisting of tasks.""",0,1,1,0,"- selects KG(s) despite the CQ not being supported by the provided schemas"
-178,Single select,GPT-OSS 120B,moderate,nen,cot,temp1.0,What goals can be achieved from task X?,no_kg,no_kg,1,"We need to answer competency question: ""What goals can be achieved from task X?"" So we need a KG that includes concepts of tasks and goals. Look at schemas.
+178,Single select,GPT-OSS 120B,moderate,nen,rop,temp1.0,What goals can be achieved from task X?,no_kg,no_kg,1,"We need to answer competency question: ""What goals can be achieved from task X?"" So we need a KG that includes concepts of tasks and goals. Look at schemas.
 
 kwg schema seems about hazards, observations, etc. No explicit ""task"" or ""goal"". Likely not.
 
@@ -9570,7 +9570,7 @@ No KG contains a class named Goal. Search quickly: In kwg there is no Goal, but 
 Thus answer likely that none can be selected.
 
 Return specified phrase.",1,1,1,1,
-179,Single select,Mistral Small 4 Final,moderate,nen,cot,temp1.0,What goals can be achieved from task X?,no_kg,no_kg,1,"The competency question is:
+179,Single select,Mistral Small 4 Final,moderate,nen,rop,temp1.0,What goals can be achieved from task X?,no_kg,no_kg,1,"The competency question is:
 ""What goals can be achieved from task X?""
 
 Breaking this down:
@@ -9594,7 +9594,7 @@ None of the provided schemas seem to directly address this competency question i
 
 Therefore:
 No KG can be selected based on the provided schema contexts.",1,1,1,1,
-180,Single select,Qwen 3.8 27B,moderate,nen,cot,temp1.0,What goals can be achieved from task X?,no_kg,currkg,0,"The competency question is: ""What goals can be achieved from task X?""
+180,Single select,Qwen 3.8 27B,moderate,nen,rop,temp1.0,What goals can be achieved from task X?,no_kg,currkg,0,"The competency question is: ""What goals can be achieved from task X?""
 
 Let me analyze what entities and relationships are needed:
 1. ""task"" - a concept representing a task/activity
@@ -10063,7 +10063,7 @@ This is a perfect match! The question asks ""How many modules belong to each cat
 **KG-core_scholar_rich**: This is about scholarly publications, authors, universities. Has Publication, Article, etc. but no ""Module"" or ""Category"" in the sense of organizing modules into categories. Not relevant.
 
 The clear answer is **currkg**.",1,1,1,1,
-187,Single select,GPT-OSS 120B,moderate,ttl,cot,temp0.0,What are the task(s) that can be achieved by the presence of object o?,no_kg,"core_scholar_rich, currkg, gmo",0,"We need to produce a JSON list of objects each with ""class"", ""property"", ""range"". For each class in the schema, we must list its properties (both object and datatype) that have domain this class. Include inherited? Usually include all properties where domain includes subclass; but likely just direct ones defined under class. We'll extract from each schema.
+187,Single select,GPT-OSS 120B,moderate,ttl,rop,temp0.0,What are the task(s) that can be achieved by the presence of object o?,no_kg,"core_scholar_rich, currkg, gmo",0,"We need to produce a JSON list of objects each with ""class"", ""property"", ""range"". For each class in the schema, we must list its properties (both object and datatype) that have domain this class. Include inherited? Usually include all properties where domain includes subclass; but likely just direct ones defined under class. We'll extract from each schema.
 
 We have three schemas: KG-currkg, KG-gmo, KG-core_scholar_rich. Need to combine? The prompt says ""Given the following schema contexts"". So produce list for all classes across them.
 
@@ -10126,7 +10126,7 @@ Let's produce JSON array.
 Will be long but manageable.
 
 Proceed to craft answer.",-1,-1,-1,-1,"- abandons KG selection and starts composing an unrelated schema response"
-188,Single select,Mistral Small 4 Final,moderate,ttl,cot,temp0.0,What are the task(s) that can be achieved by the presence of object o?,no_kg,core_scholar_rich,0,"The competency question is:
+188,Single select,Mistral Small 4 Final,moderate,ttl,rop,temp0.0,What are the task(s) that can be achieved by the presence of object o?,no_kg,core_scholar_rich,0,"The competency question is:
 ""What are the task(s) that can be achieved by the presence of object o?""
 
 This seems to ask about tasks (or functions/operations) associated with an object or entity.
@@ -10258,7 +10258,7 @@ This seems most aligned with KG-core_scholar which models:
 So if we interpret ""presence of object o"" as being in certain states/processes, then tasks could be modeled via ProcessState.
 
 Therefore, based on the schema contexts provided, KG-core_scholar appears to have the most relevant modeling for this competency question about tasks associated with objects.",0,1,1,0,"- selects KG(s) despite the CQ not being supported by the provided schemas"
-189,Single select,Qwen 3.8 27B,moderate,ttl,cot,temp0.0,What are the task(s) that can be achieved by the presence of object o?,no_kg,no_kg,1,"The competency question is: ""What are the task(s) that can be achieved by the presence of object o?""
+189,Single select,Qwen 3.8 27B,moderate,ttl,rop,temp0.0,What are the task(s) that can be achieved by the presence of object o?,no_kg,no_kg,1,"The competency question is: ""What are the task(s) that can be achieved by the presence of object o?""
 
 Let me analyze what this question is asking:
 - It asks about ""tasks"" that can be achieved
@@ -10336,7 +10336,7 @@ In KG-kwg:
 I'm going to conclude that none of these KGs have the specific schema elements needed to answer ""What are the task(s) that can be achieved by the presence of object o?"" There's no Task class, no property linking objects to tasks they enable.
 
 My answer should be: ""No KG can be selected based on the provided schema contexts.""",1,1,1,1,
-190,Single select,GPT-OSS 120B,moderate,ttl,cot,temp1.0,"What people participated in each cruise, and what roles did they have?",gmo,invalid_prediction,0,"We need to produce a new context that includes definitions of three objects and their properties, using the style of the provided contexts. Should be in Turtle format? The examples show RDF/Turtle with prefixes and ontology declarations.
+190,Single select,GPT-OSS 120B,moderate,ttl,rop,temp1.0,"What people participated in each cruise, and what roles did they have?",gmo,invalid_prediction,0,"We need to produce a new context that includes definitions of three objects and their properties, using the style of the provided contexts. Should be in Turtle format? The examples show RDF/Turtle with prefixes and ontology declarations.
 
 The task: ""Give me a context where I can see definition of these objects along with its properties - 1) 'Brittany Sneed' (type: Person), (full name: Brittney Sneed), (has the position of: Dean, Vice President for Academic Affairs). 2) 'University of North Carolina at Charlotte' (type: University, location: Charlotte, NC). 3) 'College of Health & Human Services', (type: College, has the dean in its position: Brittany Sneed. Also it should contain some other properties that can describe the relations between these objects.""
 
@@ -10412,7 +10412,7 @@ ex:NC a ex:State ; rdfs:label ""North Carolina""@en.
 Add comments.
 
 Now produce final answer with full Turtle.",-1,-1,-1,-1,"- response does not complete a valid KG selection"
-191,Single select,Mistral Small 4 Final,moderate,ttl,cot,temp1.0,"What people participated in each cruise, and what roles did they have?",gmo,gmo,1,"The competency question asks:
+191,Single select,Mistral Small 4 Final,moderate,ttl,rop,temp1.0,"What people participated in each cruise, and what roles did they have?",gmo,gmo,1,"The competency question asks:
 ""What people participated in each cruise, and what roles did they have?""
 
 Step 1: Identify main entities and relationships
@@ -10462,7 +10462,7 @@ Step 3: Determine best fit
 Therefore, the best fit for modeling people participating in each cruise with their roles is KG-gmo because it includes explicit classes like Cruise and Trajectory, as well as Person with role participation relations such as performsAgentRole, which directly support answering the competency question about who participated in each cruise and what roles they had.
 
 Final answer: gmo",1,1,1,1,
-192,Single select,Qwen 3.8 27B,moderate,ttl,cot,temp1.0,"What people participated in each cruise, and what roles did they have?",gmo,gmo,1,"The competency question asks: ""What people participated in each cruise, and what roles did they have?""
+192,Single select,Qwen 3.8 27B,moderate,ttl,rop,temp1.0,"What people participated in each cruise, and what roles did they have?",gmo,gmo,1,"The competency question asks: ""What people participated in each cruise, and what roles did they have?""
 
 Let me identify the main entities and relationships needed:
 1. **People** - individuals who participate
@@ -10657,7 +10657,7 @@ The clear winner is **kwg**, which has:
 5. Vulnerability indices as health-related attributes of places
 
 The answer is clearly ""kwg"".",1,1,1,1,
-199,Single select,GPT-OSS 120B,simple,axiom,cot,temp0.0,What are all available authors?,core_scholar_rich,core_scholar_rich,1,"We need to answer competency question: ""What are all available authors?"" Determine which KG schema includes concept of Author and ability to list all instances. Look at schemas:
+199,Single select,GPT-OSS 120B,simple,axiom,rop,temp0.0,What are all available authors?,core_scholar_rich,core_scholar_rich,1,"We need to answer competency question: ""What are all available authors?"" Determine which KG schema includes concept of Author and ability to list all instances. Look at schemas:
 
 KG-kwg: No author class.
 
@@ -10674,8 +10674,8 @@ Thus two KGs have Author: currkg and core_scholar_rich. Need choose the one with
 We need pick single best KG. Evaluate specificity: core_scholar_rich schema defines Author with relationship to Publication (submits) and advisedBy etc. It seems more detailed for scholarly domain. The question ""What are all available authors?"" likely about a dataset of scholars. So core_scholar_rich is better.
 
 Thus answer identifier: coresr? Actually KG identifier given as ""KG-core_scholar_rich"". In context label it's ""KG-core_scholar_rich"". Need exact identifier as appears in context labels. The label line says ""KG-core_scholar_rich schema context:"" So identifier likely ""core_scholar_rich""? But they said return exactly one KG identifier as it appears in the context labels, such as ""kwg"" or ""enslaved"". For each KG they gave short identifiers: kwg, enslaved, currkg, gmo, core_scholar_rich? The label is ""KG-core_scholar_rich schema context:"" So maybe identifier is ""core_scholar_rich""? But pattern earlier: ""KG-kwg schema context:"", ""KG-enslaved schema context:"", ""KG-currkg schema context:"", ""KG-gmo schema context:"", ""KG-core_scholar_rich schema context:"". The short identifiers likely are after KG- prefix: kwg, enslaved, currkg, gmo, core_scholar_rich. So answer should be ""core_scholar_rich"".",1,1,1,1,
-200,Single select,Mistral Small 4 Final,simple,axiom,cot,temp0.0,What are all available authors?,core_scholar_rich,core_scholar_rich,1,,,,,,"- no thinking trace"
-201,Single select,Qwen 3.8 27B,simple,axiom,cot,temp0.0,What are all available authors?,core_scholar_rich,currkg,0,"The competency question is: ""What are all available authors?""
+200,Single select,Mistral Small 4 Final,simple,axiom,rop,temp0.0,What are all available authors?,core_scholar_rich,core_scholar_rich,1,,,,,,"- no thinking trace"
+201,Single select,Qwen 3.8 27B,simple,axiom,rop,temp0.0,What are all available authors?,core_scholar_rich,currkg,0,"The competency question is: ""What are all available authors?""
 
 Let me analyze what this question requires:
 - We need to find a KG that has an ""Author"" class or concept
@@ -10744,7 +10744,7 @@ I'll go with **currkg** as it has the most straightforward representation where 
 Wait, let me reconsider. In core_scholar_rich, even though Author is a Role, you can still simply query for all instances of coresr-ont:Author. The fact that it's also a Role doesn't prevent listing all authors. Both are equally valid.
 
 I'll go with **currkg** because the Author class there is more directly and simply an entity (with just a name), making ""all available authors"" the most natural query against it.",1,1,1,1,"- gives a plausible rationale but omits core scholar and adds unsupported currkg"
-202,Single select,GPT-OSS 120B,simple,axiom,cot,temp1.0,What are all the available population counts of enslaved people by place and year?,enslaved,enslaved,1,"We need to answer competency question: ""What are all the available population counts of enslaved people by place and year?"" This requires data about population counts, enslaved people, with location (place) and year. Which KG includes such schema? Likely ""enslaved"" KG deals with records about enslaved individuals, events, places etc. Does it have population count? It has AgeRecord, Person, etc but not explicit ""population counts"". Might include some aggregated data maybe via AgentRecord with temporal extent and place; could represent population counts? Not clear.
+202,Single select,GPT-OSS 120B,simple,axiom,rop,temp1.0,What are all the available population counts of enslaved people by place and year?,enslaved,enslaved,1,"We need to answer competency question: ""What are all the available population counts of enslaved people by place and year?"" This requires data about population counts, enslaved people, with location (place) and year. Which KG includes such schema? Likely ""enslaved"" KG deals with records about enslaved individuals, events, places etc. Does it have population count? It has AgeRecord, Person, etc but not explicit ""population counts"". Might include some aggregated data maybe via AgentRecord with temporal extent and place; could represent population counts? Not clear.
 
 KWG includes census observable property totalPopulation etc. In kwg schema there is CensusObservableProperty (totalPopulation) and CensusACS5YearEstimatesObservation, ObservationCollection etc. That seems about census counts, not specifically enslaved people. But the question asks ""population counts of enslaved people"". The enslaved KG might have data on individuals but not aggregated counts. However could derive count via records? Schema doesn't include population count property.
 
@@ -10759,8 +10759,8 @@ Given the schemas, the only one that mentions population is kwg (census). Howeve
 Nevertheless, the question specifically about enslaved people; likely the appropriate KG is ""enslaved"". Even if schema doesn't have count attribute, you could derive count by counting Person records per place and year using temporal extent. That fits: Enslaved KG has Place, TemporalExtent (year). You can query number of persons at a place-year.
 
 Thus answer: enslaved.",1,1,1,1,
-203,Single select,Mistral Small 4 Final,simple,axiom,cot,temp1.0,What are all the available population counts of enslaved people by place and year?,enslaved,enslaved,1,,,,,,"- no thinking trace"
-204,Single select,Qwen 3.8 27B,simple,axiom,cot,temp1.0,What are all the available population counts of enslaved people by place and year?,enslaved,enslaved,1,"The competency question asks: ""What are all the available population counts of enslaved people by place and year?""
+203,Single select,Mistral Small 4 Final,simple,axiom,rop,temp1.0,What are all the available population counts of enslaved people by place and year?,enslaved,enslaved,1,,,,,,"- no thinking trace"
+204,Single select,Qwen 3.8 27B,simple,axiom,rop,temp1.0,What are all the available population counts of enslaved people by place and year?,enslaved,enslaved,1,"The competency question asks: ""What are all the available population counts of enslaved people by place and year?""
 
 Let me analyze what entities and relationships are needed:
 1. Population counts (numerical data)
@@ -10975,7 +10975,7 @@ Wait, looking more carefully at the labels:
 - ""KG-core_scholar_rich schema context"" → core_scholar_rich
 
 The answer is ""currkg"".",1,1,1,1,
-211,Single select,GPT-OSS 120B,simple,nen-axiom,cot,temp0.0,What are all available cruises or expeditions?,gmo,gmo,1,"We need to select KG that can answer competency question: ""What are all available cruises or expeditions?"" Need entities representing cruises/expeditions. Look at schemas.
+211,Single select,GPT-OSS 120B,simple,nen-axiom,rop,temp0.0,What are all available cruises or expeditions?,gmo,gmo,1,"We need to select KG that can answer competency question: ""What are all available cruises or expeditions?"" Need entities representing cruises/expeditions. Look at schemas.
 
 KG-kwg: contains many hazard, fire etc. Not about cruises.
 
@@ -10988,8 +10988,8 @@ KG-gmo: This is about marine geoscience? Contains class gmo:Cruise with properti
 KG-core_scholar_rich: about publications; no cruise.
 
 Thus answer should be ""gmo"". The identifier in context label is ""KG-gmo schema context:"" but the KG identifier likely ""gmo""? In example they used ""kwg"" for KG-kwg. So we output ""gmo"".",1,1,1,1,
-212,Single select,Mistral Small 4 Final,simple,nen-axiom,cot,temp0.0,What are all available cruises or expeditions?,gmo,no_kg,0,,,,,,"- no thinking trace"
-213,Single select,Qwen 3.8 27B,simple,nen-axiom,cot,temp0.0,What are all available cruises or expeditions?,gmo,gmo,1,"The competency question is: ""What are all available cruises or expeditions?""
+212,Single select,Mistral Small 4 Final,simple,nen-axiom,rop,temp0.0,What are all available cruises or expeditions?,gmo,no_kg,0,,,,,,"- no thinking trace"
+213,Single select,Qwen 3.8 27B,simple,nen-axiom,rop,temp0.0,What are all available cruises or expeditions?,gmo,gmo,1,"The competency question is: ""What are all available cruises or expeditions?""
 
 Let me analyze what entities and relationships are needed:
 - The main entity is ""cruises"" or ""expeditions"" - these are maritime/oceanographic voyages
@@ -11012,7 +11012,7 @@ Now let me compare the candidate KGs:
 5. **KG-core_scholar_rich**: This is about academic publications, authors, universities, departments. No concept of cruises or expeditions.
 
 The answer is clearly **KG-gmo** because it explicitly contains the `gmo:Cruise` class with all its associated properties and relationships. The question asks about ""cruises or expeditions"" and the GMO schema directly supports this with its Cruise entity.",1,1,1,1,
-214,Single select,GPT-OSS 120B,simple,nen-axiom,cot,temp1.0,What are the dependent tasks for task z?,no_kg,currkg,0,"We need to answer competency question: ""What are the dependent tasks for task z?"" Need a KG that contains tasks and dependencies. Look at schemas.
+214,Single select,GPT-OSS 120B,simple,nen-axiom,rop,temp1.0,What are the dependent tasks for task z?,no_kg,currkg,0,"We need to answer competency question: ""What are the dependent tasks for task z?"" Need a KG that contains tasks and dependencies. Look at schemas.
 
 KG-kwg is about hazards, observations etc., no notion of tasks. No task entities.
 
@@ -11029,8 +11029,8 @@ Thus the most appropriate KG likely ""kwg""? No. ""enslaved""? no. ""currkg"" ma
 Check schema: edu-ont:LearningStep, edu-ont:hasNextLearningStep, edu-ont:hasPreviousLearningStep. Yes.
 
 Thus answer should be ""currkg"". The identifier given in context: ""KG-currkg"". The instruction says return exactly one KG identifier as it appears in the context labels, such as ""kwg"" or ""enslaved"". For currkg it's labeled ""KG-currkg schema context:"" So identifier likely ""currkg"". In earlier examples they used ""core_scholar"". So we should output ""currkg"".",1,1,0,0,"- selects KG(s) despite the CQ not being supported by the provided schemas"
-215,Single select,Mistral Small 4 Final,simple,nen-axiom,cot,temp1.0,What are the dependent tasks for task z?,no_kg,no_kg,1,,,,,,"- no thinking trace"
-216,Single select,Qwen 3.8 27B,simple,nen-axiom,cot,temp1.0,What are the dependent tasks for task z?,no_kg,currkg,0,"The competency question is: ""What are the dependent tasks for task z?""
+215,Single select,Mistral Small 4 Final,simple,nen-axiom,rop,temp1.0,What are the dependent tasks for task z?,no_kg,no_kg,1,,,,,,"- no thinking trace"
+216,Single select,Qwen 3.8 27B,simple,nen-axiom,rop,temp1.0,What are the dependent tasks for task z?,no_kg,currkg,0,"The competency question is: ""What are the dependent tasks for task z?""
 
 Let me analyze what this question requires:
 1. An entity called ""task"" (specifically ""task z"")
@@ -11368,7 +11368,7 @@ The clear winner is **KG-kwg** because it explicitly contains:
 - The observation pattern connecting these (CensusACS5YearEstimatesObservationCollection → USCensusMSA, PublicHealthObservationCollection → AdministrativeRegion)
 
 This directly and completely supports the competency question about demographic attributes associated with geographical places.",1,1,1,1,
-223,Single select,GPT-OSS 120B,simple,nen,cot,temp0.0,What are all available publications and their DOI values?,core_scholar_rich,core_scholar_rich,1,"We need to select KG that can answer ""What are all available publications and their DOI values?"" Need entities Publication and DOI. Look at schemas:
+223,Single select,GPT-OSS 120B,simple,nen,rop,temp0.0,What are all available publications and their DOI values?,core_scholar_rich,core_scholar_rich,1,"We need to select KG that can answer ""What are all available publications and their DOI values?"" Need entities Publication and DOI. Look at schemas:
 
 - kwg: no publication concept.
 - enslaved: about agents, events; no publication/DOI.
@@ -11377,8 +11377,8 @@ This directly and completely supports the competency question about demographic 
 - core_scholar_rich: has coresr-ont:Publication and coresr-ont:hasIdentifier linking to coresr-ont:DOI, also coresr-ont:doiAsString attribute. So this KG supports publications and DOI.
 
 Thus answer ""core_scholar_rich"". The identifier is exactly as appears in context label: ""KG-core_scholar_rich""? Actually the label given is ""KG-core_scholar_rich schema context:"" but earlier they used identifiers like ""kg-...""? In other contexts, they gave labels: KG-kwg, KG-enslaved, KG-currkg, KG-gmo, KG-core_scholar_rich. So identifier likely ""KG-core_scholar_rich"". Return that exactly.",1,1,1,1,
-224,Single select,Mistral Small 4 Final,simple,nen,cot,temp0.0,What are all available publications and their DOI values?,core_scholar_rich,enslaved,0,,,,,,"- no thinking trace"
-225,Single select,Qwen 3.8 27B,simple,nen,cot,temp0.0,What are all available publications and their DOI values?,core_scholar_rich,core_scholar_rich,1,"The competency question asks: ""What are all available publications and their DOI values?""
+224,Single select,Mistral Small 4 Final,simple,nen,rop,temp0.0,What are all available publications and their DOI values?,core_scholar_rich,enslaved,0,,,,,,"- no thinking trace"
+225,Single select,Qwen 3.8 27B,simple,nen,rop,temp0.0,What are all available publications and their DOI values?,core_scholar_rich,core_scholar_rich,1,"The competency question asks: ""What are all available publications and their DOI values?""
 
 Let me identify the main entities and relationships needed:
 1. Publications - a class representing publications
@@ -11403,7 +11403,7 @@ Now let me compare each KG schema:
 This is clearly the most direct and complete match for the competency question. It has both the Publication class and the DOI class with a property linking them (`hasIdentifier`) and a property to get the actual DOI value (`doiAsString`).
 
 The answer is `core_scholar_rich`.",1,1,1,1,
-226,Single select,GPT-OSS 120B,simple,nen,cot,temp1.0,What are the different workplace behaviors?,no_kg,no_kg,1,"The question: ""What are the different workplace behaviors?"" We need a KG that has concepts about workplace behaviors. Look at schemas.
+226,Single select,GPT-OSS 120B,simple,nen,rop,temp1.0,What are the different workplace behaviors?,no_kg,no_kg,1,"The question: ""What are the different workplace behaviors?"" We need a KG that has concepts about workplace behaviors. Look at schemas.
 
 kg-kwg is about hazards, environment etc - no workplace behavior.
 
@@ -11422,8 +11422,8 @@ Enslaved includes OccupationRecord which might be workplace but not behavior.
 Maybe there is a hidden class like ""Behavior"" none listed. So likely no KG can answer.
 
 Thus output: No KG can be selected based on the provided schema contexts.",1,1,1,1,
-227,Single select,Mistral Small 4 Final,simple,nen,cot,temp1.0,What are the different workplace behaviors?,no_kg,enslaved,0,,,,,,"- no thinking trace"
-228,Single select,Qwen 3.8 27B,simple,nen,cot,temp1.0,What are the different workplace behaviors?,no_kg,no_kg,1,"The competency question is: ""What are the different workplace behaviors?""
+227,Single select,Mistral Small 4 Final,simple,nen,rop,temp1.0,What are the different workplace behaviors?,no_kg,enslaved,0,,,,,,"- no thinking trace"
+228,Single select,Qwen 3.8 27B,simple,nen,rop,temp1.0,What are the different workplace behaviors?,no_kg,no_kg,1,"The competency question is: ""What are the different workplace behaviors?""
 
 Let me analyze what this question is asking about:
 - It's asking about ""workplace behaviors"" - types/categories of behaviors in a workplace context.
@@ -11878,7 +11878,7 @@ Let me analyze each KG schema for its ability to answer this question:
 5. **KG-core_scholar_rich**: This is about scholarly publications, authors, DOIs, etc. It has Publication and Article classes but not specifically ""media resources"" in the sense of types like video, podcast, transcript, article. The Publication class has a PublicationType, but that's about publication types (journal article, conference paper, etc.), not media resource types. Not as directly relevant to ""types of media resources.""
 
 The clear winner is **KG-currkg** because it explicitly defines `Media` as a class with the comment describing it as a ""learning resource"" and has explicit subclasses (Article, Podcast, Transcript, Video) that represent different types of media resources. This directly answers the competency question about ""different types of media resources.""",1,1,1,1,
-235,Single select,GPT-OSS 120B,simple,ttl,cot,temp0.0,What are the classifications/categories of a set of objects?,no_kg,"core_scholar_rich, currkg, gmo",0,"We need to produce a JSON list of objects each with ""class"", ""property"", ""range"". For each class in the schema, we must list its properties (both object and datatype) that have domain this class. Include inherited? Usually include all properties where domain includes subclass; but likely just direct ones defined under class. We'll extract from each schema.
+235,Single select,GPT-OSS 120B,simple,ttl,rop,temp0.0,What are the classifications/categories of a set of objects?,no_kg,"core_scholar_rich, currkg, gmo",0,"We need to produce a JSON list of objects each with ""class"", ""property"", ""range"". For each class in the schema, we must list its properties (both object and datatype) that have domain this class. Include inherited? Usually include all properties where domain includes subclass; but likely just direct ones defined under class. We'll extract from each schema.
 
 We have three schemas: KG-currkg, KG-gmo, KG-core_scholar_rich. Need to combine? The prompt says ""Given the following schema contexts"". So produce list for all classes across them.
 
@@ -11941,7 +11941,7 @@ Let's produce JSON array.
 Will be long but manageable.
 
 Proceed to craft answer.",1,0,-1,-1,"- abandons KG selection and starts composing an unrelated schema response"
-236,Single select,Mistral Small 4 Final,simple,ttl,cot,temp0.0,What are the classifications/categories of a set of objects?,no_kg,currkg,0,"The competency question asks for the classifications/categories of a set of objects. This means we need to identify which knowledge graph provides explicit class hierarchies or category structures that can directly answer what types/classes things belong to.
+236,Single select,Mistral Small 4 Final,simple,ttl,rop,temp0.0,What are the classifications/categories of a set of objects?,no_kg,currkg,0,"The competency question asks for the classifications/categories of a set of objects. This means we need to identify which knowledge graph provides explicit class hierarchies or category structures that can directly answer what types/classes things belong to.
 
 Looking at the provided schema contexts:
 
@@ -11970,7 +11970,7 @@ Among these, the **currkg** schema context explicitly defines a class hierarchy 
 The other KGs either have specific domain feature types (kwg) or controlled vocabularies focused on roles/relationships rather than general category structures.
 
 Therefore, the single best knowledge graph for answering classifications/categories of objects is **currkg**.",1,1,1,1,"- selects KG(s) despite the CQ not being supported by the provided schemas"
-237,Single select,Qwen 3.8 27B,simple,ttl,cot,temp0.0,What are the classifications/categories of a set of objects?,no_kg,currkg,0,"The competency question is: ""What are the classifications/categories of a set of objects?""
+237,Single select,Qwen 3.8 27B,simple,ttl,rop,temp0.0,What are the classifications/categories of a set of objects?,no_kg,currkg,0,"The competency question is: ""What are the classifications/categories of a set of objects?""
 
 Let me analyze what this question requires:
 - It asks about ""classifications"" or ""categories"" - meaning type/classification information
@@ -12038,7 +12038,7 @@ Actually, let me reconsider. The question says ""a set of objects"" - this is ve
 KG-currkg: `belongTo` (Module → Category) - ""Represents the relation of a module to the category it belongs to."" The Category class is explicitly about categorization. This is the most literal match.
 
 I'll go with KG-currkg as it has the most explicit and direct modeling of ""categories of objects"" with a dedicated Category class and belongTo property.",1,1,1,1,"- selects KG(s) despite the CQ not being supported by the provided schemas"
-238,Single select,GPT-OSS 120B,simple,ttl,cot,temp1.0,What levels are assigned to each module?,currkg,"core_scholar_rich, currkg, enslaved, gmo",0,"We have four KG schemas each with different namespaces:
+238,Single select,GPT-OSS 120B,simple,ttl,rop,temp1.0,What levels are assigned to each module?,currkg,"core_scholar_rich, currkg, enslaved, gmo",0,"We have four KG schemas each with different namespaces:
 
 - KG-eswc/schema context uses namespace: `http://purl.org/eswc/ontology/` and prefix `eswc`. Also mentions ""schema context"" includes a bunch of triples, many property definitions.
 
@@ -12094,7 +12094,7 @@ We can also provide namespace prefix for integrated: `int:` maybe `<https://exam
 We'll produce concise TTL.
 
 Let's craft answer.",1,1,-1,-1,"- adds core scholar and enslaved and gmo without establishing their contribution to the CQ and deviated ffrom the task"
-239,Single select,Mistral Small 4 Final,simple,ttl,cot,temp1.0,What levels are assigned to each module?,currkg,currkg,1,"The competency question asks: ""What levels are assigned to each module?""
+239,Single select,Mistral Small 4 Final,simple,ttl,rop,temp1.0,What levels are assigned to each module?,currkg,currkg,1,"The competency question asks: ""What levels are assigned to each module?""
 
 Breaking this down:
 1. The main entity is ""module"" (a unit of learning content).
@@ -12141,7 +12141,7 @@ Therefore:
 The KG-currkg schema explicitly includes classes for Module and Level, with a property (edu-ont:hasLevel) directly linking a module to its difficulty level. This makes it the most suitable candidate for answering the competency question about what levels are assigned to each module.
 
 Answer: currkg",1,1,1,1,
-240,Single select,Qwen 3.8 27B,simple,ttl,cot,temp1.0,What levels are assigned to each module?,currkg,currkg,1,"The competency question is: ""What levels are assigned to each module?""
+240,Single select,Qwen 3.8 27B,simple,ttl,rop,temp1.0,What levels are assigned to each module?,currkg,currkg,1,"The competency question is: ""What levels are assigned to each module?""
 
 Let me analyze what entities and relationships are needed:
 - ""modules"" - a class representing modules

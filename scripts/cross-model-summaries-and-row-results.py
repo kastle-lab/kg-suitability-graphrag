@@ -593,8 +593,8 @@ def _canonicalize_representation(raw_rep: str) -> str:
 def parse_local_filename_metadata(filename: str, model_name: str) -> Dict[str, Any]:
     """
     Parse local model filenames formatted like:
-      kg_mul_sel__cq-3bridge_kwg_gmo_core_scholar__kg-kwg-enslaved-currkg-gmo-core_scholar_rich__rep-ttl__cot__1.0__model-qwen3.8-27b-bf16.jsonl
-      kg_sel__cq-kwg-enslaved-currkg-gmo-core_scholar_rich-consolidated_kgs__kg-kwg-enslaved-currkg-gmo-core_scholar_rich-consolidated_kgs__rep-ttl__cot__1.0__model-qwen3.8-27b-bf16.jsonl
+      kg_mul_sel__cq-3bridge_kwg_gmo_core_scholar__kg-kwg-enslaved-currkg-gmo-core_scholar_rich__rep-ttl__rop__1.0__model-qwen3.8-27b-bf16.jsonl
+      kg_sel__cq-kwg-enslaved-currkg-gmo-core_scholar_rich-consolidated_kgs__kg-kwg-enslaved-currkg-gmo-core_scholar_rich-consolidated_kgs__rep-ttl__rop__1.0__model-qwen3.8-27b-bf16.jsonl
     """
     stem = Path(filename).stem
     parts = stem.split("__")
