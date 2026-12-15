@@ -1,0 +1,21 @@
+task,method,fold,train_n,test_n,threshold
+single,TF-IDF cosine,1,84,21,0.035
+single,TF-IDF cosine,2,84,21,0.035
+single,TF-IDF cosine,3,84,21,0.035
+single,TF-IDF cosine,4,84,21,0.035
+single,TF-IDF cosine,5,84,21,0.035
+single,OWL2Vec* cosine,1,84,21,0.6600000000000001
+single,OWL2Vec* cosine,2,84,21,0.6600000000000001
+single,OWL2Vec* cosine,3,84,21,0.6600000000000001
+single,OWL2Vec* cosine,4,84,21,0.6600000000000001
+single,OWL2Vec* cosine,5,84,21,0.6600000000000001
+multi,TF-IDF cosine,1,98,24,0.035
+multi,TF-IDF cosine,2,97,25,0.04
+multi,TF-IDF cosine,3,98,24,0.035
+multi,TF-IDF cosine,4,97,25,0.035
+multi,TF-IDF cosine,5,98,24,0.035
+multi,OWL2Vec* cosine,1,98,24,0.74
+multi,OWL2Vec* cosine,2,97,25,0.74
+multi,OWL2Vec* cosine,3,98,24,0.6950000000000001
+multi,OWL2Vec* cosine,4,97,25,0.74
+multi,OWL2Vec* cosine,5,98,24,0.7450000000000001

@@ -1,0 +1,39 @@
+{
+  "artifact_type": "scikit-learn TfidfVectorizer",
+  "candidate_kg_order": [
+    "core_scholar_rich",
+    "currkg",
+    "enslaved",
+    "gmo",
+    "kwg"
+  ],
+  "fitted_on": "The five candidate NEN schema documents only; no CQ text or labels.",
+  "schema_nen_sha256": {
+    "core_scholar_rich": "a361184b29dfcdeedab7495f1198fd97ca519eb1ec3d893b3008c20910f34eac",
+    "currkg": "7c01ea675e0d738dd7c74e7a3485c57d4808ae8d04feccfe273df9b3c8a8322e",
+    "enslaved": "0a52b11dbc28d37d565013f83fe704172d4f4215c0a17bb5ecc8043a0ffc9440",
+    "gmo": "cf98eb389ef9fab74c0ac53953803476f5a6fd03bb860bd948fe6b81288d8dfd",
+    "kwg": "ecf1afbdb841548937d8cc9951111345cb9a0fef6e521350cb5d4511ebe0140c"
+  },
+  "vectorizer_parameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "norm": "l2",
+    "token_pattern": "(?u)\\b\\w+\\b",
+    "lowercase": true
+  },
+  "vocabulary_size": 2564,
+  "vectorizer_sha256": "7e8ac3a6b5072280744cc2af9740d6a2242165b63e073c3ec5172a43df43e075",
+  "candidate_schema_matrix_sha256": "ab70875bdf175e6a88f31905d160af54b6e438a4f94e29cb4a1d155e1a6031fc",
+  "candidate_schema_matrix_shape": [
+    5,
+    2564
+  ],
+  "python_version": "3.12.6",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "scikit_learn_version": "1.8.0",
+  "joblib_version": "1.5.3"
+}

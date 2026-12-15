@@ -1,0 +1,6 @@
+kg,original_triples,removed_imports,seed_classes,seed_individuals,declared_candidate_iris,projection_triples,walks,axioms,uri_sentences,literal_sentences,mixture_sentences,embedded_candidate_iris,candidate_embedding_coverage
+core_scholar_rich,1011,0,30,0,77,237,504,85,589,619,589,77,1.0
+currkg,678,0,27,32,53,277,1033,83,1116,1160,1116,53,1.0
+enslaved,1195,0,44,0,115,154,882,121,1003,1003,1003,115,1.0
+gmo,2242,2,81,0,199,575,2028,231,2259,2301,2259,185,0.9296482412060302
+kwg,3761,0,331,280,508,2626,32988,761,33749,34100,33749,388,0.7637795275590551

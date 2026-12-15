@@ -10,8 +10,10 @@ This directory contains helper scripts and notebooks for preprocessing schemas, 
 * `kgsel_evaluator.py` — Evaluates single- and multi-bridge KG-selection JSONL outputs and writes metrics and row-level result files.
 * `latex_to_dl.py` — Converts LaTeX description logic axioms into plain text, optionally adding prefixes from a Turtle schema.
 * `ollama_interface.py` — Provides an Ollama client wrapper and utilities for running and recording model experiments.
+* `representation_failure_analysis.py` — Reproduces representation-level accuracy, response-validity, and rejection diagnostics from evaluated row-level results.
 * `run_with_openai.ipynb` — Notebook for configuring and running KG-selection experiment batches with an OpenAI-compatible client.
 * `test_run.py` — Script for assembling schema contexts, prompt assets, and KG-selection experiment configurations.
+* `llm_independent_baselines/` — Reproducible runners for fresh TF-IDF and adapted OWL2Vec* KG-selection baselines.
 * `README.md` — Readme file for this directory.
 
 ## Expected Input Structure

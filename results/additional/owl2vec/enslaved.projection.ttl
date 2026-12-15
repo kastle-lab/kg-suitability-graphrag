@@ -1,0 +1,195 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix ns1: <https://enslaved.org/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix owl2vec: <http://www.semanticweb.org/owl2vec#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://enslaved.org/ontology> dc:title "The Enslaved Ontology"^^xsd:string .
+
+rdfs:Datatype owl2vec:typeOf xsd:date .
+
+xsd:date a rdfs:Datatype .
+
+ns1:Match rdfs:subClassOf ns1:EntityWithProvenance ;
+    ns1:hasMatchType ns1:MatchType ;
+    ns1:matches owl:Thing .
+
+ns1:Organization rdfs:subClassOf ns1:Agent .
+
+ns1:Person rdfs:subClassOf ns1:Agent ;
+    ns1:hasAgeRecord ns1:AgeRecord ;
+    ns1:hasOccupationRecord ns1:OccupationRecord ;
+    ns1:hasOriginRecord ns1:OriginRecord ;
+    ns1:hasPersonRecord ns1:PersonRecord ;
+    ns1:hasPersonStatusRecord ns1:PersonStatusRecord ;
+    ns1:hasRaceRecord ns1:RaceRecord ;
+    ns1:hasSexRecord ns1:SexRecord .
+
+ns1:ResearchProjectContributorRole rdfs:subClassOf ns1:Researcher .
+
+ns1:ResearchProjectPIRole rdfs:subClassOf ns1:Researcher .
+
+ns1:AgeRecord rdfs:subClassOf ns1:AgentRecord ;
+    ns1:hasValue ns1:AgeCategory,
+        ns1:Occupations,
+        ns1:PSCategories,
+        ns1:SexTypes .
+
+ns1:InterAgentRelationshipRecord rdfs:subClassOf ns1:AgentRecord ;
+    ns1:hasInterAgentRelationshipType ns1:InterAgentRelationshipTypes ;
+    ns1:isRelationshipFrom ns1:Agent ;
+    ns1:isRelationshipTo ns1:Agent .
+
+ns1:OccupationRecord rdfs:subClassOf ns1:AgentRecord ;
+    ns1:hasValue ns1:AgeCategory,
+        ns1:Occupations,
+        ns1:PSCategories,
+        ns1:SexTypes .
+
+ns1:OriginRecord rdfs:subClassOf ns1:AgentRecord ;
+    ns1:hasECVO ns1:ECVO ;
+    ns1:refersToPlaceOfOrigin ns1:Place .
+
+ns1:PersonRecord rdfs:subClassOf ns1:AgentRecord .
+
+ns1:RaceRecord rdfs:subClassOf ns1:AgentRecord .
+
+ns1:ResearchProject rdfs:subClassOf ns1:Event,
+        ns1:ProvenanceActivity .
+
+ns1:Researcher owl2vec:superClassOf ns1:ResearchProjectContributorRole,
+        ns1:ResearchProjectPIRole .
+
+ns1:SexRecord rdfs:subClassOf ns1:AgentRecord ;
+    ns1:hasValue ns1:AgeCategory,
+        ns1:Occupations,
+        ns1:PSCategories,
+        ns1:SexTypes .
+
+ns1:TimeSpan rdfs:subClassOf ns1:TemporalExtent .
+
+ns1:ExternalReference ns1:refersTo ns1:ExternalReferent .
+
+ns1:NameRecord owl2vec:superClassOf owl:Thing ;
+    rdfs:subClassOf ns1:AgentRecord ;
+    ns1:hasNameVariant ns1:NameVariant ;
+    ns1:hasPreferredNameVariant ns1:NameVariant .
+
+ns1:PersonStatusRecord owl2vec:superClassOf owl:Thing ;
+    rdfs:subClassOf ns1:AgentRecord ;
+    ns1:hasStatusGeneratedEvent ns1:Event ;
+    ns1:hasValue ns1:AgeCategory,
+        ns1:Occupations,
+        ns1:PSCategories,
+        ns1:SexTypes ;
+    ns1:refersToEvent ns1:Event .
+
+ns1:ProvenanceActivity owl2vec:superClassOf ns1:EntityWithProvenance,
+        ns1:ResearchProject ;
+    ns1:performedBy ns1:Agent ;
+    ns1:used ns1:EntityWithProvenance .
+
+ns1:SpatialExtent owl2vec:superClassOf ns1:Coordinates .
+
+ns1:Coordinates owl2vec:superClassOf owl:Thing ;
+    rdfs:subClassOf ns1:SpatialExtent .
+
+ns1:ParticipantRoleRecord rdfs:subClassOf ns1:AgentRecord ;
+    ns1:hasParticipantRoleType ns1:ParticipantRoleTypes ;
+    ns1:roleProvidedBy ns1:Agent .
+
+ns1:TemporalExtent owl2vec:superClassOf ns1:TimeSpan ;
+    ns1:fallsWithin ns1:TimeSpan .
+
+ns1:Description rdfs:subClassOf ns1:EntityWithProvenance .
+
+ns1:Agent owl2vec:superClassOf ns1:Organization,
+        ns1:Person ;
+    ns1:hasAgentRecord owl:Thing,
+        ns1:AgentRecord ;
+    ns1:hasDescriptionText ns1:Description ;
+    ns1:hasExternalReference ns1:ExternalReference ;
+    ns1:hasInterAgentRelationshipRecord ns1:InterAgentRelationshipRecord ;
+    ns1:hasNameRecord ns1:NameRecord ;
+    ns1:hasParticipantRoleRecord ns1:ParticipantRoleRecord .
+
+ns1:Place owl2vec:superClassOf owl:Thing ;
+    rdfs:subClassOf ns1:EntityWithProvenance ;
+    ns1:asPlaceCV ns1:PlaceCV ;
+    ns1:hasBroader ns1:PlaceCV ;
+    ns1:hasCoordinates ns1:Coordinates ;
+    ns1:hasDescriptionText ns1:Description ;
+    ns1:hasPlaceTypeCV ns1:PlaceTypeCV ;
+    ns1:hasSpatialExtent ns1:SpatialExtent ;
+    ns1:hasTemporalExtent ns1:TemporalExtent ;
+    ns1:isAdministrativePartOf ns1:PlaceCV ;
+    ns1:isSpatiallyLocatedIn ns1:Place,
+        ns1:PlaceCV .
+
+ns1:PlaceCV ns1:hasBroader ns1:PlaceCV ;
+    ns1:hasDescriptionText ns1:Description ;
+    ns1:hasPlaceTypeCV ns1:PlaceTypeCV ;
+    ns1:isAdministrativePartOf ns1:PlaceCV ;
+    ns1:isSpatiallyLocatedIn ns1:Place,
+        ns1:PlaceCV .
+
+owl:Thing rdfs:subClassOf ns1:AgentRecord,
+        ns1:Coordinates,
+        ns1:Event,
+        ns1:NameRecord,
+        ns1:PersonStatusRecord,
+        ns1:Place ;
+    ns1:atPlace ns1:Place ;
+    ns1:hasCoordinates ns1:Coordinates ;
+    ns1:hasDescriptionText ns1:Description ;
+    ns1:hasExternalReference ns1:ExternalReference ;
+    ns1:hasNameVariant ns1:NameVariant ;
+    ns1:hasSpatialExtent ns1:SpatialExtent ;
+    ns1:hasTemporalExtent ns1:TemporalExtent ;
+    ns1:providesParticipantRole ns1:ParticipantRoleRecord ;
+    ns1:refersToEvent ns1:Event ;
+    ns1:subeventOf ns1:Event .
+
+ns1:EntityWithProvenance owl2vec:superClassOf ns1:AgentRecord,
+        ns1:Description,
+        ns1:Match,
+        ns1:Place ;
+    rdfs:subClassOf ns1:ProvenanceActivity ;
+    ns1:attributedTo ns1:Agent ;
+    ns1:generatedBy ns1:ProvenanceActivity ;
+    ns1:hasLicenseInformation ns1:LicenseInformation ;
+    ns1:hasOriginalSourceType ns1:DocumentTypes ;
+    ns1:isDirectlyBasedOn ns1:EntityWithProvenance ;
+    ns1:reportsOn ns1:Event ;
+    ns1:used ns1:EntityWithProvenance .
+
+ns1:Event owl2vec:superClassOf owl:Thing,
+        ns1:ResearchProject ;
+    ns1:atPlace ns1:Place ;
+    ns1:eventSelfProperty ns1:Event ;
+    ns1:hasDescriptionText ns1:Description ;
+    ns1:hasEventType ns1:EventTypes ;
+    ns1:hasExternalReference ns1:ExternalReference ;
+    ns1:hasTemporalExtent ns1:TemporalExtent ;
+    ns1:providesParticipantRole ns1:ParticipantRoleRecord ;
+    ns1:subeventOf ns1:Event .
+
+ns1:AgentRecord owl2vec:superClassOf owl:Thing,
+        ns1:AgeRecord,
+        ns1:InterAgentRelationshipRecord,
+        ns1:NameRecord,
+        ns1:OccupationRecord,
+        ns1:OriginRecord,
+        ns1:ParticipantRoleRecord,
+        ns1:PersonRecord,
+        ns1:PersonStatusRecord,
+        ns1:RaceRecord,
+        ns1:SexRecord ;
+    rdfs:subClassOf ns1:EntityWithProvenance ;
+    ns1:agentRecordSelfProperty ns1:AgentRecord ;
+    ns1:hasTemporalExtent ns1:TemporalExtent ;
+    ns1:isDirectlyBasedOn ns1:EntityWithProvenance ;
+    ns1:recordedAt ns1:Event ;
+    ns1:reportsOn ns1:Event .
+

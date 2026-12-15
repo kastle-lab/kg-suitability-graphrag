@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "workers": 1,
+  "window": 5,
+  "dimensions": 100,
+  "epochs": 10,
+  "negative": 25,
+  "min_count": 1,
+  "walker": "random",
+  "walk_depth": 4,
+  "uri_doc": true,
+  "lit_doc": true,
+  "mix_doc": true,
+  "mix_type": "random",
+  "vocabulary_size": 4008,
+  "sentences": 116615
+}

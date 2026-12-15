@@ -1,0 +1,814 @@
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix ns1: <http://example.org/gmo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix owl2vec: <http://www.semanticweb.org/owl2vec#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/gmo> rdfs:label "GeoLink Modular Ontology"^^xsd:string .
+
+ns1:agentRoleIn rdfs:label "agentRoleIn"^^xsd:string ;
+    rdfs:comment "agentRoleIn connects a role to the thing thing in which the role is performed by the agent."^^xsd:string .
+
+ns1:alsoKnownAs rdfs:label "alsoKnownAs"^^xsd:string ;
+    rdfs:comment "Provides the name alias of the object/entity described by this information object."^^xsd:string .
+
+ns1:associatedWithProgram rdfs:label "associatedWithProgram"^^xsd:string .
+
+ns1:atPort rdfs:label "atPort"^^xsd:string ;
+    rdfs:comment "atPort connects a fix to an instance of Port. It is used when the fix corresponds to a port stop in the beginning, middle, or end of a cruise."^^xsd:string .
+
+ns1:atTime rdfs:label "atTime"^^xsd:string ;
+    rdfs:comment "Provides temporal information of a fix."^^xsd:string .
+
+ns1:describedBy rdfs:label "describedBy"^^xsd:string .
+
+ns1:endsAtFix rdfs:label "endsAtFix"^^xsd:string ;
+    rdfs:comment "Provides the fix where the segment ends."^^xsd:string .
+
+ns1:endsAtTime rdfs:label "endsAtTime"^^xsd:string .
+
+ns1:endsOnDate rdfs:label "endsOnDate"^^xsd:string .
+
+ns1:familyOrSurname rdfs:label "familyOrSurname"^^xsd:string .
+
+ns1:firstOrGivenName rdfs:label "firstOrGivenName"^^xsd:string .
+
+ns1:fullName rdfs:label "fullName"^^xsd:string .
+
+ns1:hasAgentRoleType rdfs:label "hasAgentRoleType"^^xsd:string .
+
+ns1:hasAlternativeIdentifier rdfs:label "hasAlternativeIdentifier"^^xsd:string .
+
+ns1:hasAttribute rdfs:label "hasAttribute"^^xsd:string ;
+    rdfs:comment "Provides an attribute of a fix or a segment."^^xsd:string .
+
+ns1:hasCanonicalName rdfs:label "hasCanonicalName"^^xsd:string .
+
+ns1:hasDataSource rdfs:label "hasDataSource"^^xsd:string ;
+    rdfs:comment "Provides the source (e.g., a sensor, a device, etc.) from which information about the fix was obtained."^^xsd:string .
+
+ns1:hasDescription rdfs:label "hasDescription"^^xsd:string .
+
+ns1:hasFix rdfs:label "hasFix"^^xsd:string ;
+    rdfs:comment "Provides a fix for the trajectory."^^xsd:string .
+
+ns1:hasIdentifierScheme rdfs:label "hasIdentifierScheme"^^xsd:string ;
+    rdfs:comment "Provides the scheme of the identifier (as a string or URI), e.g., doi, orcid, etc."^^xsd:string .
+
+ns1:hasIdentifierValue rdfs:label "hasIdentifierValue"^^xsd:string ;
+    rdfs:comment "Provides the value of the identifier (of type xsd:string or xsd:anyURI)"^^xsd:string .
+
+ns1:hasName rdfs:label "hasName"^^xsd:string .
+
+ns1:hasNextFix rdfs:label "hasNextFix"^^xsd:string ;
+    rdfs:comment "Provides the next fix after this fix in the sequence."^^xsd:string .
+
+ns1:hasPersonName rdfs:label "hasPersonName"^^xsd:string .
+
+ns1:hasPersonalInfoItem rdfs:label "hasPersonalInfoItem"^^xsd:string .
+
+ns1:hasPosition rdfs:label "hasPosition"^^xsd:string ;
+    rdfs:comment "Provides a geographical location of a fix."^^xsd:string .
+
+ns1:hasPrimaryIdentifier rdfs:label "hasPrimaryIdentifier"^^xsd:string .
+
+ns1:hasProperty rdfs:label "hasProperty"^^xsd:string .
+
+ns1:hasRelatedCruise rdfs:label "hasRelatedCruise"^^xsd:string .
+
+ns1:hasSegment rdfs:label "hasSegment"^^xsd:string ;
+    rdfs:comment "Provides a segment of the trajectory."^^xsd:string .
+
+ns1:hasSite rdfs:label "hasSite"^^xsd:string .
+
+ns1:hasSpatialFootprint rdfs:label "hasSpatialFootprint"^^xsd:string ;
+    rdfs:comment "Provides to a spatial footprint of the place, which is specified as a geometry."^^xsd:string .
+
+ns1:hasSubOrganization rdfs:label "hasSubOrganization"^^xsd:string .
+
+ns1:hasTemporalExtent rdfs:label "hasTemporalExtent"^^xsd:string ;
+    rdfs:comment "hasTemporalExtent points to information about the temporal extent of the agent role, e.g., the duration in which the role is valid for the agent in concern."^^xsd:string .
+
+ns1:hasTrajectory rdfs:label "hasTrajectory"^^xsd:string ;
+    rdfs:comment "The hasTrajectory connects a cruise to its trajectory."^^xsd:string .
+
+ns1:hasUnit rdfs:label "hasUnit"^^xsd:string .
+
+ns1:hasWebpage rdfs:label "hasWebpage"^^xsd:string .
+
+ns1:occursAtPlace rdfs:label "occursAtPlace"^^xsd:string .
+
+ns1:occursAtTime rdfs:label "occursAtTime"^^xsd:string .
+
+ns1:performedBy rdfs:label "performedBy"^^xsd:string ;
+    rdfs:comment "performedBy connects  a role to the agent that performs it."^^xsd:string .
+
+ns1:performsAgentRole rdfs:label "performsAgentRole"^^xsd:string .
+
+ns1:providesAgentRole rdfs:label "providesAgentRole"^^xsd:string ;
+    rdfs:comment "providesAgentRole is the inverse of isAgentRoleIn."^^xsd:string .
+
+ns1:r_Port rdfs:label "r_Port"^^xsd:string ;
+    rdfs:comment "The class Port typecasted as an object property. Logically, r_Port(x,x) <-> Port(x)"^^xsd:string .
+
+ns1:realizationAbout rdfs:label "realizationAbout"^^xsd:string .
+
+ns1:realizedBy rdfs:label "realizedBy"^^xsd:string .
+
+ns1:startsAtTime rdfs:label "startsAtTime"^^xsd:string .
+
+ns1:startsFromFix rdfs:label "startsFromFix"^^xsd:string ;
+    rdfs:comment "Provides the fix from which the segment starts."^^xsd:string .
+
+ns1:startsOnDate rdfs:label "startsOnDate"^^xsd:string .
+
+ns1:traveledBy rdfs:label "traveledBy"^^xsd:string ;
+    rdfs:comment "If a cruise is undertaken by a vessel, then its trajectory is traveled by the vessel."^^xsd:string .
+
+ns1:traversedBy rdfs:label "traversedBy"^^xsd:string ;
+    rdfs:comment "Provides a moving object that traverses the segment."^^xsd:string .
+
+ns1:undertakenBy rdfs:label "undertakenBy"^^xsd:string ;
+    rdfs:comment "This connects a cruise to the vessel on which the cruise is conducted."^^xsd:string .
+
+time:TRS rdfs:label "Temporal Reference System"@en ;
+    rdfs:comment """A temporal reference system, such as a temporal coordinate system (with an origin, direction, and scale), a calendar-clock combination, or a (possibly hierarchical) ordinal system. 
+
+This is a stub class, representing the set of all temporal reference systems."""@en .
+
+time:after rdfs:label "after"@en ;
+    rdfs:comment "Gives directionality to time. If a temporal entity T1 is after another temporal entity T2, then the beginning of T1 is after the end of T2."@en .
+
+time:before rdfs:label "before"@en ;
+    rdfs:comment "Gives directionality to time. If a temporal entity T1 is before another temporal entity T2, then the end of T1 is before the beginning of T2. Thus, \"before\" can be considered to be basic to instants and derived for intervals."@en .
+
+time:day rdfs:label "day"@en ;
+    rdfs:comment """Day position in a calendar-clock system.
+
+The range of this property is not specified, so can be replaced by any specific representation of a calendar day from any calendar. """@en .
+
+time:dayOfWeek rdfs:label "day of week"@en ;
+    rdfs:comment "El día de la semana, cuyo valor es un miembro de la clase 'día de la semana'."^^xsd:string,
+        "The day of week, whose value is a member of the class time:DayOfWeek"@en .
+
+time:dayOfYear rdfs:label "day of year"@en ;
+    rdfs:comment "The number of the day within the year"@en .
+
+time:days rdfs:label "days duration"@en ;
+    rdfs:comment "length of, or element of the length of, a temporal extent expressed in days"@en .
+
+time:hasBeginning rdfs:label "has beginning"@en ;
+    rdfs:comment "Beginning of a temporal entity"@en .
+
+time:hasDateTimeDescription rdfs:label "has Date-Time description"@en ;
+    rdfs:comment "Value of DateTimeInterval expressed as a structured value. The beginning and end of the interval coincide with the limits of the shortest element in the description."@en .
+
+time:hasDuration rdfs:label "has duration"@en ;
+    rdfs:comment "Duration of a temporal entity, expressed as a scaled value or nominal value"@en .
+
+time:hasDurationDescription rdfs:label "has duration description"@en ;
+    rdfs:comment "Duration of a temporal entity, expressed using a structured description"@en .
+
+time:hasEnd rdfs:label "has end"@en ;
+    rdfs:comment "End of a temporal entity."@en .
+
+time:hasTRS rdfs:label "Temporal reference system used"@en ;
+    rdfs:comment "The temporal reference system used by a temporal position or extent description. "@en .
+
+time:hasTemporalDuration rdfs:label "has temporal duration"@en ;
+    rdfs:comment "Duration of a temporal entity."@en .
+
+time:hasTime rdfs:label "has time"@en ;
+    rdfs:comment "Supports the association of a temporal entity (instant or interval) to any thing"@en .
+
+time:hasXSDDuration rdfs:label "has XSD duration"@en ;
+    rdfs:comment "Extent of a temporal entity, expressed using xsd:duration"@en .
+
+time:hour rdfs:label "hour"@en ;
+    rdfs:comment "Hour position in a calendar-clock system."@en .
+
+time:hours rdfs:label "hours duration"@en ;
+    rdfs:comment "length of, or element of the length of, a temporal extent expressed in hours"@en .
+
+time:inDateTime rdfs:label "in date-time description"@en ;
+    rdfs:comment "Position of an instant, expressed using a structured description"@en .
+
+time:inTemporalPosition rdfs:label "Temporal position"@en ;
+    rdfs:comment "Position of a time instant"@en .
+
+time:inTimePosition rdfs:label "Time position"@en ;
+    rdfs:comment "Position of an instant, expressed as a temporal coordinate or nominal value"@en .
+
+time:inXSDDate rdfs:label "in XSD date"@en ;
+    rdfs:comment "Position of an instant, expressed using xsd:date"@en .
+
+time:inXSDDateTime rdfs:label "in XSD Date-Time"@en ;
+    rdfs:comment "Position of an instant, expressed using xsd:dateTime"@en .
+
+time:inXSDDateTimeStamp rdfs:label "in XSD Date-Time-Stamp"@en ;
+    rdfs:comment "Position of an instant, expressed using xsd:dateTimeStamp"@en .
+
+time:inXSDgYear rdfs:label "in XSD g-Year"@en ;
+    rdfs:comment "Position of an instant, expressed using xsd:gYear"@en .
+
+time:inXSDgYearMonth rdfs:label "in XSD g-YearMonth"@en ;
+    rdfs:comment "Position of an instant, expressed using xsd:gYearMonth"@en .
+
+time:inside rdfs:label "has time instant inside"@en ;
+    rdfs:comment "An instant that falls inside the interval. It is not intended to include beginnings and ends of intervals."@en .
+
+time:intervalAfter rdfs:label "interval after"@en ;
+    rdfs:comment "Si un intervalo propio T1 es posterior a otro intervalo propio T2, entonces el principio de T1 está después que el final de T2."^^xsd:string,
+        "If a proper interval T1 is intervalAfter another proper interval T2, then the beginning of T1 is after the end of T2."@en .
+
+time:intervalBefore rdfs:label "interval before"@en ;
+    rdfs:comment "If a proper interval T1 is intervalBefore another proper interval T2, then the end of T1 is before the beginning of T2."@en .
+
+time:intervalContains rdfs:label "interval contains"@en ;
+    rdfs:comment "If a proper interval T1 is intervalContains another proper interval T2, then the beginning of T1 is before the beginning of T2, and the end of T1 is after the end of T2."@en .
+
+time:intervalDisjoint rdfs:label "interval disjoint"@en ;
+    rdfs:comment "If a proper interval T1 is intervalDisjoint another proper interval T2, then the beginning of T1 is after the end of T2, or the end of T1 is before the beginning of T2, i.e. the intervals do not overlap in any way, but their ordering relationship is not known."@en .
+
+time:intervalDuring rdfs:label "interval during"@en ;
+    rdfs:comment "If a proper interval T1 is intervalDuring another proper interval T2, then the beginning of T1 is after the beginning of T2, and the end of T1 is before the end of T2."@en .
+
+time:intervalEquals rdfs:label "interval equals"@en ;
+    rdfs:comment "If a proper interval T1 is intervalEquals another proper interval T2, then the beginning of T1 is coincident with the beginning of T2, and the end of T1 is coincident with the end of T2."@en .
+
+time:intervalFinishedBy rdfs:label "interval finished by"@en ;
+    rdfs:comment "If a proper interval T1 is intervalFinishedBy another proper interval T2, then the beginning of T1 is before the beginning of T2, and the end of T1 is coincident with the end of T2."@en .
+
+time:intervalFinishes rdfs:label "interval finishes"@en ;
+    rdfs:comment "If a proper interval T1 is intervalFinishes another proper interval T2, then the beginning of T1 is after the beginning of T2, and the end of T1 is coincident with the end of T2."@en .
+
+time:intervalIn rdfs:label "interval in"@en ;
+    rdfs:comment "If a proper interval T1 is intervalIn another proper interval T2, then the beginning of T1 is after the beginning of T2 or is coincident with the beginning of T2, and the end of T1 is before the end of T2, or is coincident with the end of T2, except that end of T1 may not be coincident with the end of T2 if the beginning of T1 is coincident with the beginning of T2."@en .
+
+time:intervalMeets rdfs:label "interval meets"@en ;
+    rdfs:comment "If a proper interval T1 is intervalMeets another proper interval T2, then the end of T1 is coincident with the beginning of T2."@en .
+
+time:intervalMetBy rdfs:label "interval met by"@en ;
+    rdfs:comment "If a proper interval T1 is intervalMetBy another proper interval T2, then the beginning of T1 is coincident with the end of T2."@en .
+
+time:intervalOverlappedBy rdfs:label "interval overlapped by"@en ;
+    rdfs:comment "If a proper interval T1 is intervalOverlappedBy another proper interval T2, then the beginning of T1 is after the beginning of T2, the beginning of T1 is before the end of T2, and the end of T1 is after the end of T2."@en .
+
+time:intervalOverlaps rdfs:label "interval overlaps"@en ;
+    rdfs:comment "If a proper interval T1 is intervalOverlaps another proper interval T2, then the beginning of T1 is before the beginning of T2, the end of T1 is after the beginning of T2, and the end of T1 is before the end of T2."@en .
+
+time:intervalStartedBy rdfs:label "interval started by"@en ;
+    rdfs:comment "If a proper interval T1 is intervalStarted another proper interval T2, then the beginning of T1 is coincident with the beginning of T2, and the end of T1 is after the end of T2."@en .
+
+time:intervalStarts rdfs:label "interval starts"@en ;
+    rdfs:comment "If a proper interval T1 is intervalStarts another proper interval T2, then the beginning of T1 is coincident with the beginning of T2, and the end of T1 is before the end of T2."@en .
+
+time:minute rdfs:label "minute"@en ;
+    rdfs:comment "Minute position in a calendar-clock system."@en .
+
+time:minutes rdfs:label "minutes"@en ;
+    rdfs:comment "length, or element of, a temporal extent expressed in minutes"@en .
+
+time:month rdfs:label "month"@en ;
+    rdfs:comment """Month position in a calendar-clock system.
+
+The range of this property is not specified, so can be replaced by any specific representation of a calendar month from any calendar. """@en .
+
+time:monthOfYear rdfs:label "month of year"@en ;
+    rdfs:comment "The month of the year, whose value is a member of the class time:MonthOfYear"@en .
+
+time:months rdfs:label "months duration"@en ;
+    rdfs:comment "length of, or element of the length of, a temporal extent expressed in months"@en .
+
+time:nominalPosition rdfs:label "Name of temporal position"@en ;
+    rdfs:comment "The (nominal) value indicating temporal position in an ordinal reference system "@en .
+
+time:numericDuration rdfs:label "Numeric value of temporal duration"@en ;
+    rdfs:comment "Value of a temporal extent expressed as a decimal number scaled by a temporal unit"@en .
+
+time:numericPosition rdfs:label "Numeric value of temporal position"@en ;
+    rdfs:comment "The (numeric) value indicating position within a temporal coordinate system "@en .
+
+time:second rdfs:label "second"@en ;
+    rdfs:comment "Second position in a calendar-clock system."@en .
+
+time:seconds rdfs:label "seconds duration"@en ;
+    rdfs:comment "length of, or element of the length of, a temporal extent expressed in seconds"@en .
+
+time:timeZone rdfs:label "in time zone"@en ;
+    rdfs:comment "The time zone for clock elements in the temporal position"@en .
+
+time:unitType rdfs:label "temporal unit type"@en ;
+    rdfs:comment "The temporal unit which provides the precision of a date-time value or scale of a temporal extent"@en .
+
+time:week rdfs:label "week"@en ;
+    rdfs:comment "Week number within the year."@en .
+
+time:weeks rdfs:label "weeks duration"@en ;
+    rdfs:comment "length of, or element of the length of, a temporal extent expressed in weeks"@en .
+
+time:xsdDateTime rdfs:label "has XSD date-time"@en ;
+    rdfs:comment "Value of DateTimeInterval expressed as a compact value."@en .
+
+time:year rdfs:label "year"@en ;
+    rdfs:comment """Year position in a calendar-clock system.
+
+The range of this property is not specified, so can be replaced by any specific representation of a calendar year from any calendar. """@en .
+
+time:years rdfs:label "years duration"@en ;
+    rdfs:comment "length of, or element of the length of, a temporal extent expressed in years"@en .
+
+ns1:AgencyProgramManagerRole rdfs:label "AgencyProgramManagerRole"^^xsd:string ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:AgentRoleType rdfs:label "AgentRoleType"^^xsd:string ;
+    rdfs:comment "Class that contains types of agent roles. Allows one to put types of agent roles (which can be seen as subclasses of AgentRole) as named individuals, and the axiomatization could infer anonymous subclasses of AgentRole from those individuals."^^xsd:string .
+
+ns1:AwardAmount rdfs:label "AwardAmount"^^xsd:string ;
+    ns1:hasCurrencyCode ns1:CurrencyCode .
+
+ns1:CollectorRole rdfs:label "CollectorRole"^^xsd:string ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:ContactRole rdfs:label "ContactRole"^^xsd:string ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:ContributorRole rdfs:label "ContributorRole"^^xsd:string ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:CuratorRole rdfs:label "CuratorRole"^^xsd:string ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:CurrencyCode rdfs:label "CurrencyCode"^^xsd:string .
+
+ns1:EditorRole rdfs:label "EditorRole"^^xsd:string ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:EndingFix rdfs:label "EndingFix"^^xsd:string ;
+    rdfs:comment "An instance of EndingFix represents the final fix in the specification of a trajectory"^^xsd:string ;
+    rdfs:subClassOf ns1:Fix .
+
+ns1:InformationRealization rdfs:label "InformationRealization"^^xsd:string ;
+    rdfs:comment "Some InformationObjects may be realized in some concrete manifestation, e.g., different digital copies of a publication. InformationRealization captures such manifestations."^^xsd:string .
+
+ns1:Person rdfs:label "Person"^^xsd:string ;
+    ns1:hasPersonName ns1:PersonName ;
+    ns1:hasPersonalInfoItem ns1:PersonalInfoItem ;
+    rdfs:subClassOf ns1:Agent .
+
+ns1:PhysicalSample ns1:derivedUsing ns1:SamplingProcess ;
+    ns1:hasProperty ns1:Property ;
+    ns1:originatesFrom ns1:Feature ;
+    rdfs:subClassOf ns1:Feature .
+
+ns1:Platform rdfs:label "Platform"^^xsd:string ;
+    ns1:describedBy ns1:InformationObject ;
+    owl2vec:superClassOf ns1:Vessel .
+
+ns1:PropertyUnit rdfs:label "PropertyUnit"^^xsd:string .
+
+ns1:RegistrantRole rdfs:label "RegistrantRole"^^xsd:string ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:RightsHolderRole rdfs:label "RightsHolderRole"^^xsd:string ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:Segment rdfs:label "Segment"^^xsd:string ;
+    ns1:endsAtFix ns1:Fix ;
+    ns1:hasAttribute ns1:Attribute ;
+    ns1:startsFromFix ns1:Fix ;
+    ns1:traversedBy ns1:MovingObject ;
+    rdfs:comment "A segment starts from exactly one fix, and for every fix with a successor fix, there is a segment that starts from it. If a fix belongs to a trajectory and there is a segment that starts from this fix, then the segment belongs to the trajectory. Furthermore, if a segment starts from a fix, then it ends at the successor of the fix."^^xsd:string .
+
+ns1:Source rdfs:label "Source"^^xsd:string .
+
+ns1:Trajectory rdfs:label "Trajectory"^^xsd:string ;
+    ns1:hasFix ns1:Fix,
+        ns1:StartingFix ;
+    ns1:hasSegment ns1:Segment ;
+    owl2vec:superClassOf ns1:CruiseTrajectory ;
+    rdfs:comment "This class serves as the main access point of the pattern."^^xsd:string .
+
+<http://org.semanticweb.owlapi/error#Error1> rdfs:subClassOf ns1:Organization .
+
+<http://org.semanticweb.owlapi/error#Error2> rdfs:subClassOf ns1:Organization .
+
+<http://org.semanticweb.owlapi/error#Error3> rdfs:subClassOf ns1:Organization .
+
+<http://org.semanticweb.owlapi/error#Error4> rdfs:subClassOf ns1:Organization .
+
+geo:Geometry rdfs:subClassOf ns1:Geometry .
+
+<http://www.opengis.net/ont/gml#Point> owl2vec:superClassOf ns1:Position .
+
+rdf:HTML a rdfs:Datatype .
+
+xsd:date a rdfs:Datatype .
+
+xsd:duration a rdfs:Datatype .
+
+xsd:gYearMonth a rdfs:Datatype .
+
+owl:Thing ns1:describedBy ns1:InformationObject ;
+    ns1:providesAgentRole ns1:AgentRole .
+
+time:DateTimeInterval rdfs:label "Date-time interval"@en ;
+    rdfs:comment "DateTimeInterval is a subclass of ProperInterval, defined using the multi-element DateTimeDescription."@en ;
+    rdfs:subClassOf time:ProperInterval ;
+    time:hasDateTimeDescription time:GeneralDateTimeDescription .
+
+time:DayOfWeek rdfs:label "Day of week"@en ;
+    rdfs:comment "The day of week"@en .
+
+time:Duration rdfs:label "duración de tiempo"^^xsd:string,
+        "Time duration"@en ;
+    rdfs:comment "Duration of a temporal extent expressed as a number scaled by a temporal unit"@en ;
+    rdfs:subClassOf time:TemporalDuration .
+
+time:TemporalUnit rdfs:label "Temporal unit"@en ;
+    rdfs:comment "A standard duration, which provides a scale factor for a time extent, or the granularity or precision for a time position."@en ;
+    rdfs:subClassOf time:TemporalDuration .
+
+time:TimeZone rdfs:label "Time Zone"@en ;
+    rdfs:comment """A Time Zone specifies the amount by which the local time is offset from UTC. 
+	A time zone is usually denoted geographically (e.g. Australian Eastern Daylight Time), with a constant value in a given region. 
+The region where it applies and the offset from UTC are specified by a locally recognised governing authority."""@en .
+
+time:generalDay a rdfs:Datatype ;
+    rdfs:label "Generalized day"@en ;
+    rdfs:comment """Day of month - formulated as a text string with a pattern constraint to reproduce the same lexical form as gDay, except that values up to 99 are permitted, in order to support calendars with more than 31 days in a month. 
+Note that the value-space is not defined, so a generic OWL2 processor cannot compute ordering relationships of values of this type."""@en .
+
+time:generalMonth a rdfs:Datatype ;
+    rdfs:label "Generalized month"@en ;
+    rdfs:comment """Month of year - formulated as a text string with a pattern constraint to reproduce the same lexical form as gMonth, except that values up to 20 are permitted, in order to support calendars with more than 12 months in the year. 
+Note that the value-space is not defined, so a generic OWL2 processor cannot compute ordering relationships of values of this type."""@en .
+
+time:generalYear a rdfs:Datatype ;
+    rdfs:label "Generalized year"@en ;
+    rdfs:comment """Year number - formulated as a text string with a pattern constraint to reproduce the same lexical form as gYear, but not restricted to values from the Gregorian calendar. 
+Note that the value-space is not defined, so a generic OWL2 processor cannot compute ordering relationships of values of this type."""@en .
+
+ns1:Attribute rdfs:label "Attribute"^^xsd:string ;
+    rdfs:comment "Represents all kinds of attributes of a fix or a segment in a trajectory."^^xsd:string .
+
+ns1:CruiseTrajectory rdfs:label "Trajectory"^^xsd:string ;
+    ns1:hasFix ns1:StartingFix ;
+    ns1:traveledBy ns1:Vessel ;
+    rdfs:comment """A trajectory is given by a collection of fixes, representing time-stamped locations. Non-spatiotemporal information specific to a fix can be included by assigning it some attributes, for example, to indicate that the fix is the arrival to some port stop. The ordering of the fixes is based on their temporal information, although such an ordering is not axiomatized in this pattern. Between two consecutive fixes, we can define a segment, which is traversed by some moving object. There is no requirement forcing that all segments in the trajectory can only be traversed by the same moving object.
+
+In the context of GeoLink project, the data typically already contains ordering of fixes, i.e., the nextFix relation is explicit in the data, and thus, segments are auto-instantiated from it. This is motivated by real scenarios whereby indeed only properties of fixes will often be known, in particular their locations, and temporal extension, whether they are at ports, whether they are arrival or departure fixes from ports, and in which sequence the fixes occurred. The traversing vessel will usually also be known. However, trajectory segments to which the trajectory pattern attaches information about the vessel are usually not explicitly represented in the data."""^^xsd:string ;
+    rdfs:subClassOf ns1:Trajectory .
+
+ns1:DataManagerRole rdfs:label "DataManagerRole"^^xsd:string ;
+    ns1:agentRoleIn ns1:Program ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:Geometry rdfs:label "Geometry"^^xsd:string ;
+    rdfs:comment "Represents geometry objects. Corresponds to GeoSPARQL's Geometry."^^xsd:string ;
+    rdfs:subClassOf geo:Geometry .
+
+ns1:Identifier rdfs:label "Identifier"^^xsd:string ;
+    rdfs:comment "Represents identifiers, each has exactly one identifier value and may have an identifier scheme."^^xsd:string .
+
+ns1:MovingObject rdfs:label "MovingObject"^^xsd:string ;
+    owl2vec:superClassOf ns1:Vessel .
+
+ns1:PersonName rdfs:subClassOf ns1:PersonalInfoItem .
+
+ns1:PersonalInfoItem rdfs:label "PersonalInfoItem"^^xsd:string ;
+    ns1:endsAtTime time:Instant ;
+    ns1:startsAtTime time:Instant ;
+    owl2vec:superClassOf ns1:PersonName ;
+    rdfs:comment "Represents a personal information item such as names, addresses, etc."^^xsd:string .
+
+ns1:Port rdfs:label "Port"^^xsd:string ;
+    ns1:hasSpatialFootprint ns1:Position ;
+    rdfs:comment "Represents ports that may be relevant for a cruise."^^xsd:string ;
+    rdfs:subClassOf ns1:Place .
+
+ns1:ProgramManagerRole rdfs:label "ProgramManagerRole"^^xsd:string ;
+    ns1:agentRoleIn ns1:Program ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:SamplingProcess ns1:hasInputFeature ns1:Feature ;
+    rdfs:subClassOf ns1:Event .
+
+ns1:SponsorRole rdfs:label "SponsorRole"^^xsd:string ;
+    ns1:agentRoleIn ns1:FundingAward ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:VesselBeam rdfs:label "VesselBeam"^^xsd:string ;
+    rdfs:comment "The beam of a vessel is the vessel's width at the widest point when measured at the vessel's nonimal waterline."^^xsd:string ;
+    rdfs:subClassOf ns1:Property .
+
+ns1:VesselDisplacement rdfs:label "VesselDisplacement"^^xsd:string ;
+    rdfs:comment "Displacement is the term used to indicate the vessel's weight"^^xsd:string ;
+    rdfs:subClassOf ns1:Property .
+
+ns1:VesselDraft rdfs:label "VesselDraft"^^xsd:string ;
+    rdfs:comment "The draft of a vessel's hull is the vertical distance between the bottom of the hull and the waterline."^^xsd:string ;
+    rdfs:subClassOf ns1:Property .
+
+ns1:VesselLength rdfs:label "VesselLength"^^xsd:string ;
+    rdfs:comment "The maximum length of the vessel's hull measured parallel to the waterline."^^xsd:string ;
+    rdfs:subClassOf ns1:Property .
+
+ns1:VesselOwnerRole rdfs:label "VesselOwnerRole"^^xsd:string ;
+    ns1:agentRoleIn ns1:Vessel ;
+    rdfs:subClassOf ns1:AgentRole .
+
+xsd:gDay a rdfs:Datatype .
+
+xsd:gMonth a rdfs:Datatype .
+
+xsd:gYear a rdfs:Datatype .
+
+time:DurationDescription rdfs:label "Duration description"@en ;
+    owl2vec:superClassOf time:Year ;
+    rdfs:comment "Description of temporal extent structured with separate values for the various elements of a calendar-clock system. The temporal reference system is fixed to Gregorian Calendar, and the range of each of the numeric properties is restricted to xsd:decimal"@en ;
+    rdfs:subClassOf time:GeneralDurationDescription .
+
+time:January rdfs:label "January"^^xsd:string ;
+    rdfs:subClassOf time:DateTimeDescription,
+        time:GeneralDateTimeDescription .
+
+time:TimePosition rdfs:label "Time position"@en ;
+    rdfs:comment "A temporal position described using either a (nominal) value from an ordinal reference system, or a (numeric) value in a temporal coordinate system. "@en ;
+    rdfs:subClassOf time:TemporalPosition .
+
+time:Year rdfs:label "Year"@en ;
+    rdfs:comment "Year duration"^^xsd:string ;
+    rdfs:subClassOf time:DurationDescription,
+        time:GeneralDurationDescription .
+
+ns1:Agent rdfs:label "Agent"^^xsd:string ;
+    ns1:performsAgentRole ns1:AgentRole ;
+    owl2vec:superClassOf ns1:Organization,
+        ns1:Person ;
+    rdfs:comment """Represents agents, e.g., persons, organizations, etc.
+Can be used as a hook of a more detailed model of agent."""^^xsd:string .
+
+ns1:CoPrincipalInvestigatorRole rdfs:label "CoPrincipalInvestigatorRole"^^xsd:string ;
+    ns1:agentRoleIn ns1:FundingAward,
+        ns1:Program ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:Cruise rdfs:label "Cruise"^^xsd:string ;
+    ns1:associatedWithProgram ns1:Program ;
+    ns1:describedBy ns1:InformationObject ;
+    ns1:fundedBy ns1:FundingAward ;
+    ns1:hasRelatedCruise ns1:Cruise ;
+    ns1:hasTrajectory ns1:CruiseTrajectory ;
+    ns1:providesAgentRole ns1:AgentRole ;
+    ns1:undertakenBy ns1:Vessel ;
+    rdfs:comment """A cruise is an event through the alignment with Event pattern. A cruise has exactly one trajectory, is undertaken by exactly one vessel, and is described by exactly one information object. Additionally, this information object describes exactly only the cruise. If a cruise is undertaken by a vessel, then the trajectory of the cruise has to be traveled by the vessel. Note that since isTraveledBy is implied by a property chain, OWL 2 specification forbids us to express a cardinality restriction using this peroperty. Consequently, we cannot axiomatize that the trajectory of a cruise can only be traveled by one vessel.
+
+Involvements of agents in a cruise is modeled via the AgentRole, which is aligned to the Agent Role pattern. A cruise may be funded by some funding award, associated with some program, and related to some other cruise. These information are attached to the information object associated with a cruise."""^^xsd:string ;
+    rdfs:subClassOf ns1:Event .
+
+ns1:Event rdfs:label "Event"^^xsd:string ;
+    ns1:endsAtTime time:Instant ;
+    ns1:occursAtPlace ns1:Place ;
+    ns1:occursAtTime time:TemporalEntity ;
+    ns1:providesAgentRole ns1:AgentRole ;
+    ns1:startsAtTime time:Instant ;
+    owl2vec:superClassOf ns1:Cruise,
+        ns1:SamplingProcess .
+
+ns1:Feature owl2vec:superClassOf ns1:PhysicalSample .
+
+ns1:Place rdfs:label "Place"^^xsd:string ;
+    ns1:describedBy ns1:InformationObject ;
+    ns1:hasSpatialFootprint ns1:Geometry ;
+    owl2vec:superClassOf ns1:Port ;
+    rdfs:comment "Represents a generic place, e.g., a port, a city, etc. May have a geometry information."^^xsd:string .
+
+ns1:Position rdfs:label "Position"^^xsd:string ;
+    rdfs:comment "Represents a geospatial location associated with a fix in the trajectory of a cruise. A position is understood as a point in either 2D or 3D space."^^xsd:string ;
+    rdfs:subClassOf <http://www.opengis.net/ont/gml#Point> .
+
+ns1:PrincipalInvestigatorRole rdfs:label "PrincipalInvestigatorRole"^^xsd:string ;
+    ns1:agentRoleIn ns1:FundingAward,
+        ns1:Program ;
+    rdfs:subClassOf ns1:AgentRole .
+
+ns1:StartingFix rdfs:label "StartingFix"^^xsd:string ;
+    rdfs:comment "An instance of StartingFix represents the first fix in a specification of a trajectory.  A trajectory is linked to at least two consecutive fixes where the first fix is the starting fix."^^xsd:string ;
+    rdfs:subClassOf ns1:Fix .
+
+time:DateTimeDescription rdfs:label "Date-Time description"@en ;
+    owl2vec:superClassOf time:January,
+        time:MonthOfYear ;
+    rdfs:comment "Description of date and time structured with separate values for the various elements of a calendar-clock system. The temporal reference system is fixed to Gregorian Calendar, and the range of year, month, day properties restricted to corresponding XML Schema types xsd:gYear, xsd:gMonth and xsd:gDay, respectively."@en ;
+    rdfs:subClassOf time:GeneralDateTimeDescription ;
+    time:day xsd:gDay ;
+    time:month xsd:gMonth ;
+    time:year xsd:gYear .
+
+time:GeneralDurationDescription rdfs:label "Generalized duration description"@en ;
+    owl2vec:superClassOf time:DurationDescription,
+        time:Year ;
+    rdfs:comment "Description of temporal extent structured with separate values for the various elements of a calendar-clock system."@en ;
+    rdfs:subClassOf time:TemporalDuration .
+
+time:Interval rdfs:label "Time interval"@en ;
+    owl2vec:superClassOf time:ProperInterval,
+        time:TemporalEntity ;
+    rdfs:comment "A temporal entity with an extent or duration"@en ;
+    rdfs:subClassOf time:TemporalEntity ;
+    time:inside time:Instant .
+
+time:MonthOfYear rdfs:label "Month of year"@en ;
+    rdfs:comment "The month of the year"@en ;
+    rdfs:subClassOf time:DateTimeDescription,
+        time:GeneralDateTimeDescription .
+
+time:TemporalPosition rdfs:label "Temporal position"@en ;
+    owl2vec:superClassOf time:GeneralDateTimeDescription,
+        time:TimePosition ;
+    rdfs:comment "A position on a time-line"@en .
+
+time:TemporalDuration rdfs:label "Temporal duration"@en ;
+    owl2vec:superClassOf time:Duration,
+        time:GeneralDurationDescription,
+        time:TemporalUnit ;
+    rdfs:comment "Time extent; duration of a time interval separate from its particular start position"@en .
+
+ns1:FundingAward rdfs:label "FundingAward"^^xsd:string ;
+    ns1:describedBy ns1:InformationObject ;
+    ns1:endsOnDate time:Instant ;
+    ns1:hasAwardAmount ns1:AwardAmount ;
+    ns1:providesAgentRole ns1:AgentRole,
+        ns1:CoPrincipalInvestigatorRole,
+        ns1:PrincipalInvestigatorRole,
+        ns1:SponsorRole ;
+    ns1:startsOnDate time:Instant .
+
+ns1:Fix rdfs:label "Fix"^^xsd:string ;
+    ns1:atPort ns1:Port ;
+    ns1:atTime time:TemporalEntity ;
+    ns1:hasAttribute ns1:Attribute ;
+    ns1:hasDataSource ns1:Source ;
+    ns1:hasNextFix ns1:Fix ;
+    ns1:hasPosition ns1:Position ;
+    owl2vec:superClassOf ns1:EndingFix,
+        ns1:StartingFix ;
+    rdfs:comment "A fix represents a spatiotemporal point in the specification of a trajectory.  A fix has a location and a time stamp, and always belongs to one particular trajectory. Also, a fix cannot be followed by more than one other fix, and cannot follow itself. This gives a linear structure in the ordering of the fixes."^^xsd:string .
+
+ns1:Program rdfs:label "Program"^^xsd:string ;
+    ns1:describedBy ns1:InformationObject ;
+    ns1:endsOnDate time:Instant ;
+    ns1:providesAgentRole ns1:AgentRole,
+        ns1:CoPrincipalInvestigatorRole,
+        ns1:DataManagerRole,
+        ns1:PrincipalInvestigatorRole,
+        ns1:ProgramManagerRole ;
+    ns1:startsOnDate time:Instant .
+
+ns1:Property rdfs:label "Property"^^xsd:string ;
+    ns1:hasUnit ns1:PropertyUnit ;
+    owl2vec:superClassOf ns1:VesselBeam,
+        ns1:VesselDisplacement,
+        ns1:VesselDraft,
+        ns1:VesselLength .
+
+ns1:Vessel rdfs:label "Vessel"^^xsd:string ;
+    ns1:describedBy ns1:InformationObject ;
+    ns1:hasProperty ns1:Property,
+        ns1:VesselBeam,
+        ns1:VesselDisplacement,
+        ns1:VesselDraft,
+        ns1:VesselLength ;
+    ns1:providesAgentRole ns1:AgentRole,
+        ns1:VesselOwnerRole ;
+    rdfs:subClassOf ns1:MovingObject,
+        ns1:Platform .
+
+time:GeneralDateTimeDescription rdfs:label "Generalized date-time description"@en ;
+    owl2vec:superClassOf time:DateTimeDescription,
+        time:January,
+        time:MonthOfYear ;
+    rdfs:comment "Description of date and time structured with separate values for the various elements of a calendar-clock system"@en ;
+    rdfs:subClassOf time:TemporalPosition ;
+    time:dayOfWeek time:DayOfWeek ;
+    time:monthOfYear time:MonthOfYear ;
+    time:timeZone time:TimeZone .
+
+ns1:Organization rdfs:label "Organization"^^xsd:string ;
+    ns1:describedBy ns1:InformationObject ;
+    ns1:hasSite ns1:Place ;
+    ns1:hasSubOrganization ns1:Organization ;
+    ns1:providesAgentRole ns1:AgentRole ;
+    owl2vec:superClassOf <http://org.semanticweb.owlapi/error#Error1>,
+        <http://org.semanticweb.owlapi/error#Error2>,
+        <http://org.semanticweb.owlapi/error#Error3>,
+        <http://org.semanticweb.owlapi/error#Error4> ;
+    rdfs:subClassOf ns1:Agent .
+
+ns1:InformationObject rdfs:label "InformationObject"^^xsd:string ;
+    ns1:hasAlternativeIdentifier ns1:Identifier ;
+    ns1:hasPrimaryIdentifier ns1:Identifier ;
+    ns1:realizedBy ns1:InformationRealization ;
+    rdfs:comment "An InformationObject describes informational aspect of the described object, which are not definitional in nature, e.g., alternative identifiers, webpages, textual description, etc."^^xsd:string .
+
+time:TemporalEntity rdfs:label "Temporal entity"@en ;
+    owl2vec:superClassOf time:Instant,
+        time:Interval ;
+    rdfs:comment "A temporal interval or instant."@en ;
+    rdfs:subClassOf time:Instant,
+        time:Interval ;
+    time:after time:TemporalEntity ;
+    time:before time:TemporalEntity ;
+    time:hasBeginning time:Instant ;
+    time:hasEnd time:Instant ;
+    time:hasTemporalDuration time:TemporalDuration .
+
+rdfs:Datatype owl2vec:typeOf rdf:HTML,
+        xsd:date,
+        xsd:duration,
+        xsd:gDay,
+        xsd:gMonth,
+        xsd:gYear,
+        xsd:gYearMonth,
+        time:generalDay,
+        time:generalMonth,
+        time:generalYear .
+
+time:Instant rdfs:label "Time instant"@en ;
+    owl2vec:superClassOf time:TemporalEntity ;
+    rdfs:comment "A temporal entity with zero extent or duration"@en ;
+    rdfs:subClassOf time:TemporalEntity ;
+    time:inDateTime time:GeneralDateTimeDescription ;
+    time:inTemporalPosition time:TemporalPosition ;
+    time:inTimePosition time:TimePosition .
+
+time:ProperInterval rdfs:label "Proper interval"@en ;
+    owl2vec:superClassOf time:DateTimeInterval ;
+    rdfs:comment "A temporal entity with non-zero extent or duration, i.e. for which the value of the beginning and end are different"@en ;
+    rdfs:subClassOf time:Interval ;
+    time:intervalAfter time:ProperInterval ;
+    time:intervalBefore time:ProperInterval ;
+    time:intervalContains time:ProperInterval ;
+    time:intervalDisjoint time:ProperInterval ;
+    time:intervalDuring time:ProperInterval ;
+    time:intervalEquals time:ProperInterval ;
+    time:intervalFinishedBy time:ProperInterval ;
+    time:intervalFinishes time:ProperInterval ;
+    time:intervalIn time:ProperInterval ;
+    time:intervalMeets time:ProperInterval ;
+    time:intervalMetBy time:ProperInterval ;
+    time:intervalOverlappedBy time:ProperInterval ;
+    time:intervalOverlaps time:ProperInterval ;
+    time:intervalStartedBy time:ProperInterval ;
+    time:intervalStarts time:ProperInterval .
+
+ns1:AgentRole rdfs:label "AgentRole"^^xsd:string ;
+    ns1:agentRoleIn ns1:Cruise,
+        ns1:Event,
+        ns1:FundingAward,
+        ns1:Organization,
+        ns1:Program,
+        ns1:Vessel,
+        owl:Thing ;
+    ns1:hasAgentRoleType ns1:AgentRoleType ;
+    ns1:hasTemporalExtent time:TemporalEntity ;
+    ns1:performedBy ns1:Agent ;
+    owl2vec:superClassOf ns1:AgencyProgramManagerRole,
+        ns1:CoPrincipalInvestigatorRole,
+        ns1:CollectorRole,
+        ns1:ContactRole,
+        ns1:ContributorRole,
+        ns1:CuratorRole,
+        ns1:DataManagerRole,
+        ns1:EditorRole,
+        ns1:PrincipalInvestigatorRole,
+        ns1:ProgramManagerRole,
+        ns1:RegistrantRole,
+        ns1:RightsHolderRole,
+        ns1:SponsorRole,
+        ns1:VesselOwnerRole ;
+    rdfs:comment "An instance of AgentRole represents a role performed by an agent, which is temporally restricted by a starting and ending time.  Every agent role is performed by exactly one agent. One can create a subclass of AgentRole to model a particular kind of roles."^^xsd:string .
+
+[] rdfs:comment "Cruise trajectory's segments are traversed by a vessel"^^xsd:string .
+
+[] rdfs:comment "Range of realizedBy is InformationRealization  (guard: InformationObject)"^^xsd:string .
+
+[] rdfs:comment "Guarded range for performedBy (range: Agent, guard: AgentRole)"^^xsd:string .
+
+[] rdfs:comment "Range of hasDescription is xsd:string  (guard: InformationObject)"^^xsd:string .
+
+[] rdfs:comment "Range of hasCanonicalName is xsd:string  (guard: InformationObject)"^^xsd:string .
+
+[] rdfs:comment "Range of hasWebpage is xsd:anyURI  (guard: InformationObject)"^^xsd:string .
+
+[] rdfs:comment """This axiom is equivalent to the rule: 
+:traveledBy(?x,?y) ^ trajectory:hasSegment(?x,?z) -> trajectory:traversedBy(?z,?y)"""^^xsd:string .
+
+[] rdfs:comment "Range of alsoKnownAs is xsd:string  (guard: InformationObject)"^^xsd:string .
+
+[] rdfs:comment "Scoped range of atPort is Port where the scope is (inverse hasFix some CruiseTrajectory)"^^xsd:string .
+

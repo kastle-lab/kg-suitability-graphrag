@@ -1,0 +1,325 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://example.org/core_scholar_rich/> .
+@prefix owl2vec: <http://www.semanticweb.org/owl2vec#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/core_scholar_rich> rdfs:label "Core Scholar Rich Ontology"^^xsd:string ;
+    dcterms:description "A rich ontology for the Core Scholar domain capturing publications, scholarly roles, identifiers, publication structure, contact information, and academic organizational context."^^xsd:string ;
+    dcterms:title "Core Scholar Rich Ontology"^^xsd:string .
+
+ns1:advisedBy rdfs:label "advisedBy"^^xsd:string ;
+    rdfs:comment "Relates an author to the advisor associated with that author."^^xsd:string .
+
+ns1:advises rdfs:label "advises"^^xsd:string ;
+    rdfs:comment "Relates an advisor to an author advised by that advisor."^^xsd:string .
+
+ns1:associatedFieldOfStudy rdfs:label "associatedFieldOfStudy"^^xsd:string ;
+    rdfs:comment "Relates a publication to a field of study associated with it."^^xsd:string .
+
+ns1:associatedWith rdfs:label "associatedWith"^^xsd:string ;
+    rdfs:comment "Relates an agent to a department with which the agent is associated."^^xsd:string .
+
+ns1:atState rdfs:label "atState"^^xsd:string ;
+    rdfs:comment "Relates a location to the state in which it is situated."^^xsd:string .
+
+ns1:atTime rdfs:label "atTime"^^xsd:string ;
+    rdfs:comment "Specifies the date associated with a process state."^^xsd:string .
+
+ns1:contributedTo rdfs:label "contributedTo"^^xsd:string ;
+    rdfs:comment "Relates a contributor role to a publication it contributed to."^^xsd:string .
+
+ns1:dateOfPost rdfs:label "dateOfPost"^^xsd:string ;
+    rdfs:comment "Specifies the posting date of a publication."^^xsd:string .
+
+ns1:dateOfPublication rdfs:label "dateOfPublication"^^xsd:string ;
+    rdfs:comment "Specifies the publication date of a publication."^^xsd:string .
+
+ns1:dateOfSubmission rdfs:label "dateOfSubmission"^^xsd:string ;
+    rdfs:comment "Specifies the submission date of a publication."^^xsd:string .
+
+ns1:doiAsString rdfs:label "doiAsString"^^xsd:string ;
+    rdfs:comment "Provides the literal DOI string."^^xsd:string .
+
+ns1:hasAbstract rdfs:label "hasAbstract"^^xsd:string ;
+    rdfs:comment "Relates a publication to its abstract."^^xsd:string .
+
+ns1:hasAssociatedAgent rdfs:label "hasAssociatedAgent"^^xsd:string ;
+    rdfs:comment "Relates a department to an agent associated with it."^^xsd:string .
+
+ns1:hasContactInformation rdfs:label "hasContactInformation"^^xsd:string ;
+    rdfs:comment "Relates an agent to contact information for that agent."^^xsd:string .
+
+ns1:hasContributor rdfs:label "hasContributor"^^xsd:string ;
+    rdfs:comment "Relates a publication to a contributor role associated with it."^^xsd:string .
+
+ns1:hasDescription rdfs:label "hasDescription"^^xsd:string ;
+    rdfs:comment "Provides the description text of an abstract."^^xsd:string .
+
+ns1:hasIdentifier rdfs:label "hasIdentifier"^^xsd:string ;
+    rdfs:comment "Relates a publication to its DOI identifier."^^xsd:string .
+
+ns1:hasIssue rdfs:label "hasIssue"^^xsd:string ;
+    rdfs:comment "Relates periodical literature to one of its issues."^^xsd:string .
+
+ns1:hasNumericIdentifier rdfs:label "hasNumericIdentifier"^^xsd:string ;
+    rdfs:comment "Provides a numeric identifier for an article."^^xsd:string .
+
+ns1:hasPart rdfs:label "hasPart"^^xsd:string ;
+    rdfs:comment "Relates an entity to another entity that forms one of its parts."^^xsd:string .
+
+ns1:hasPublicationType rdfs:label "hasPublicationType"^^xsd:string ;
+    rdfs:comment "Relates a publication to its publication type."^^xsd:string .
+
+ns1:hasState rdfs:label "hasState"^^xsd:string ;
+    rdfs:comment "Relates a city to a state associated with it."^^xsd:string .
+
+ns1:hasTitle rdfs:label "hasTitle"^^xsd:string ;
+    rdfs:comment "Provides the title of a publication."^^xsd:string .
+
+ns1:hasVolume rdfs:label "hasVolume"^^xsd:string ;
+    rdfs:comment "Relates periodical literature to one of its volumes."^^xsd:string .
+
+ns1:inCity rdfs:label "inCity"^^xsd:string ;
+    rdfs:comment "Relates a state to a city associated with it."^^xsd:string .
+
+ns1:isAbstractOf rdfs:label "isAbstractOf"^^xsd:string ;
+    rdfs:comment "Relates an abstract to the publication it describes."^^xsd:string .
+
+ns1:isContactInformationFor rdfs:label "isContactInformationFor"^^xsd:string ;
+    rdfs:comment "Relates contact information to the agent it describes."^^xsd:string .
+
+ns1:isFieldOfStudyOf rdfs:label "isFieldOfStudyOf"^^xsd:string ;
+    rdfs:comment "Relates a field of study to a publication associated with it."^^xsd:string .
+
+ns1:isIdentifierFor rdfs:label "isIdentifierFor"^^xsd:string ;
+    rdfs:comment "Relates a DOI identifier to the publication it identifies."^^xsd:string .
+
+ns1:isIssueOf rdfs:label "isIssueOf"^^xsd:string ;
+    rdfs:comment "Relates an issue to the periodical literature it belongs to."^^xsd:string .
+
+ns1:isLocationOf rdfs:label "isLocationOf"^^xsd:string ;
+    rdfs:comment "Relates a location to a university located there."^^xsd:string .
+
+ns1:isPerformedBy rdfs:label "isPerformedBy"^^xsd:string ;
+    rdfs:comment "Relates a role to the agent that performs it."^^xsd:string .
+
+ns1:isPublicationStateOf rdfs:label "isPublicationStateOf"^^xsd:string ;
+    rdfs:comment "Relates a process state to a publication in that state."^^xsd:string .
+
+ns1:isPublicationTypeOf rdfs:label "isPublicationTypeOf"^^xsd:string ;
+    rdfs:comment "Relates a publication type to a publication categorized by it."^^xsd:string .
+
+ns1:isStateOf rdfs:label "isStateOf"^^xsd:string ;
+    rdfs:comment "Relates a state to a location situated in it."^^xsd:string .
+
+ns1:isVolumeOf rdfs:label "isVolumeOf"^^xsd:string ;
+    rdfs:comment "Relates a volume to the periodical literature it belongs to."^^xsd:string .
+
+ns1:issueNumber rdfs:label "issueNumber"^^xsd:string ;
+    rdfs:comment "Provides the issue number of an issue."^^xsd:string .
+
+ns1:locatedAt rdfs:label "locatedAt"^^xsd:string ;
+    rdfs:comment "Relates a university to a location."^^xsd:string .
+
+ns1:nameAsString rdfs:label "nameAsString"^^xsd:string ;
+    rdfs:comment "Provides the lexical string of a name."^^xsd:string .
+
+ns1:partOf rdfs:label "partOf"^^xsd:string ;
+    rdfs:comment "Relates an entity to a larger entity of which it is a part."^^xsd:string .
+
+ns1:performsRole rdfs:label "performsRole"^^xsd:string ;
+    rdfs:comment "Relates an agent to a role that the agent performs."^^xsd:string .
+
+ns1:publicationState rdfs:label "publicationState"^^xsd:string ;
+    rdfs:comment "Relates a publication to its current process state."^^xsd:string .
+
+ns1:stateAsString rdfs:label "stateAsString"^^xsd:string ;
+    rdfs:comment "Provides the textual value of a process state."^^xsd:string .
+
+ns1:submits rdfs:label "submits"^^xsd:string ;
+    rdfs:comment "Relates an author to a publication submitted by that author."^^xsd:string .
+
+ns1:submittedBy rdfs:label "submittedBy"^^xsd:string ;
+    rdfs:comment "Relates a publication to the author who submitted it."^^xsd:string .
+
+ns1:typeAsString rdfs:label "typeAsString"^^xsd:string ;
+    rdfs:comment "Provides the textual value of a publication type."^^xsd:string .
+
+ns1:volumeNumber rdfs:label "volumeNumber"^^xsd:string ;
+    rdfs:comment "Provides the volume number of a volume."^^xsd:string .
+
+ns1:Abstract rdfs:label "Abstract"^^xsd:string ;
+    ns1:isAbstractOf ns1:Publication ;
+    rdfs:comment "An abstract associated with a publication."^^xsd:string .
+
+ns1:AcademicConcentration rdfs:label "AcademicConcentration"^^xsd:string ;
+    rdfs:comment "A specialized academic concentration within a field of study."^^xsd:string ;
+    rdfs:subClassOf ns1:FieldOfStudy .
+
+ns1:City rdfs:label "City"^^xsd:string ;
+    ns1:hasState ns1:State ;
+    rdfs:comment "A city associated with a state."^^xsd:string .
+
+ns1:DOI rdfs:label "DOI"^^xsd:string ;
+    ns1:isIdentifierFor ns1:Publication ;
+    rdfs:comment "A DOI identifier associated with a publication."^^xsd:string .
+
+ns1:Discipline rdfs:label "Discipline"^^xsd:string ;
+    rdfs:comment "A discipline within a broader field of study."^^xsd:string ;
+    rdfs:subClassOf ns1:FieldOfStudy .
+
+ns1:EmailAddress rdfs:label "EmailAddress"^^xsd:string ;
+    rdfs:comment "An email address as contact information."^^xsd:string ;
+    rdfs:subClassOf ns1:ContactInformation .
+
+ns1:FamilyName rdfs:label "FamilyName"^^xsd:string ;
+    rdfs:comment "A family name component of a name."^^xsd:string ;
+    rdfs:subClassOf ns1:Name .
+
+ns1:FirstName rdfs:label "FirstName"^^xsd:string ;
+    rdfs:comment "A first or given name component of a name."^^xsd:string ;
+    rdfs:subClassOf ns1:Name .
+
+ns1:Issue rdfs:label "Issue"^^xsd:string ;
+    ns1:isIssueOf ns1:PeriodicalLiterature ;
+    rdfs:comment "An issue of a periodical literature resource."^^xsd:string .
+
+ns1:PhoneNumber rdfs:label "PhoneNumber"^^xsd:string ;
+    rdfs:comment "A phone number as contact information."^^xsd:string ;
+    rdfs:subClassOf ns1:ContactInformation .
+
+ns1:ProcessState rdfs:label "ProcessState"^^xsd:string ;
+    ns1:isPublicationStateOf ns1:Publication ;
+    rdfs:comment "A process state associated with a publication lifecycle."^^xsd:string .
+
+ns1:PublicationType rdfs:label "PublicationType"^^xsd:string ;
+    ns1:isPublicationTypeOf ns1:Publication ;
+    rdfs:comment "A category describing the type of a publication."^^xsd:string .
+
+ns1:SpatialExtent rdfs:label "SpatialExtent"^^xsd:string ;
+    owl2vec:superClassOf ns1:Location ;
+    rdfs:comment "A spatial extent used to contextualize locations."^^xsd:string .
+
+ns1:Volume rdfs:label "Volume"^^xsd:string ;
+    ns1:isVolumeOf ns1:PeriodicalLiterature ;
+    rdfs:comment "A volume of a periodical literature resource."^^xsd:string .
+
+xsd:date a rdfs:Datatype .
+
+xsd:int a rdfs:Datatype .
+
+xsd:string a rdfs:Datatype .
+
+ns1:Advisor rdfs:label "Advisor"^^xsd:string ;
+    ns1:advises ns1:Author ;
+    rdfs:comment "A scholarly advisory role."^^xsd:string ;
+    rdfs:subClassOf ns1:Role .
+
+ns1:Contributor rdfs:label "Contributor"^^xsd:string ;
+    ns1:contributedTo ns1:Publication ;
+    rdfs:comment "A role representing contribution to a publication."^^xsd:string ;
+    rdfs:subClassOf ns1:Role .
+
+ns1:State rdfs:label "State"^^xsd:string ;
+    ns1:inCity ns1:City ;
+    ns1:isStateOf ns1:Location ;
+    rdfs:comment "A state associated with a location."^^xsd:string .
+
+ns1:Agent rdfs:label "Agent"^^xsd:string ;
+    ns1:associatedWith ns1:Department ;
+    ns1:hasContactInformation ns1:ContactInformation ;
+    ns1:performsRole ns1:Role ;
+    rdfs:comment "An actor participating in scholarly activity."^^xsd:string .
+
+ns1:Author rdfs:label "Author"^^xsd:string ;
+    ns1:advisedBy ns1:Advisor ;
+    ns1:submits ns1:Publication ;
+    rdfs:comment "A role representing authorship."^^xsd:string ;
+    rdfs:subClassOf ns1:Role .
+
+ns1:FieldOfStudy rdfs:label "FieldOfStudy"^^xsd:string ;
+    ns1:isFieldOfStudyOf ns1:Publication ;
+    owl2vec:superClassOf ns1:AcademicConcentration,
+        ns1:Discipline ;
+    rdfs:comment "A field of scholarly study."^^xsd:string .
+
+ns1:Location rdfs:label "Location"^^xsd:string ;
+    ns1:atState ns1:State ;
+    ns1:isLocationOf ns1:University ;
+    rdfs:comment "A location associated with a university."^^xsd:string ;
+    rdfs:subClassOf ns1:SpatialExtent .
+
+ns1:Name rdfs:label "Name"^^xsd:string ;
+    owl2vec:superClassOf ns1:FamilyName,
+        ns1:FirstName ;
+    rdfs:comment "A name represented as contact information."^^xsd:string ;
+    rdfs:subClassOf ns1:ContactInformation .
+
+ns1:PeriodicalLiterature rdfs:label "PeriodicalLiterature"^^xsd:string ;
+    ns1:hasIssue ns1:Issue ;
+    ns1:hasVolume ns1:Volume ;
+    rdfs:comment "A periodical literature resource composed of issues and volumes."^^xsd:string ;
+    rdfs:subClassOf ns1:Article .
+
+rdfs:Datatype owl2vec:typeOf xsd:date,
+        xsd:int,
+        xsd:string .
+
+ns1:Article rdfs:label "Article"^^xsd:string ;
+    ns1:hasPart ns1:College,
+        ns1:Department,
+        ns1:Publication ;
+    owl2vec:superClassOf ns1:PeriodicalLiterature ;
+    rdfs:comment "An article-level publication component."^^xsd:string .
+
+ns1:ContactInformation rdfs:label "ContactInformation"^^xsd:string ;
+    ns1:isContactInformationFor ns1:Agent ;
+    owl2vec:superClassOf ns1:EmailAddress,
+        ns1:Name,
+        ns1:PhoneNumber ;
+    rdfs:comment "Contact information associated with an agent."^^xsd:string .
+
+ns1:Department rdfs:label "Department"^^xsd:string ;
+    ns1:hasAssociatedAgent ns1:Agent ;
+    ns1:partOf ns1:Article,
+        ns1:College,
+        ns1:University ;
+    rdfs:comment "An academic department within a college."^^xsd:string .
+
+ns1:Role rdfs:label "Role"^^xsd:string ;
+    ns1:isPerformedBy ns1:Agent ;
+    owl2vec:superClassOf ns1:Advisor,
+        ns1:Author,
+        ns1:Contributor ;
+    rdfs:comment "A role performed by an agent in the scholarly domain."^^xsd:string .
+
+ns1:University rdfs:label "University"^^xsd:string ;
+    ns1:hasPart ns1:College,
+        ns1:Department,
+        ns1:Publication ;
+    ns1:locatedAt ns1:Location ;
+    rdfs:comment "A university associated with a location and containing colleges."^^xsd:string .
+
+ns1:College rdfs:label "College"^^xsd:string ;
+    ns1:hasPart ns1:College,
+        ns1:Department,
+        ns1:Publication ;
+    ns1:partOf ns1:Article,
+        ns1:College,
+        ns1:University ;
+    rdfs:comment "A college within a university."^^xsd:string .
+
+ns1:Publication rdfs:label "Publication"^^xsd:string ;
+    ns1:associatedFieldOfStudy ns1:FieldOfStudy ;
+    ns1:hasAbstract ns1:Abstract ;
+    ns1:hasContributor ns1:Contributor ;
+    ns1:hasIdentifier ns1:DOI ;
+    ns1:hasPublicationType ns1:PublicationType ;
+    ns1:partOf ns1:Article,
+        ns1:College,
+        ns1:University ;
+    ns1:publicationState ns1:ProcessState ;
+    ns1:submittedBy ns1:Author ;
+    rdfs:comment "A scholarly publication with metadata, identifiers, and state."^^xsd:string .
+

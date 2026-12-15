@@ -1,0 +1,3416 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix ns1: <http://stko-kwg.geog.ucsb.edu/lod/ontology/> .
+@prefix owl2vec: <http://www.semanticweb.org/owl2vec#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://gnis-ld.org/lod/gnis/ontology/citation> rdfs:label "citation"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/country> rdfs:label "country"@en .
+
+<http://gnis-ld.org/lod/gnis/ontology/county> rdfs:label "county"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/countyCode> rdfs:label "county code"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/countyId> rdfs:label "county id"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/countyName> rdfs:label "county name"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/dateFeatureCreated> rdfs:label "date feature created"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/dateFeatureEdited> rdfs:label "date feature edited"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/dateNameCreated> rdfs:label "date name created"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/description> rdfs:label "description"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/elevation> rdfs:label "elevation"@en .
+
+<http://gnis-ld.org/lod/gnis/ontology/featureId> rdfs:label "feature id"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/history> rdfs:label "history"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/mapName> rdfs:label "map name"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/officialName> rdfs:label "official name"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/state> rdfs:label "state"@en .
+
+<http://gnis-ld.org/lod/gnis/ontology/stateCode> rdfs:label "state code"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/stateId> rdfs:label "state id"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/stateName> rdfs:label "state name"^^xsd:string .
+
+<http://gnis-ld.org/lod/usgs/ontology/Area> rdfs:label "Source - https://gnis-ld.org/"^^xsd:string,
+        "Area"@en .
+
+<http://gnis-ld.org/lod/usgs/ontology/CivilGovernment> rdfs:label "Source - https://gnis-ld.org/"^^xsd:string,
+        "Civil Government"@en .
+
+<http://gnis-ld.org/lod/usgs/ontology/Feature> rdfs:label "USGS Feature"^^xsd:string .
+
+<http://gnis-ld.org/lod/usgs/ontology/Military> rdfs:label "Military"@en .
+
+<http://gnis-ld.org/lod/usgs/ontology/Unknown> rdfs:label "Unknown"@en ;
+    rdfs:comment "Unknown feature type"@en .
+
+<http://ld.iospress.nl/rdf/geocode/country> rdfs:label "country"^^xsd:string .
+
+<http://qudt.org/2.1/schema/qudt#Unit> rdfs:label "Unit"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/ontology> rdfs:label "KWG Integrated Ontology"@en ;
+    dcterms:description "This ontology supports the KnowWhereGraph"@en .
+
+ns1:Geometry rdfs:label "Geometry"^^xsd:string .
+
+ns1:HazardEpisode rdfs:label "NOAA Hazard Episode"^^xsd:string ;
+    ns1:episodeHasPart ns1:NOAAHazardEvent ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string .
+
+ns1:address rdfs:label "address"^^xsd:string .
+
+ns1:administrativeLevel rdfs:label "administrative level"^^xsd:string .
+
+ns1:affectedBy rdfs:label "affected by"^^xsd:string .
+
+ns1:affectedByInverse rdfs:label "inverse of affected by"^^xsd:string .
+
+ns1:amountApproved_HA rdfs:label "amount approved for housing assistance"^^xsd:string ;
+    rdfs:comment "The total amount approved for Housing Assistance from the Individual and Households Program in dollars"^^xsd:string .
+
+ns1:amountApproved_IHP rdfs:label "amount approved for individuals and households"^^xsd:string ;
+    rdfs:comment "The total amount approved for the Individual and Households Program in dollars"^^xsd:string .
+
+ns1:amountApproved_ONA rdfs:label "amount approved for other needs assistance"^^xsd:string ;
+    rdfs:comment "The total amount approved for Other Needs Assistance from the Individual and Households Program in dollars"^^xsd:string .
+
+ns1:anomaly rdfs:label "anomaly"^^xsd:string ;
+    rdfs:comment "Divisional anomaly (1-month period) for the measured climate property"^^xsd:string .
+
+ns1:cbsaCode rdfs:label "cbsa code"^^xsd:string ;
+    rdfs:comment "A core-based statistical area is a U.S. geographic area defined by the Office of Management and Budget that consists of one or more counties anchored by an urban center of at least 10,000 people plus adjacent counties that are socioeconomically tied to the urban center by commuting"^^xsd:string .
+
+ns1:cbsaName rdfs:label "cbsa name"^^xsd:string ;
+    rdfs:comment "A core-based statistical area is a U.S. geographic area defined by the Office of Management and Budget that consists of one or more counties anchored by an urban center of at least 10,000 people plus adjacent counties that are socioeconomically tied to the urban center by commuting"^^xsd:string .
+
+ns1:censusGeographyTime rdfs:label "census geography time"^^xsd:string .
+
+ns1:climateDivisionFIPS rdfs:label "climate division FIPS"^^xsd:string ;
+    rdfs:comment "FIPS code for the climate division boundary"^^xsd:string .
+
+ns1:climateDivisionNCDC_GEO rdfs:label "climate division NCDC GEO"^^xsd:string ;
+    rdfs:comment "National Climatic Data Center identifier"^^xsd:string .
+
+ns1:climateDivisionName rdfs:label "climate division name"^^xsd:string ;
+    rdfs:comment "Name of climate division boundary"^^xsd:string .
+
+ns1:climateDivisionNumber rdfs:label "climate division number"^^xsd:string ;
+    rdfs:comment "NOAA climate division number"^^xsd:string .
+
+ns1:compositePercentageInformation rdfs:label "composite drought zone percentage information"^^xsd:string .
+
+ns1:correspondingMapID rdfs:label "corresponding map ID"^^xsd:string .
+
+ns1:dailyAQIValue rdfs:label "daily AQI value"^^xsd:string ;
+    rdfs:comment "Air Quality Index values for the specified year and location recorded by EPA"^^xsd:string .
+
+ns1:designatedArea rdfs:label "designated area"^^xsd:string ;
+    rdfs:comment "The name or phrase describing the U.S. county that was included in the declaration"^^xsd:string .
+
+ns1:detailsURL rdfs:label "details URL"^^xsd:string .
+
+ns1:endsAt rdfs:label "hazard ends at"^^xsd:string .
+
+ns1:episodeHasPart rdfs:label "episode has part"^^xsd:string ;
+    rdfs:comment "This is the relation between episodes and storm events in the NOAA storm impact dataset."^^xsd:string .
+
+ns1:fipsCountyCode rdfs:label "county FIPS code"^^xsd:string .
+
+ns1:fipsStateCode rdfs:label "state FIPS code"^^xsd:string .
+
+ns1:hasAzimuth rdfs:label "has azimuth"^^xsd:string .
+
+ns1:hasChiefJudge rdfs:label "has chief judge"^^xsd:string .
+
+ns1:hasCode rdfs:label "census area code"^^xsd:string,
+        "has drought intensity code"^^xsd:string ;
+    rdfs:comment "metropolitan and micropolitan statistical area code"^^xsd:string .
+
+ns1:hasDeclaration rdfs:label "has declaration"^^xsd:string ;
+    rdfs:comment "The relationship between a diasaster and declaration in the OpenFEMA dataset"^^xsd:string .
+
+ns1:hasDeclarationDate rdfs:label "has declaration date"^^xsd:string ;
+    rdfs:comment "The date a declaration was approved"^^xsd:string .
+
+ns1:hasDeclarationID rdfs:label "has declaration ID"^^xsd:string ;
+    rdfs:comment "Unique identifier of each declaration"^^xsd:string .
+
+ns1:hasDeclarationRequestNo rdfs:label "has declaration request no"^^xsd:string ;
+    rdfs:comment "The identifier of the declaration when it was submitted for approval/request"^^xsd:string .
+
+ns1:hasDeclarationTitle rdfs:label "has declaration title"^^xsd:string ;
+    rdfs:comment "Title of the declaration"^^xsd:string .
+
+ns1:hasDisasterName rdfs:label "has disaster name"^^xsd:string ;
+    rdfs:comment "Name of the Disaster that the declaration was submitted or approved for"^^xsd:string .
+
+ns1:hasDisasterNumber rdfs:label "has disaster number"^^xsd:string ;
+    rdfs:comment "The identifier of each disaster - this is unique to the FEMA declaration dataset. Storm related disaster are related to NOAA Storm dataset. See property kwg-ont:noaaDisasterID"^^xsd:string .
+
+ns1:hasFIPS rdfs:label "has FIPS"^^xsd:string .
+
+ns1:hasFireCause rdfs:label "has fire cause"^^xsd:string .
+
+ns1:hasFireMappingAssessmentLabel rdfs:label "has fire mapping assessment label"^^xsd:string .
+
+ns1:hasFireMappingAssessmentLabelInverse rdfs:label "has fire mapping label inverse"^^xsd:string .
+
+ns1:hasFireName rdfs:label "has mtbs fire name"^^xsd:string .
+
+ns1:hasGEOID rdfs:label "has GEOID"^^xsd:string ;
+    rdfs:comment "Refers to the GEOID20 property of zip code data obtained from the census bureau."^^xsd:string .
+
+ns1:hasGeometry rdfs:label "kwg - has geometry"^^xsd:string .
+
+ns1:hasGeometryCollection rdfs:label "has geometry collection"^^xsd:string .
+
+ns1:hasGeometryMember rdfs:label "has geometry member"^^xsd:string .
+
+ns1:hasGeometryMemberInverse rdfs:label "inverse of has geometry member"^^xsd:string .
+
+ns1:hasIncidentName rdfs:label "has incident name"^^xsd:string .
+
+ns1:hasJudgeInfo rdfs:label "has judge info"^^xsd:string .
+
+ns1:hasLength rdfs:label "road length"^^xsd:string .
+
+ns1:hasMapUnitAreaSymbol rdfs:label "has map unit area symbol"^^xsd:string .
+
+ns1:hasMappingProgram rdfs:label "has mapping program"^^xsd:string .
+
+ns1:hasMappingProgramInverse rdfs:label "has mapping program inverse"^^xsd:string .
+
+ns1:hasName rdfs:label "has federal judicial district name"^^xsd:string .
+
+ns1:hasNarrative rdfs:label "has hazard narrative"^^xsd:string .
+
+ns1:hasPart rdfs:label "has part"^^xsd:string .
+
+ns1:hasProgram rdfs:label "has program"^^xsd:string ;
+    rdfs:comment "The relationship between disaster and program in the OpenFEMA dataset"^^xsd:string .
+
+ns1:hasProgramCloseOutDate rdfs:label "has program close out date"^^xsd:string ;
+    rdfs:comment "The date when the relief program was closed"^^xsd:string .
+
+ns1:hasProgramDescription rdfs:label "has program description"^^xsd:string ;
+    rdfs:comment "The description of the relief program"^^xsd:string .
+
+ns1:hasProgramDesignatedDate rdfs:label "has program designated date"^^xsd:string ;
+    rdfs:comment "The date when the relief program began"^^xsd:string .
+
+ns1:hasProgramID rdfs:label "has program ID"^^xsd:string ;
+    rdfs:comment "Unique Identifier of the Program"^^xsd:string .
+
+ns1:hasRange rdfs:label "has range"^^xsd:string .
+
+ns1:hasRoadName rdfs:label "has road name"^^xsd:string .
+
+ns1:hasRoadSign rdfs:label "has road sign"^^xsd:string .
+
+ns1:hasRoadType rdfs:label "has road type"^^xsd:string .
+
+ns1:hasSegment rdfs:label "has hazard segment"^^xsd:string .
+
+ns1:hasSoilMapUnitKey rdfs:label "has soil map unit key"^^xsd:string .
+
+ns1:hasSoilMapUnitSymbol rdfs:label "has soil map unit symbol"^^xsd:string .
+
+ns1:hasStormTrack rdfs:label "has storm track"^^xsd:string .
+
+ns1:hasStormTracklet rdfs:label "has storm tracklet"^^xsd:string ;
+    rdfs:comment "Relation between hurricane storm and smaller storm tracklets"^^xsd:string .
+
+ns1:hasTemporalScope rdfs:label "has temporal scope"^^xsd:string ;
+    rdfs:comment "The temporal scoping property in KWG to represent the temporal extent of a hazard feature"^^xsd:string .
+
+ns1:hasTraumaDefinition rdfs:label "has trauma definition"^^xsd:string .
+
+ns1:hasTraumaDescription rdfs:label "has trauma description"^^xsd:string .
+
+ns1:hasZipCode rdfs:label "has zip code"^^xsd:string .
+
+ns1:helipadAvailability rdfs:label "helipad availability"^^xsd:string .
+
+ns1:hospitalAddress rdfs:label "hospital address"^^xsd:string .
+
+ns1:hospitalName rdfs:label "hospital name"^^xsd:string .
+
+ns1:hospitalStatus rdfs:label "hospital status"^^xsd:string .
+
+ns1:hospitalType rdfs:label "hospital type"^^xsd:string .
+
+ns1:inCircuit rdfs:label "in circuit"^^xsd:string .
+
+ns1:isHMProgramDeclared rdfs:label "is hazard mitigation program declared"^^xsd:string ;
+    rdfs:comment "Denotes whether the Hazard Mitigation program was declared"^^xsd:string .
+
+ns1:isIAProgramDeclared rdfs:label "is individual assistance program declared"^^xsd:string ;
+    rdfs:comment "Denotes whether the Individual Assistance program was declared"^^xsd:string .
+
+ns1:isIHProgramDeclared rdfs:label "is individual and households program declared"^^xsd:string ;
+    rdfs:comment "Denotes whether the Individuals and Households program was declared"^^xsd:string .
+
+ns1:isPAProgramDeclared rdfs:label "is public assistance program declared"^^xsd:string ;
+    rdfs:comment "Denotes whether the Public Assistance program was declared"^^xsd:string .
+
+ns1:mean rdfs:label "mean"^^xsd:string ;
+    rdfs:comment "Divisional mean (1901-2000 period) for the measured climate property"^^xsd:string .
+
+ns1:nielsenMarketZoneDMA rdfs:label "nielsen market zone DMA"^^xsd:string .
+
+ns1:nielsenMarketZoneHHTV rdfs:label "nielsen market zone HHTV"^^xsd:string .
+
+ns1:nielsenMarketZoneID rdfs:label "nielsen market zone ID"^^xsd:string .
+
+ns1:nielsenMarketZonePUSA rdfs:label "nielsen market zone PUSA"^^xsd:string .
+
+ns1:nielsenMarketZoneRank rdfs:label "nielsen market zone rank"^^xsd:string .
+
+ns1:noHospitalBeds rdfs:label "no of hospital beds"^^xsd:string .
+
+ns1:noaaDisasterID rdfs:label "noaa disaster impact ID"^^xsd:string ;
+    rdfs:comment "Disaster ID from NOAA Storm Event dataset"^^xsd:string .
+
+ns1:nominatedBy rdfs:label "nominated by"^^xsd:string .
+
+ns1:nominatedTime rdfs:label "nominated time"^^xsd:string .
+
+ns1:obligatedAmountCat_AB rdfs:label "obligated amount category AB"^^xsd:string ;
+    rdfs:comment "The Public Assistance grant funding available in dollars to the grantee (State), for sub-grantee approved Project Worksheets in categories A and B, or Emergency Work. Category A: Debris removal; Category B: Emergency protective measures"^^xsd:string .
+
+ns1:obligatedAmountCat_C_G rdfs:label "obligated amount category C-G"^^xsd:string ;
+    rdfs:comment "The Public Assistance grant funding available in dollars to the grantee (State), for sub-grantee approved Project Worksheets in categories C through G, or Permanent Work. Category C: Roads and bridges; Category D: Water control facilities; Category E: Public buildings and contents; Category F: Public utilities; Category G: Parks, recreational, and other facilities"^^xsd:string .
+
+ns1:obligatedAmount_HMGP rdfs:label "obligated amount hazard mitigation program"^^xsd:string ;
+    rdfs:comment "Total amount obligated under the Hazard Mitigation Grant Program in dollars. The total amount obligated represents the amount obligated for Regular Project Costs, Planning Costs, Initiative Project Costs, Recipient Management Costs, Recipient Admin Costs and Subrecipient Admin Costs"^^xsd:string .
+
+ns1:obligatedAmount_PA rdfs:label "obligated amount public assistance"^^xsd:string ;
+    rdfs:comment "The Public Assistance grant funding available in dollars to the grantee (State), for sub-grantee approved Project Worksheets"^^xsd:string .
+
+ns1:pharmacyName rdfs:label "pharmacy name"^^xsd:string .
+
+ns1:pharmacyType rdfs:label "pharmacy type"^^xsd:string .
+
+ns1:pocValue rdfs:label "poc value"^^xsd:string ;
+    rdfs:comment "EPA Air Quality Instrument ID"^^xsd:string .
+
+ns1:publicHealthDepartmentName rdfs:label "public health department name"^^xsd:string .
+
+ns1:rank rdfs:label "rank"^^xsd:string ;
+    rdfs:comment "Dvisional rank (1-month period)for the measured climate property"^^xsd:string .
+
+ns1:sfContains rdfs:label "contains (simple feature)"^^xsd:string ;
+    dcterms:description "Exists if the subject SpatialObject spatially contains the object SpatialObject. DE-9IM: T*****FF*"^^xsd:string ;
+    rdfs:comment "KWG's spatial contains relation"^^xsd:string .
+
+ns1:sfCrosses rdfs:label "crosses (simple feature)"^^xsd:string ;
+    dcterms:description "Exists if the subject SpatialObject spatially crosses the object SpatialObject. DE-9IM: T*T******"^^xsd:string ;
+    rdfs:comment "KWG's spatial comment relation"^^xsd:string .
+
+ns1:sfEquals rdfs:label "equals (simple feature)"^^xsd:string ;
+    dcterms:description "Exists if the subject SpatialObject spatially equals the object SpatialObject. DE-9IM: TFFFTFFFT"^^xsd:string ;
+    rdfs:comment "KWG's spatial equal relation"^^xsd:string .
+
+ns1:sfOverlaps rdfs:label "overlaps (simple feature)"^^xsd:string ;
+    dcterms:description "Exists if the subject SpatialObject spatially overlaps the object SpatialObject. DE-9IM: T*T***T**"^^xsd:string ;
+    rdfs:comment "KWG's spatial overlap relation"^^xsd:string .
+
+ns1:sfTouches rdfs:label "touches (simple feature)"^^xsd:string ;
+    dcterms:description """Exists if the subject SpatialObject spatially touches the object SpatialObject.
+DE-9IM: FT******* ^ F**T***** ^ F***T****"""^^xsd:string ;
+    rdfs:comment "KWG's spatial touches relation"^^xsd:string .
+
+ns1:sfWithin rdfs:label "within (simple feature)"^^xsd:string ;
+    dcterms:description "Exists if the subject SpatialObject is spatially within the object SpatialObject. DE-9IM: T*F**F***"^^xsd:string ;
+    rdfs:comment "KWG's spatial within relation"^^xsd:string .
+
+ns1:siteID rdfs:label "site ID"^^xsd:string ;
+    rdfs:comment "EPA Air Quality Sensor ID"^^xsd:string .
+
+ns1:siteName rdfs:label "site name"^^xsd:string ;
+    rdfs:comment "EPA Air Quality Sensor Name"^^xsd:string .
+
+ns1:spatialRelation rdfs:label "spatial relation"^^xsd:string ;
+    rdfs:comment "KWG's general spatial relation"^^xsd:string .
+
+ns1:startsFrom rdfs:label "hazard starts from"^^xsd:string,
+        "road segment starts from"^^xsd:string .
+
+ns1:target rdfs:label "target"^^xsd:string ;
+    rdfs:comment "This property denotes the relation between an observation and a S2 Cell. This is analogous to a the property sosa:hasFearureOfInterest."^^xsd:string .
+
+ns1:telephoneNo rdfs:label "telephone no"^^xsd:string .
+
+ns1:timeScale rdfs:label "time scale"^^xsd:string ;
+    rdfs:comment "Property that measures the duration over which NOAA's climate division observation measurements are made"^^xsd:string .
+
+ns1:totalNumberApproved_IA rdfs:label "total number approved individual assistance"^^xsd:string ;
+    rdfs:comment "The number of disaster assistance applications that were approved for Individual Assistance"^^xsd:string .
+
+ns1:traumaCareLevel rdfs:label "trauma care level"^^xsd:string .
+
+ns1:traumaDescriptionForState rdfs:label "trauma description for state"^^xsd:string .
+
+ns1:traumaDescriptionSource rdfs:label "trauma description source"^^xsd:string .
+
+ns1:traumaDescriptionSourceDate rdfs:label "trauma description source date"^^xsd:string .
+
+ns1:typeOfLSAD rdfs:label "type of legal/statistical area description (LSAD) area"^^xsd:string ;
+    rdfs:comment "The legal/statistical area description (LSAD) codes describe the particular typology for each geographic entity."^^xsd:string .
+
+ns1:value rdfs:label "value"^^xsd:string ;
+    rdfs:comment "Divisional value (1-month period)of the measured climate property"^^xsd:string .
+
+ns1:website rdfs:label "website"^^xsd:string .
+
+ns1:zipCode rdfs:label "zip code"^^xsd:string .
+
+ns1:zoneNumber rdfs:label "zone number"^^xsd:string ;
+    rdfs:comment "NOAA national weather zone number from https://www.nws.noaa.gov/directives/sym/pd01005007curr.pdf"^^xsd:string .
+
+geo:asWKT skos:prefLabel "as WKT"@en .
+
+geo:hasSerialization skos:prefLabel "has serialization"@en .
+
+xsd:dateTimeStamp rdfs:label "date time stamp"@en .
+
+time:hasDuration rdfs:label "has duration"@en .
+
+time:hasDurationDescription rdfs:label "has duration description"@en .
+
+time:hasTemporalDuration rdfs:label "has temporal duration"@en .
+
+time:hasTime rdfs:label "has time"@en .
+
+time:hasXSDDuration rdfs:label "has XSD duration"@en ;
+    rdfs:comment "Extent of a temporal entity, expressed using xsd:duration"@en .
+
+time:inXSDDate rdfs:label "in XSD date"@en .
+
+time:inXSDDateTimeStamp rdfs:label "in XSD Date-Time-Stamp"@en .
+
+time:inXSDgYear rdfs:label "in XSD g-Year"@en .
+
+sosa:hasABBR rdfs:label "has abbreviation"^^xsd:string .
+
+sosa:hasFeatureOfInterest rdfs:label "hasFeatureOfInterest"^^xsd:string .
+
+sosa:hasMember rdfs:label "hasMember"^^xsd:string .
+
+sosa:hasSimpleResult rdfs:label "hasSimpleResult"^^xsd:string .
+
+sosa:observedProperty rdfs:label "observedProperty"^^xsd:string .
+
+<http://gnis-ld.org/lod/gnis/ontology/County> rdfs:label "County"@en ;
+    rdfs:comment "Source - https://gnis-ld.org/"^^xsd:string,
+        "Second-order division of a nation such as parish, borough, county, municipio, or judicial division, and independent cities in Maryland, Missouri, Nevada, and Virginia."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Division> .
+
+<http://gnis-ld.org/lod/gnis/ontology/State> rdfs:label "State"@en ;
+    rdfs:comment "Source - https://gnis-ld.org/"^^xsd:string,
+        "First-order division of a nation."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Division> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Airport> rdfs:label "Airport"@en ;
+    rdfs:comment "A facility, on land, where aircraft can take off and land; usually consists of hard-surfaced landing strips, a control tower, hangars, and accommodations for passengers and cargo"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Arroyo> rdfs:label "Arroyo"@en ;
+    rdfs:comment "Watercourse or channel through which water may occasionally flow (coulee, draw, gully, wash)"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Bay> rdfs:label "Bay"@en ;
+    rdfs:comment " water area that is an opening of the sea or ocean into the land, or of an estuary, lake, or river into its shore"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Bench> rdfs:label "Bench"@en ;
+    rdfs:comment "An area of relatively level land on the flank of an elevation such as a hill, ridge, or mountain where the slope of the land rises on one side and descends on the opposite side (level)"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Bend> rdfs:label "Bend"@en ;
+    rdfs:comment "A curve in the course of a stream or the land within the curve"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Bridge> rdfs:label "Bridge"@en ;
+    rdfs:comment "A structure erected over a depression or obstacle to carry traffic or some facility such as a pipeline"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Building> rdfs:label "Building"@en ;
+    rdfs:comment "A permanent walled and roofed construction"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Cape> rdfs:label "Cape"@en ;
+    rdfs:comment "A relatively extensive land area jutting into a water body, which prominently marks a change in or interrupts notably the coastal trend of that water body"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Cemetery> rdfs:label "Cemetery"@en ;
+    rdfs:comment "A place for burying the dead"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Census> rdfs:label "Census"@en ;
+    rdfs:comment "Source - https://gnis-ld.org/"^^xsd:string,
+        "A statistical area delineated locally specifically for the tabulation of Census Bureau data"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Division> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Channel> rdfs:label "Channel"@en ;
+    rdfs:comment "Linear deep part of a body of water through which the main volume of water flows and is frequently used as aroute for watercraft (passage, reach, strait, thoroughfare, throughfare)"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Church> rdfs:label "Church"@en ;
+    rdfs:comment "Building used for religious worship (chapel, mosque, synagogue, tabernacle, temple)."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Cliff> rdfs:label "Cliff"@en ;
+    rdfs:comment "Very steep or vertical slope"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Crossing> rdfs:label "Crossing"@en ;
+    rdfs:comment "A place where two or more routes of transportation form a junction or intersection"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/EcologicalRegime> rdfs:label "Ecological Regime"^^xsd:string ;
+    owl2vec:superClassOf <http://gnis-ld.org/lod/usgs/ontology/Forest> ;
+    rdfs:comment "Source - https://gnis-ld.org/"^^xsd:string .
+
+<http://gnis-ld.org/lod/usgs/ontology/Embankment> rdfs:label "Embankment"^^xsd:string ;
+    owl2vec:superClassOf <http://gnis-ld.org/lod/usgs/ontology/Levee> ;
+    rdfs:comment "Source - https://gnis-ld.org/"^^xsd:string .
+
+<http://gnis-ld.org/lod/usgs/ontology/Flat> rdfs:label "Flat"@en ;
+    rdfs:comment "A level tract lying at a small depth below the surface of water, or alternately covered and left bare by the tide"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Gap> rdfs:label "Gap"@en ;
+    rdfs:comment "A low point or opening between mounts or in a ridge"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Glacier> rdfs:label "Glacier"@en ;
+    rdfs:comment "Body or stream of ice moving outward and downslope from an area of accumulation; an area of relatively permanent snow or ice on the top or side of a mountain or mountainous area"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Gut> rdfs:label "Gut"@en ;
+    rdfs:comment "A narrow natural passage or contracte strait connecting two bodies of water where no flow can be determined."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Harbor> rdfs:label "Harbor"@en ;
+    rdfs:comment "An area of water where ships, planes or other watercraft can anchor or dock"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Island> rdfs:label "Island"@en ;
+    rdfs:comment "An area of dry or relatively dry land surrounded by water or low wet land"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Isthmus> rdfs:label "Isthmus"@en ;
+    rdfs:comment "A narrow strip of land, bordered on both sides by water, connecting two larger land areas"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Lake> rdfs:label "Lake"@en ;
+    rdfs:comment "A standing body of water with a predominantly natural shoreliine surrounded by land"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Lava> rdfs:label "Lava"@en ;
+    rdfs:comment "Formations resulting from the consolidation of molten rock on the surface of the Earth"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Levee> rdfs:label "Levee"@en ;
+    rdfs:comment "Source - https://gnis-ld.org/"^^xsd:string,
+        "Natural or manmade embankment flanking alongside a stream"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Embankment> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Locale> rdfs:label "Locale"@en ;
+    rdfs:comment "Source - https://gnis-ld.org/"^^xsd:string,
+        "A named place not otherwise categorized."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Division> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Mine> rdfs:label "Mine"@en ;
+    rdfs:comment "An excavation in the earth for the purpose of extracting earth materials"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/MountainRange> rdfs:label "Mountain Range"@en ;
+    rdfs:comment "A series of connected and aligned mountains or mountain ridges"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Ocean> rdfs:label "Ocean"^^xsd:string ;
+    owl2vec:superClassOf <http://gnis-ld.org/lod/usgs/ontology/Sea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/OilField> rdfs:label "Oil Field"@en ;
+    rdfs:comment "An area where petroleum is or was removed from the Earth"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Park> rdfs:label "Park"@en ;
+    rdfs:comment "A place or area developed for public use, recreation, or preservation of a cultural or natural resource."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Plain> rdfs:label "Plain"@en ;
+    rdfs:comment "A structure built out into the water, usually with its greatest dimension at right angles to the shore, forming a landing place or a place alongside which vessels can lie."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/PopulatedPlace> rdfs:label "Populated Place"@en ;
+    rdfs:comment "Place or area with clustered or scattered buildings and a permanent human population (city, settlement, town, village). A populated place is usually not incorporated and by definition has no legal boundaries. However, a populated place may have a corresponding \"civil\" record, the legal boundaries of which may or may not coincide with the perceived populated place. Distinct from Census and Civil classes."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/PostOffice> rdfs:label "Post Office"@en ;
+    rdfs:comment "An official facility of the U.S. Postal Service used for processing and distributing mail and other postal material."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Rapids> rdfs:label "Rapids"@en ;
+    rdfs:comment "An area of broken, fast flowing water in a stream, where the slope of the bed increases (but without a prominent break of slope which might result in a waterfall), or where a gently dipping bar of harder rock outcrops."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Reserve> rdfs:label "Reserve"@en ;
+    rdfs:comment "Source - https://gnis-ld.org/"^^xsd:string,
+        "A tract of land set aside for a specific use (does not include forests, civil divisions, parks)."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Division> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Reservoir> rdfs:label "Reservoir"@en ;
+    rdfs:comment "A constructed basin formed to contain water or other liquids."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Ridge> rdfs:label "Ridge"@en ;
+    rdfs:comment "A long and narrow upland with steep sides; Elevation with a narrow, elongated crest which can be part of a hill or mountain (crest, cuesta, escarpment, hogback, lae, rim, spur)."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Rock> rdfs:label "Rock"@en ;
+    rdfs:comment "An isolated concreted mass of stony material or a single large stone, usually one constituting a danger to navigation. It may be always submerged, always uncovered, or alternately covered and uncovered by the tide."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/School> rdfs:label "School"@en ;
+    rdfs:comment "Building or group of buildings used as an institution for study, teaching, and learning."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Sea> rdfs:label "Sea"@en ;
+    rdfs:comment "A body of salt water usaly surrounded by land but often connected to the Ocean"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Ocean> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Slope> rdfs:label "Slope"@en ;
+    rdfs:comment "A gently inclined part of the Earth's surface (grade, pitch)."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Spring> rdfs:label "Spring"@en ;
+    rdfs:comment "A place where water issues from the ground naturally"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Stream> rdfs:label "Stream"@en ;
+    rdfs:comment "Linear body of water flowing on the Earth's surface."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Summit> rdfs:label "Summit"@en ;
+    rdfs:comment "Prominent elevation rising above the surrounding level of the Earth's surface."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Swamp> rdfs:label "Swamp"@en ;
+    rdfs:comment "Poorly drained wetland, fresh or saltwater, wooded or grassy, possibly covered with open water."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Tower> rdfs:label "Tower"@en ;
+    rdfs:comment "A tall framework or structure, the height of which is required by its function; generally used for observation, storage, or electronic transmission."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Trail> rdfs:label "Trail"@en ;
+    rdfs:comment "A cleared path, beaten track, or improved surface, as through woods or wilderness, not usually trafficed by vehicles because of width, seasonal conditions, or access restrictions."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Tunnel> rdfs:label "Tunnel"@en ;
+    rdfs:comment "An underground or underwater passage."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Valley> rdfs:label "Valley"@en ;
+    rdfs:comment "An elongated depression in the earth's surface which generally slopes from one end to the other."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Waterfall> rdfs:label "Waterfall"@en ;
+    rdfs:comment "A vertical or near vertical descent of water over a step or ledge in the bed of a river."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Well> rdfs:label "Well"@en ;
+    rdfs:comment "A pit or hole dug or bored into the earth for the extraction of oil, water, other fluids, or gases."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Woodland> rdfs:label "Woodland"@en ;
+    rdfs:comment "Source - https://gnis-ld.org/"^^xsd:string,
+        "Land having a cover of trees, shrubs, or both."@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Forest> .
+
+<http://ld.iospress.nl/rdf/datatype/artifactId> a rdfs:Datatype .
+
+<http://qudt.org/2.1/schema/qudt#Quantity> rdfs:label "Quantity"^^xsd:string .
+
+<http://qudt.org/2.1/schema/qudt#QuantityValue> rdfs:label "Quantity Value"^^xsd:string ;
+    owl2vec:superClassOf ns1:Quantity .
+
+ns1:403C rdfs:label "403C"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:ATH rdfs:label "ATH"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:AdministrativeRegion_0 rdfs:label "Administrative Region Level 0"^^xsd:string ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Administrative Region Level 0 - earth"^^xsd:string,
+        "Source - Global Administrative area database (GADM) (https://gadm.org/data.html)"^^xsd:string ;
+    rdfs:subClassOf ns1:AdministrativeRegion .
+
+ns1:AdministrativeRegion_1 rdfs:label "Administrative Region Level 1"^^xsd:string ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Administrative Region Level 1 - national level"^^xsd:string,
+        "Source - Global Administrative area database (GADM) (https://gadm.org/data.html)"^^xsd:string ;
+    rdfs:subClassOf ns1:AdministrativeRegion .
+
+ns1:AdministrativeRegion_4 rdfs:label "Administrative Region Level 4"^^xsd:string ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Administrative Region Level 4 - smaller level"^^xsd:string,
+        "Source - Global Administrative area database (GADM) (https://gadm.org/data.html)"^^xsd:string ;
+    rdfs:subClassOf ns1:AdministrativeRegion .
+
+ns1:AdministrativeRegion_5 rdfs:label "Administrative Region Level 5"^^xsd:string ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Administrative Region Level 5 - smaller level"^^xsd:string,
+        "Source - Global Administrative area database (GADM) (https://gadm.org/data.html)"^^xsd:string ;
+    rdfs:subClassOf ns1:AdministrativeRegion .
+
+ns1:AdministrativeRegion_6 rdfs:label "Administrative Region Level 6"^^xsd:string ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Administrative Region Level 6 - smaller level"^^xsd:string,
+        "Source - Global Administrative area database (GADM) (https://gadm.org/data.html)"^^xsd:string ;
+    rdfs:subClassOf ns1:AdministrativeRegion .
+
+ns1:AirQualityObservationCollection rdfs:label "EPA Air Quality Observation Collection"^^xsd:string ;
+    rdfs:comment "Source - EPA (https://www.epa.gov/outdoor-air-quality-data)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasMember ns1:AirQualityObservation ;
+    sosa:observedProperty ns1:AirPollutant .
+
+ns1:BlueskyWildfireObservationCollection rdfs:label "Bluesky Wildfire Observation Collection"^^xsd:string ;
+    rdfs:comment "Source - Bluesky forecast (https://tools.airfire.org/websky/v1/#status)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasMember ns1:BlueskyWildfireObservation ;
+    sosa:madeBySensor ns1:BlueskyModel ;
+    sosa:phenomenonTime time:Instant .
+
+ns1:CTH rdfs:label "CTH"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:ChiefJudge rdfs:label "Chief Judge"^^xsd:string ;
+    rdfs:comment "Source - HIFLD (https://hifld-geoplatform.opendata.arcgis.com/datasets/us-district-court-jurisdictions/explore?location=40.830482%2C-90.571266%2C4.68, https://www.uscourts.gov/about-federal-courts/federal-courts-public/court-website-links)"^^xsd:string .
+
+ns1:ClimateDivisionObservationResult rdfs:label "Climate DIvision Observation Result"^^xsd:string ;
+    ns1:mean <http://qudt.org/2.1/schema/qudt#Quantity> ;
+    ns1:value ns1:Quantity ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/cag/divisional/mapping)"^^xsd:string ;
+    rdfs:subClassOf sosa:Result .
+
+ns1:CrisisCounselling rdfs:label "Crisis Counselling"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:CroplandResult rdfs:label "Cropland Result"^^xsd:string ;
+    rdfs:comment "Source - https://nassgeodata.gmu.edu/CropScape/"^^xsd:string ;
+    rdfs:subClassOf sosa:Result .
+
+ns1:DebrisRemoval-PA-A rdfs:label "Debris Removal (PA-A)"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:PublicAssistance .
+
+ns1:DirectFederalAssistance rdfs:label "Direct Federal Assistance"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:DisasterHousing rdfs:label "Disaster Housing"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:DisasterUnemploymentAssistance rdfs:label "Disaster Unemployment-Assistance"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:DoD rdfs:label "DoD"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:EmergencyDeclaration rdfs:label "Emergency Declaration"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Declaration .
+
+ns1:FireManagementAssistance-PA-I rdfs:label "Fire Management Assistance (PA-I)"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:PublicAssistance .
+
+ns1:FireManagementDeclaration rdfs:label "Fire Management Declaration"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Declaration .
+
+ns1:FireMappingAssessmentLabel rdfs:label "MTBS Fire Mapping Assessment Label"^^xsd:string ;
+    ns1:hasFireMappingAssessmentLabelInverse ns1:MTBSFire ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string .
+
+ns1:HazardMitigation rdfs:label "Hazard Mitigation"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:HousingAssistance rdfs:label "Housing Assistance"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:IndividualAndFamilyGrant rdfs:label "Individual & Family Grant"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:IndividualAssistance rdfs:label "Individual Assistance"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:IndividualAssistance-PA-C rdfs:label "Individual Assistance (PA-C)"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:PublicAssistance .
+
+ns1:IndividualsAndHouseholds rdfs:label "Individuals & Households"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:KWGCellLevel11 rdfs:label "S2 Cell Level 11"^^xsd:string ;
+    rdfs:comment "S2 Cell Level 11"^^xsd:string,
+        "Source - https://s2geometry.io/"^^xsd:string ;
+    rdfs:subClassOf ns1:S2Cell .
+
+ns1:KWGCellLevel13 rdfs:label "S2 Cell Level 13"^^xsd:string ;
+    rdfs:comment "S2 Cell Level 13"^^xsd:string,
+        "Source - https://s2geometry.io/"^^xsd:string ;
+    rdfs:subClassOf ns1:S2Cell .
+
+ns1:KWGCellLevel9 rdfs:label "S2 Cell Level 9"^^xsd:string ;
+    rdfs:comment "S2 Cell Level 9"^^xsd:string,
+        "Source - https://s2geometry.io/"^^xsd:string ;
+    rdfs:subClassOf ns1:S2Cell .
+
+ns1:Level_I rdfs:label "Level I"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_II rdfs:label "Level II"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_III rdfs:label "Level III"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_III_Pediatric rdfs:label "Level III Pediatric"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_II_Pediatric rdfs:label "Level II Pediatric"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_II_Rehab rdfs:label "Level II Rehab"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_IV rdfs:label "Level IV"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_I_Pediatric rdfs:label "Level I Pediatric"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_I_Pediatric_Rehab rdfs:label "Level I Pediatric Rehab"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_I_Rehab rdfs:label "Level I Rehab"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_Pediatric rdfs:label "Level Pediatric"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:Level_V rdfs:label "Level V"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:MTBSUnknownFire rdfs:label "MTBS Unknown Fire"^^xsd:string ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string ;
+    rdfs:subClassOf ns1:MTBSFire .
+
+ns1:MajorDisasterDeclaration rdfs:label "Major Disaster Declaration"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Declaration .
+
+ns1:MappingProgram rdfs:label "MTBS Mapping Label"^^xsd:string ;
+    ns1:hasMappingProgramInverse ns1:MTBSFireObservationCollection ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string .
+
+ns1:NIFCFireObservation rdfs:label "NIFC Fire Observation"^^xsd:string ;
+    rdfs:comment "An observation of a fire, extracted from the NIFC historical fire dataset."^^xsd:string,
+        "Source - NIFC (https://data-nifc.opendata.arcgis.com/ )"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:NIFCFireObservableProperty .
+
+ns1:NOAAAstronomicalLowTide rdfs:label "NOAA Astronomical Low Tide"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAAvalanche rdfs:label "NOAA Avalanche"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAABlizzard rdfs:label "NOAA Blizzard"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAACoastalFlood rdfs:label "NOAA Coastal Flood"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAColdWindChill rdfs:label "NOAA Cold/Wind Chill"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAADebrisFlow rdfs:label "NOAA Debris Flow"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAADenseFog rdfs:label "NOAA Dense Fog"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAADenseSmoke rdfs:label "NOAA Dense Smoke"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAADrought rdfs:label "NOAA Drought"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAADustDevil rdfs:label "NOAA Dust Devil"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAADustStorm rdfs:label "NOAA Dust Storm"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAExcessiveHeat rdfs:label "NOAA Excessive Heat"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAExtremeColdWindChill rdfs:label "NOAA Extreme Cold/Wind Chill"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAFlashFlood rdfs:label "NOAA Flash Flood"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAFlood rdfs:label "NOAA Flood"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAFreezingFog rdfs:label "NOAA Freezing Fog"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAFrostFreeze rdfs:label "NOAA Frost/Freeze"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAFunnelCloud rdfs:label "NOAA Funnel Cloud"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAHail rdfs:label "NOAA Hail"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAHazard rdfs:label "NOAA Hazard"^^xsd:string ;
+    ns1:hasPart ns1:NOAAHazardEvent ;
+    ns1:hasStormTrack ns1:StormTrack ;
+    rdfs:comment "This is also the general NOAA Hurricane class that carries the distinct named hurricane instances."^^xsd:string ;
+    rdfs:subClassOf ns1:StormTrack .
+
+ns1:NOAAHeat rdfs:label "NOAA Heat"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAHeavyRain rdfs:label "NOAA Heavy Rain"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAHeavySnow rdfs:label "NOAA Heavy Snow"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAHighSurf rdfs:label "NOAA High Surf"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAHighWind rdfs:label "NOAA High Wind"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAHurricane rdfs:label "NOAA Hurricane"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAIceStorm rdfs:label "NOAA Ice Storm"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAALake-EffectSnow rdfs:label "NOAA Lake-Effect Snow"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAALakeshoreFlood rdfs:label "NOAA Lakeshore Flood"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAALightning rdfs:label "NOAA Lightning"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAMarineHail rdfs:label "NOAA Marine Hail"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAMarineHighWind rdfs:label "NOAA Marine High Wind"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAMarineHurricaneTyphoon rdfs:label "NOAA Marine Hurricane/Typhoon"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAMarineStrongWind rdfs:label "NOAA Marine Strong Wind"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAMarineThunderstormWind rdfs:label "NOAA Marine Thunderstorm Wind"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAMarineTropicalDepression rdfs:label "NOAA Marine Tropical Depression"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAMarineTropicalStorm rdfs:label "NOAA Marine Tropical Storm"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAARipCurrent rdfs:label "NOAA Rip Current"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAASleet rdfs:label "NOAA Sleet"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAASneakerwave rdfs:label "NOAA Sneakerwave"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAStormSurgeTide rdfs:label "NOAA Storm Surge/Tide"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAStrongWind rdfs:label "NOAA Strong Wind"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAThunderstormWind rdfs:label "NOAA Thunderstorm Wind"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAATornado rdfs:label "NOAA Tornado"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAATropicalDepression rdfs:label "NOAA Tropical Depression"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAATropicalStorm rdfs:label "NOAA Tropical Storm"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAWaterspout rdfs:label "NOAA Waterspout"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAWinterStorm rdfs:label "NOAA Winter Storm"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:NOAAWinterWeather rdfs:label "NOAA Winter Weather"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent .
+
+ns1:Other rdfs:label "Other"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:PARC rdfs:label "PARC"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:ProtectiveMeasures-PA-B rdfs:label "Protective Measures (PA-B)"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:PublicAssistance .
+
+ns1:PublicBuildings-PA-F rdfs:label "Public Buildings (PA-F)"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:PublicAssistance .
+
+ns1:PublicUtilitiesPA-G rdfs:label "Public Utilities (PA-G)"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:PublicAssistance .
+
+ns1:RPTC rdfs:label "RPTC"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:RTC rdfs:label "RTC"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:RTH rdfs:label "RTH"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:RecreationalOrOther-PA-H rdfs:label "Recreational or Other (PA-H)"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:PublicAssistance .
+
+ns1:RegionalCircuit rdfs:label "Regional Circuit"^^xsd:string ;
+    rdfs:comment "Source - HIFLD (https://hifld-geoplatform.opendata.arcgis.com/datasets/us-district-court-jurisdictions/explore?location=40.830482%2C-90.571266%2C4.68, https://www.uscourts.gov/about-federal-courts/federal-courts-public/court-website-links)"^^xsd:string .
+
+ns1:RoadsAndBridges-PA-D rdfs:label "Roads & Bridges (PA-D)"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:PublicAssistance .
+
+ns1:S2CellLevelX rdfs:label "S2 Cell Level X"^^xsd:string ;
+    rdfs:subClassOf ns1:S2Cell .
+
+ns1:SmallBusinessAdministration rdfs:label "Small Business Administration"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:TRF rdfs:label "TRF"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:TRH rdfs:label "TRH"^^xsd:string ;
+    rdfs:subClassOf ns1:TraumaCareLevel .
+
+ns1:TornadoMagnitudeObservationCollection rdfs:label "Tornado Magnitude Observation Collection"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:MagnitudeObservationCollection .
+
+ns1:TraumaCenter rdfs:label "Trauma Center"^^xsd:string ;
+    ns1:traumaCareLevel ns1:TraumaCareLevel ;
+    rdfs:subClassOf ns1:Hospital .
+
+ns1:TraumaDescription rdfs:label "Trauma Description"^^xsd:string ;
+    ns1:traumaDescriptionSourceDate time:Instant ;
+    rdfs:comment "Source - https://hifld-geoplatform.opendata.arcgis.com/datasets/geoplatform::trauma-levels-1/explore"^^xsd:string .
+
+ns1:VulnerabilityObservation rdfs:label "Vulnerability Observation"^^xsd:string ;
+    rdfs:comment "Source - https://www.atsdr.cdc.gov/placeandhealth/svi/data_documentation_download.html"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:VulnerabilityObservableProperty .
+
+ns1:WaterControlFacilities-PA-E rdfs:label "Water Control Facilities (PA-E)"^^xsd:string ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:PublicAssistance .
+
+ns1:WindMagnitudeObservationCollection rdfs:label "Wind Magnitude Observation Collection"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:MagnitudeObservationCollection .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/LSADArea.M1> a ns1:LSADArea ;
+    rdfs:label "Metropolitan Statistical Area"^^xsd:string ;
+    rdfs:comment "ACS label: Metro Area (suffix)"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/LSADArea.M2> a ns1:LSADArea ;
+    rdfs:label "Micropolitan Statistical Area"^^xsd:string ;
+    rdfs:comment "ACS label: Micro Area (suffix)"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeLevel.LOCAL> a ns1:AdministrativeLevel ;
+    rdfs:label "local"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeLevel.OTHER> a ns1:AdministrativeLevel ;
+    rdfs:label "other"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeLevel.STATE> a ns1:AdministrativeLevel ;
+    rdfs:label "state"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeLevel.TRIBAL> a ns1:AdministrativeLevel ;
+    rdfs:label "tribal"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.CO> a ns1:AirPollutant ;
+    rdfs:label "Daily Max 8-hour CO Concentration"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.NO2> a ns1:AirPollutant ;
+    rdfs:label "Daily Max 1-hour NO2 Concentration"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.Ozone> a ns1:AirPollutant ;
+    rdfs:label "Daily Max 8-hour Ozone Concentration"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.PM10> a ns1:AirPollutant ;
+    rdfs:label "Daily Mean.PM10 Concentration"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.PM25> a ns1:AirPollutant ;
+    rdfs:label "Daily Mean PM2.5 Concentration"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.Pb> a ns1:AirPollutant ;
+    rdfs:label "Daily Mean Pb Concentration"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.SO2> a ns1:AirPollutant ;
+    rdfs:label "Daily Max 1-hour SO2 Concentration"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/blueskyObservableProperty.PM10ModeledDailyEmission> a ns1:BlueskyWildfireObservableProperty ;
+    rdfs:label "Modeled PM10 Daily Emission"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/blueskyObservableProperty.PM25ModeledDailyEmission> a ns1:BlueskyWildfireObservableProperty ;
+    rdfs:label "Modeled PM2.5 Daily Emission"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/blueskyObservableProperty.modeledGrowthArea> a ns1:BlueskyWildfireObservableProperty ;
+    rdfs:label "Modeled Growth Area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/blueskyObservableProperty.modeledGrowthNumLocation> a ns1:BlueskyWildfireObservableProperty ;
+    rdfs:label "Modeled Growth Number of Locations"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/censusObservableProperty.femalePopulation> a ns1:CensusObservableProperty ;
+    rdfs:label "female population"^^xsd:string ;
+    rdfs:comment "ACS label: SEX BY AGE: Female: Total population -- (Estimate)"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/censusObservableProperty.householdUnits> a ns1:CensusObservableProperty ;
+    rdfs:label "household units"^^xsd:string ;
+    rdfs:comment "ACS label: HOUSEHOLD TYPE BY UNITS IN STRUCTURE: Total: Households -- (Estimate)"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/censusObservableProperty.malePopulation> a ns1:CensusObservableProperty ;
+    rdfs:label "male population"^^xsd:string ;
+    rdfs:comment "ACS label: SEX BY AGE: Male: Total population -- (Estimate)"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/censusObservableProperty.totalPopulation> a ns1:CensusObservableProperty ;
+    rdfs:label "total population"^^xsd:string ;
+    rdfs:comment "ACS label: SEX BY AGE: Total: Total population -- (Estimate)"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/children> a ns1:HospitalType ;
+    rdfs:label "children"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/chronicDisease> a ns1:HospitalType ;
+    rdfs:label "chronic disease"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.CDD> a ns1:ClimateObservableProperty ;
+    rdfs:label "cooling degree days"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.HDD> a ns1:ClimateObservableProperty ;
+    rdfs:label "heating degree days"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.PDSI> a ns1:ClimateObservableProperty ;
+    rdfs:label "palmer drought severity index (PDSI)"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.PHDI> a ns1:ClimateObservableProperty ;
+    rdfs:label "palmer hydrological drought index (PHDI)"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.PMDI> a ns1:ClimateObservableProperty ;
+    rdfs:label "palmer modified drought index (PMDI)"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.PZI> a ns1:ClimateObservableProperty ;
+    rdfs:label "palmer z-index (PZI)"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.avgTemp> a ns1:ClimateObservableProperty ;
+    rdfs:label "average temperature"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.maxTemp> a ns1:ClimateObservableProperty ;
+    rdfs:label "maximum temperature"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.minTemp> a ns1:ClimateObservableProperty ;
+    rdfs:label "minimum temperature"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.precipitation> a ns1:ClimateObservableProperty ;
+    rdfs:label "precipitation"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/closed> a ns1:HospitalStatus ;
+    rdfs:label "closed"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/criticalAccess> a ns1:HospitalType ;
+    rdfs:label "critical access"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.alfalfaArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "alfalfa area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.almondsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "almonds area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.applesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "apples area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.apricotsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "apricots area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.aquacultureArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "aquaculture area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.asparagusArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "asparagus area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.avocadosArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "avocados area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.backgroundArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "background area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.barleyArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "barley area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.barrenArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "barren area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.blueberriesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "blueberries area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.broccoliArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "broccoli area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.buckwheatArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "buckwheat area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cabbageArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "cabbage area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.camelinaArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "camelina area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.caneberriesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "caneberries area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.canolaArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "canola area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cantaloupesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "cantaloupes area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.carrotsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "carrots area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cauliflowerArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "cauliflower area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.celeryArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "celery area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cherriesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "cherries area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.chickPeasArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "chick peas area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.christmasTreesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "christmas trees area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.citrusArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "citrus area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cloudsNoDataArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "clouds no data area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cloverWildflowersArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "clover wildflowers area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cornArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "corn area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cottonArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "cotton area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cranberriesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "cranberries area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cucumbersArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "cucumbers area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropBarleyCornArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop barley corn area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropBarleySorghumArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop barley sorghum area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropBarleySoybeansArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop barley soybeans area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropCornSoybeansArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop corn soybeans area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropDurumWhtSorghumArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop durum wht sorghum area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropLettuceBarleyArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop lettuce barley area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropLettuceCantaloupeArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop lettuce cantaloupe area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropLettuceCottonArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop lettuce cotton area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropLettuceDurumWhtArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop lettuce durum wht area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropOatsCornArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop oats corn area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropSoybeansCottonArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop soybeans cotton area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropSoybeansOatsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop soybeans oats area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropTriticaleCornArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop triticale corn area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropWinwhtCornArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop winwht corn area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropWinwhtCottonArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop winwht cotton area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropWinwhtSorghumArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop winwht sorghum area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropWinwhtSoybeansArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dbl crop winwht soybeans area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.deciduousForestArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "deciduous forest area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.developedArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "developed area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.developedHighIntensityArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "developed high intensity area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.developedLowIntensityArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "developed low intensity area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.developedMedIntensityArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "developed med intensity area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.developedOpenSpaceArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "developed open space area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dryBeansArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "dry beans area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.durumWheatArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "durum wheat area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.eggplantsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "eggplants area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.evergreenForestArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "evergreen forest area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.fallowIdleCroplandArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "fallow idle cropland area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.flaxseedArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "flaxseed area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.forestArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "forest area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.garlicArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "garlic area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.gourdsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "gourds area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.grapesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "grapes area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.grasslandPastureArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "grassland pasture area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.greensArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "greens area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.herbaceousWetlandsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "herbaceous wetlands area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.herbsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "herbs area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.honeydewMelonsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "honeydew melons area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.hopsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "hops area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.lentilsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "lentils area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.lettuceArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "lettuce area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.milletArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "millet area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.mintArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "mint area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.miscVegsAndFruitsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "misc vegs and fruits area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.mixedForestArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "mixed forest area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.mustardArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "mustard area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.nectarinesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "nectarines area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.nonagUndefinedArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "non-ag undefined area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.oatsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "oats area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.olivesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "olives area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.onionsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "onions area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.openWaterArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "open water area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.orangesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "oranges area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.otherCropsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "other crops area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.otherHayNonAlfalfaArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "other hay non alfalfa area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.otherSmallGrainsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "other small grains area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.otherTreeCropsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "other tree crops area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.peachesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "peaches area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.peanutsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "peanuts area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.pearsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "pears area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.peasArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "peas area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.pecansArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "pecans area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.peppersArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "peppers area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.perennialIceSnowArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "perennial ice snow area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.pistachiosArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "pistachios area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.plumsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "plums area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.pomegranatesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "pomegranates area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.popOrOrnCornArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "pop or orn corn area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.potatoesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "potatoes area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.prunesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "prunes area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.pumpkinsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "pumpkins area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.radishesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "radishes area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.rapeSeedArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "rape seed area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.riceArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "rice area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.ryeArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "rye area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.safflowerArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "safflower area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.shrublandArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "shrubland area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sodGrassSeedArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "sod grass seed area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sorghumArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "sorghum area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.soybeansArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "soybeans area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.speltzArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "speltz area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.springWheatArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "spring wheat area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.squashArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "squash area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.strawberriesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "strawberries area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sugarbeetsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "sugarbeets area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sugarcaneArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "sugarcane area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sunflowerArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "sunflower area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sweetCornArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "sweet corn area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sweetPotatoesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "sweet potatoes area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.switchgrassArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "switchgrass area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.tobaccoArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "tobacco area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.tomatoesArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "tomatoes area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.triticaleArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "triticale area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.turnipsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "turnips area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.vetchArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "vetch area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.walnutsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "walnuts area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.waterArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "water area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.watermelonsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "watermelons area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.wetlandsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "wetlands area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.winterWheatArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "winter wheat area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.woodyWetlandsArea> a ns1:CroplandObservableProperty ;
+    rdfs:label "woody wetlands area"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/droughtObservableProperty.DroughtIntensity.D0> a ns1:DroughtIntensity ;
+    rdfs:label "droughtIntensity.abnormallyDry"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/droughtObservableProperty.DroughtIntensity.D1> a ns1:DroughtIntensity ;
+    rdfs:label "droughtIntensity.moderateDrought"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/droughtObservableProperty.DroughtIntensity.D2> a ns1:DroughtIntensity ;
+    rdfs:label "droughtIntensity.severeDrought"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/droughtObservableProperty.DroughtIntensity.D3> a ns1:DroughtIntensity ;
+    rdfs:label "droughtIntensity.extremeDrought"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/droughtObservableProperty.DroughtIntensity.D4> a ns1:DroughtIntensity ;
+    rdfs:label "droughtIntensity.exceptionalDrought"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.depth> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.depthError> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.dmin> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.gap> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.horizontalError> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.locationSource> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.mag> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.magError> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.magNst> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.magSource> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.magType> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.net> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.nst> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.rms> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.status> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.type> a ns1:EarthquakeObservableProperty .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/generalAcuteCare> a ns1:HospitalType ;
+    rdfs:label "general acute care"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.damageCrop> a ns1:ImpactObservableProperty ;
+    rdfs:label "damage crop"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.damageProperty> a ns1:ImpactObservableProperty ;
+    rdfs:label "damage property"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.deathDirect> a ns1:ImpactObservableProperty ;
+    rdfs:label "death direct"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.deathIndirect> a ns1:ImpactObservableProperty ;
+    rdfs:label "death indirect"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.injuryDirect> a ns1:ImpactObservableProperty ;
+    rdfs:label "injury direct"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.injuryIndirect> a ns1:ImpactObservableProperty ;
+    rdfs:label "injury indirect"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/longTermCare> a ns1:HospitalType ;
+    rdfs:label "long term care"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.estimateSustainedWidth> a ns1:MagnitudeObservableProperty ;
+    rdfs:label "estimated sustained width"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.fujitaScale> a ns1:MagnitudeObservableProperty ;
+    rdfs:label "fujita scale"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.length> a ns1:MagnitudeObservableProperty ;
+    rdfs:label "length"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.measuredSustainedWind> a ns1:MagnitudeObservableProperty ;
+    rdfs:label "measured sustained wind"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.measuredWind> a ns1:MagnitudeObservableProperty ;
+    rdfs:label "measured wind"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.width> a ns1:MagnitudeObservableProperty ;
+    rdfs:label "hurricane width"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.windEstimatedGust> a ns1:MagnitudeObservableProperty ;
+    rdfs:label "wind estimated gust"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/military> a ns1:HospitalType ;
+    rdfs:label "military"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/mtbsFireObservableProperty.MeandNBRValue> a ns1:MTBSFireObservableProperty ;
+    rdfs:label "differenced Normalized Burn Ratio (mean)"^^xsd:string ;
+    rdfs:comment "The mean dNBR value sampled from an unburned area outside the fire perimeter"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/mtbsFireObservableProperty.NumberOfAcresBurned> a ns1:MTBSFireObservableProperty ;
+    rdfs:label "number of acres mapped"^^xsd:string ;
+    rdfs:comment "Number of acres mapped"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/mtbsFireObservableProperty.StandardDeviationOfMeandNBRValue> a ns1:MTBSFireObservableProperty ;
+    rdfs:label "differenced Normalized Burn Ratio (standard deviation)"^^xsd:string ;
+    rdfs:comment "The standard deviation of the mean dNBR value sampled from an unburned area outside the fire perimeter"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireHumanCause> a ns1:FireCause ;
+    rdfs:label "human cause"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireNaturalCause> a ns1:FireCause ;
+    rdfs:label "natural cause"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireObservableProperty.calculatedAcres> a ns1:NIFCFireObservableProperty ;
+    rdfs:label "calculated acres"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireObservableProperty.fireDiscoveryDateTime> a ns1:NIFCFireObservableProperty ;
+    rdfs:label "fire discovery date time"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireObservableProperty.fireOutDateTime> a ns1:NIFCFireObservableProperty ;
+    rdfs:label "fire out date time"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireUndeterminedCause> a ns1:FireCause ;
+    rdfs:label "undetermined cause"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireUnknownCause> a ns1:FireCause ;
+    rdfs:label "unknown cause"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/no> a ns1:HelipadAvailability ;
+    rdfs:label "no"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/open> a ns1:HospitalStatus ;
+    rdfs:label "open"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/overlapArea.squareMeter> a ns1:SoilMapUnitObservableProperty ;
+    rdfs:label "overlapArea"^^xsd:string ;
+    rdfs:comment "overlap area in square meters"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/pharmacyType.Dialysis_Center> a ns1:PharmacyType ;
+    rdfs:label "dialysis center"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/pharmacyType.Pharmacy> a ns1:PharmacyType ;
+    rdfs:label "pharmacy"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/psychiatric> a ns1:HospitalType ;
+    rdfs:label "psychiatric"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.belowPovertyLevelPercent> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "below poverty level percent"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.diabetesAgeAdjusted20PlusPercent> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "diabetes age adjusted 20 plus percent"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "flu vaccination"^^xsd:string ;
+    rdfs:comment "Percentage of fee-for-service (FFS) Medicare enrollees that had an annual flu vaccination. Age is a non-modifiable risk factor, and as age increases, poor health outcomes are more likely. We report an age-adjusted rate in order to fairly compare counties with differing age structures."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination-americanIndian-alaskanNative> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "flu vaccination - americanIndian-alaskanNative"^^xsd:string ;
+    rdfs:comment "Percentage of fee-for-service (FFS) Medicare enrollees who are americanIndian-alaskanNative that had an annual flu vaccination. Age is a non-modifiable risk factor, and as age increases, poor health outcomes are more likely. We report an age-adjusted rate in order to fairly compare counties with differing age structures."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination-asian-pacificIslander> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "flu vaccination - asian-pacificIslander"^^xsd:string ;
+    rdfs:comment "Percentage of fee-for-service (FFS) Medicare enrollees who are asian-pacificIslander that had an annual flu vaccination. Age is a non-modifiable risk factor, and as age increases, poor health outcomes are more likely. We report an age-adjusted rate in order to fairly compare counties with differing age structures."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination-black> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "flu vaccination - black"^^xsd:string ;
+    rdfs:comment "Percentage of fee-for-service (FFS) Medicare enrollees who are black that had an annual flu vaccination. Age is a non-modifiable risk factor, and as age increases, poor health outcomes are more likely. We report an age-adjusted rate in order to fairly compare counties with differing age structures."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination-hispanic> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "flu vaccination - hispanic"^^xsd:string ;
+    rdfs:comment "Percentage of fee-for-service (FFS) Medicare enrollees who are hispanic that had an annual flu vaccination. Age is a non-modifiable risk factor, and as age increases, poor health outcomes are more likely. We report an age-adjusted rate in order to fairly compare counties with differing age structures."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination-white> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "flu vaccination - white"^^xsd:string ;
+    rdfs:comment "Percentage of fee-for-service (FFS) Medicare enrollees who are white that had an annual flu vaccination. Age is a non-modifiable risk factor, and as age increases, poor health outcomes are more likely. We report an age-adjusted rate in order to fairly compare counties with differing age structures."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.foodEnvironmentIndex> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "food and environment index"^^xsd:string,
+        "food environment index"^^xsd:string ;
+    rdfs:comment "Index of factors that contribute to a healthy food environment, from 0 (worst) to 10 (best)."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "injury and deaths"^^xsd:string ;
+    rdfs:comment "Injury Deaths is the number of deaths from planned (e.g. homicide or suicide) and unplanned (e.g. motor vehicle deaths) injuries per 100,000 population. Deaths are counted in the county of residence of the deceased."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths-americanIndian-alaskanNative> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "injury and deaths - americanIndian-alaskanNative"^^xsd:string ;
+    rdfs:comment "Number of americanIndian-alaskanNative deaths from planned (e.g. homicide or suicide) and unplanned (e.g. motor vehicle deaths) injuries per 100,000 population. Deaths are counted in the county of residence of the deceased."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths-asian-pacificIslander> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "injury and deaths - asian-pacificIslander"^^xsd:string ;
+    rdfs:comment "Number of asian-pacificIslander deaths from planned (e.g. homicide or suicide) and unplanned (e.g. motor vehicle deaths) injuries per 100,000 population. Deaths are counted in the county of residence of the deceased."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths-black> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "injury and deaths - black"^^xsd:string ;
+    rdfs:comment "Number of black deaths from planned (e.g. homicide or suicide) and unplanned (e.g. motor vehicle deaths) injuries per 100,000 population. Deaths are counted in the county of residence of the deceased."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths-hispanic> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "Number of hispanic deaths from planned (e.g. homicide or suicide) and unplanned (e.g. motor vehicle deaths) injuries per 100,000 population. Deaths are counted in the county of residence of the deceased."^^xsd:string,
+        "injury and deaths - hispanic"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths-white> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "Number of white deaths from planned (e.g. homicide or suicide) and unplanned (e.g. motor vehicle deaths) injuries per 100,000 population. Deaths are counted in the county of residence of the deceased."^^xsd:string,
+        "injury and deaths - white"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "llow birth weight"^^xsd:string,
+        "low birth weight"^^xsd:string ;
+    rdfs:comment "Percentage of live births with low birthweight (< 2,500 grams)."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight-americanIndian-alaskanNative> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "low birth weight - americanIndian-alaskanNative"^^xsd:string ;
+    rdfs:comment "Percentage of live americanIndian-alaskanNative births with low birthweight (< 2,500 grams)."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight-asian-pacificIslander> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "low birth weight - asian-pacificIslander"^^xsd:string ;
+    rdfs:comment "Percentage of live asian-pacificIslander births with low birthweight (< 2,500 grams)."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight-black> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "low birth weight - black"^^xsd:string ;
+    rdfs:comment "Percentage of live black births with low birthweight (< 2,500 grams)."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight-hispanic> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "low birth weight - hispanic"^^xsd:string ;
+    rdfs:comment "Percentage of live hispanic births with low birthweight (< 2,500 grams)."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight-white> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "low birth weight - white"^^xsd:string,
+        "low birth weigth - white"^^xsd:string ;
+    rdfs:comment "Percentage of live white births with low birthweight (< 2,500 grams)."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "mammography screening"^^xsd:string ;
+    rdfs:comment "Percentage of female Medicare enrollees ages 65-74 that received an annual mammography screening."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening-americanIndian-alaskanNative> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "mammography screening - americanIndian-alaskanNative"^^xsd:string ;
+    rdfs:comment "Percentage of female americanIndian-alaskanNative Medicare enrollees ages 65-74 that received an annual mammography screening."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening-asian-pacificIslander> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "mammography screening - asian-pacificIslander"^^xsd:string ;
+    rdfs:comment "Percentage of female asian-pacificIslander Medicare enrollees ages 65-74 that received an annual mammography screening."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening-black> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "mammography screening - black"^^xsd:string ;
+    rdfs:comment "Percentage of female black Medicare enrollees ages 65-74 that received an annual mammography screening."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening-hispanic> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "mammography screening - hispanic"^^xsd:string ;
+    rdfs:comment "Percentage of female hispanic Medicare enrollees ages 65-74 that received an annual mammography screening."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening-white> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "mammography screening - white"^^xsd:string ;
+    rdfs:comment "Percentage of female white Medicare enrollees ages 65-74 that received an annual mammography screening."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mentalHealthProviders> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "mental health providers"^^xsd:string ;
+    rdfs:comment "Number of mental health providers."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.obesityAgeAdjusted20PlusPercent> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "obesity age adjusted 20 plus percent"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.poorMentalHealthDays> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "poor mental health days"^^xsd:string ;
+    rdfs:comment "Average number of mentally unhealthy days reported in past 30 days (age-adjusted)."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.ratioOfPopulationToMentalHealthProviders> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "ratio of population to mental health providers"^^xsd:string ;
+    rdfs:comment "Ratio of population to mental health providers."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.uninsuredAdults> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "uninsured adults"^^xsd:string ;
+    rdfs:comment "Percentage of adult population under age 65 without health insurance."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.uninsuredChildren> a ns1:PublicHealthObservableProperty ;
+    rdfs:label "uninsured children"^^xsd:string ;
+    rdfs:comment "Percentage of population who are children without health insurance."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/rehabilitation> a ns1:HospitalType ;
+    rdfs:label "rehabilitation"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.C> a ns1:RoadType ;
+    rdfs:label "county"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.I> a ns1:RoadType ;
+    rdfs:label "interstate"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.M> a ns1:RoadType ;
+    rdfs:label "common name"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.O> a ns1:RoadType ;
+    rdfs:label "other"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.S> a ns1:RoadType ;
+    rdfs:label "state recognized"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.U> a ns1:RoadType ;
+    rdfs:label "U.S."^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/smokePlumeObservableProperty.smokeDensity> a ns1:SmokePlumeObservableProperty ;
+    rdfs:label "smoke density"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.aws0150wta> a ns1:SoilMapUnitObservableProperty ;
+    rdfs:label "aws0150wta"^^xsd:string ;
+    rdfs:comment "available water storage 0-150 cm - weighted average"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.castorieindex> a ns1:SoilMapUnitObservableProperty ;
+    rdfs:label "castorieindex"^^xsd:string ;
+    rdfs:comment "california storie index"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.farmlndcl> a ns1:SoilMapUnitObservableProperty ;
+    rdfs:label "farmlndcl"^^xsd:string ;
+    rdfs:comment "farmland class"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.ffd_r> a ns1:SoilMapUnitObservableProperty ;
+    rdfs:label "ffd_r"^^xsd:string ;
+    rdfs:comment "days between last and first frost - representative value"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.flodfreqdcd> a ns1:SoilMapUnitObservableProperty ;
+    rdfs:label "flodfreqdcd"^^xsd:string ;
+    rdfs:comment "flooding frequency - dominant condition"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.iccdcd> a ns1:SoilMapUnitObservableProperty ;
+    rdfs:label "iccdcd"^^xsd:string ;
+    rdfs:comment "non-irrigated capability class - dominant condition"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.nccpi3all> a ns1:SoilMapUnitObservableProperty ;
+    rdfs:label "nccpi3all"^^xsd:string ;
+    rdfs:comment "nccpi v3 - all"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.niccdcd> a ns1:SoilMapUnitObservableProperty ;
+    rdfs:label "niccdcd"^^xsd:string ;
+    rdfs:comment "non-irrigated capability class - dominant condition"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.pondfreqprs> a ns1:SoilMapUnitObservableProperty ;
+    rdfs:label "pondfreqprs"^^xsd:string ;
+    rdfs:comment "ponding frequency - presence"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/special> a ns1:HospitalType ;
+    rdfs:label "special"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackObservableProperty.category> a ns1:StormTrackObservableProperty ;
+    rdfs:label "storm track category"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackObservableProperty.maxWindSpeed> a ns1:StormTrackObservableProperty ;
+    rdfs:label "storm track max wind speed"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackObservableProperty.minPressure> a ns1:StormTrackObservableProperty ;
+    rdfs:label "storm track min pressure"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackletObservableProperty.category> a ns1:StormTrackletObservableProperty ;
+    rdfs:label "storm tracklet category"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackletObservableProperty.maxWindSpeed> a ns1:StormTrackletObservableProperty ;
+    rdfs:label "storm tracklet max wind speed"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackletObservableProperty.minPressure> a ns1:StormTrackletObservableProperty ;
+    rdfs:label "storm tracklet min pressure"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/vulnerabilityObservableProperty.socialVulnerabilityIndex> a ns1:VulnerabilityObservableProperty ;
+    rdfs:label "social vulnerability index"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/women> a ns1:HospitalType ;
+    rdfs:label "women"^^xsd:string .
+
+<http://stko-kwg.geog.ucsb.edu/lod/resource/yes> a ns1:HelipadAvailability ;
+    rdfs:label "yes"^^xsd:string .
+
+<http://w3id.org/lindt/custom_datatypes#ucum> a rdfs:Datatype .
+
+geo:wktLiteral a rdfs:Datatype ;
+    skos:prefLabel "Well-known Text Literal"@en .
+
+<http://www.opengis.net/ont/sf#LineString> rdfs:subClassOf geo:Geometry .
+
+<http://www.opengis.net/ont/sf#Point> rdfs:subClassOf geo:Geometry .
+
+xsd:date a rdfs:Datatype .
+
+xsd:duration a rdfs:Datatype .
+
+xsd:gYear a rdfs:Datatype .
+
+<http://www.w3.org/2003/01/geo/wgs84_pos#wktLiteral> a rdfs:Datatype .
+
+time:TemporalDuration rdfs:label "Temporal duration"@en ;
+    owl2vec:superClassOf time:Duration ;
+    rdfs:comment "Time extent; duration of a time interval separate from its particular start position"@en .
+
+sosa:Platform rdfs:label "Platform"^^xsd:string ;
+    owl2vec:superClassOf ns1:AirQualitySite .
+
+<https://undrr.org/hazard/hip/Drought> owl2vec:superClassOf ns1:DroughtZone .
+
+<https://undrr.org/hazard/hip/EarthquakeSurfaceRupture> owl2vec:superClassOf ns1:Earthquake .
+
+<https://undrr.org/hazard/hip/MetereologicalAndHydrological> owl2vec:superClassOf ns1:NOAAHazardEvent .
+
+<https://undrr.org/hazard/hip/Smoke> owl2vec:superClassOf ns1:SmokePlumeSnapshot .
+
+<https://undrr.org/hazard/hip/Wildfires> owl2vec:superClassOf ns1:Wildfire .
+
+<http://gnis-ld.org/lod/usgs/ontology/Arch> rdfs:label "Arch"@en ;
+    rdfs:comment "A naturally occuring, freestanding curved structure that spans an opening"^^xsd:string,
+        "A curved structure that supports the weight of material over an open space"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea>,
+        <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Bar> rdfs:label "Bar"@en ;
+    rdfs:comment "A natural accumulation of sand, gravel, or other material forming an underwater or exposed embankment"@en,
+        "A submerged or emerged mound, ridge, or succession of ridges of sand or other material extending across the bottom,and which may obstruct navigation"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea>,
+        <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Beach> rdfs:label "Beach"@en ;
+    rdfs:comment "A gently sloping shore which is washed by waves or tides, especially the parts covered by sand or pebbles"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater>,
+        <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Canal> rdfs:label "Canal"@en ;
+    rdfs:comment "Manmade waterway used by watercraft or for drainage, irrigation, mining, or water power"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea>,
+        <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Crater> rdfs:label "Crater"@en ;
+    rdfs:comment "Circular-shaped depression at the summit of a volcanic cone or one on the surface of the land caused by the impact of a meteorite; a manmade depression caused by an explosion"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/Basin>,
+        <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Dam> rdfs:label "Dam"@en ;
+    rdfs:comment "Water barrier or embankment built across the course of a stream or into a body of water to control and (or) impound the flow of water"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea>,
+        <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Forest> rdfs:label "Source - https://gnis-ld.org/"^^xsd:string,
+        "Forest"@en ;
+    owl2vec:superClassOf <http://gnis-ld.org/lod/usgs/ontology/Woodland> ;
+    rdfs:comment "and with a tree-crown areal density (crown closure percentage) of 10 percent or more, are stocked with trees capable of producing timber or other wood products, and exert an influence on the climate or water regime"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/EcologicalRegime> .
+
+ns1:AdministrativeRegion_2 rdfs:label "Administrative Region Level 2"^^xsd:string ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Administrative Region Level 2 - state/province/equivalent level"^^xsd:string,
+        "Source - Global Administrative area database (GADM) (https://gadm.org/data.html)"^^xsd:string ;
+    rdfs:subClassOf ns1:AdministrativeRegion .
+
+ns1:AirQualityInstrument rdfs:label "EPA Air Quality Instrument/Sensor"^^xsd:string ;
+    rdfs:comment "Source - EPA (https://www.epa.gov/outdoor-air-quality-data)"^^xsd:string ;
+    rdfs:subClassOf sosa:Sensor .
+
+ns1:AirQualityObservation rdfs:label "EPA Air Quality Observation"^^xsd:string ;
+    rdfs:comment "Source - EPA (https://www.epa.gov/outdoor-air-quality-data)"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:AirPollutant .
+
+ns1:BlueskyModel rdfs:label "Bluesky Model"^^xsd:string ;
+    rdfs:comment "Source - Bluesky forecast (https://tools.airfire.org/websky/v1/#status)"^^xsd:string ;
+    rdfs:subClassOf sosa:Sensor .
+
+ns1:Cell rdfs:label "Cell"^^xsd:string ;
+    owl2vec:superClassOf ns1:S2Cell ;
+    rdfs:comment "A unit defined in a discrete global grid system (DGG) to partition the Earth’s surface."^^xsd:string ;
+    rdfs:subClassOf geo:SpatialObject .
+
+ns1:CensusACS5YearEstimatesObservation rdfs:label "American Community Survey 5-Year Estimate Observation"^^xsd:string ;
+    rdfs:comment "American Community Survey 5-Year Estimate Observation"^^xsd:string,
+        "Source - US Census Bureau (https://www.census.gov/data/datasets.html)"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:CensusObservableProperty .
+
+ns1:CensusACS5YearEstimatesObservationCollection rdfs:label "American Community Survey 5-Year Estimates"^^xsd:string ;
+    rdfs:comment "American Community Survey 5-Year Estimates Observation Collection"^^xsd:string,
+        "Source - US Census Bureau (https://www.census.gov/data/datasets.html)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:USCensusMSA ;
+    sosa:hasMember ns1:CensusACS5YearEstimatesObservation .
+
+ns1:ClimateDivisionObservationCollection rdfs:label "Climate Division Observation Collection"^^xsd:string ;
+    rdfs:comment "Observation Collection for each individual climate division"^^xsd:string,
+        "Source - NOAA (https://www.ncdc.noaa.gov/cag/divisional/mapping)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:USClimateDivision ;
+    sosa:hasMember ns1:ClimateDivisionPropertyObservationCollection .
+
+ns1:ClimateDivisionPropertyObservationCollection rdfs:label "Climate Division Property Observation Collection"^^xsd:string ;
+    rdfs:comment "Observation Collection for each individual climate division boundary and climate property"^^xsd:string,
+        "Source - NOAA (https://www.ncdc.noaa.gov/cag/divisional/mapping)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasMember ns1:ClimateObservation ;
+    sosa:observedProperty ns1:ClimateObservableProperty .
+
+ns1:ClimateObservation rdfs:label "Climate Observation"^^xsd:string ;
+    ns1:timeScale time:Duration ;
+    rdfs:comment "NOAA Climate Division individual observations"^^xsd:string,
+        "Source - NOAA (https://www.ncdc.noaa.gov/cag/divisional/mapping)"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:ClimateObservableProperty .
+
+ns1:CroplandObservation rdfs:label "Cropland Observation"^^xsd:string ;
+    rdfs:comment "Source - https://nassgeodata.gmu.edu/CropScape/"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:CroplandObservableProperty .
+
+ns1:CroplandObservationCollection rdfs:label "Cropland Observation Collection"^^xsd:string ;
+    rdfs:comment "Source - https://nassgeodata.gmu.edu/CropScape/"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:S2Cell ;
+    sosa:hasMember ns1:CroplandObservation ;
+    sosa:phenomenonTime time:TemporalEntity .
+
+ns1:DroughtZoneOverlapObservation rdfs:label "Drought Zone Overlap Observation"^^xsd:string ;
+    rdfs:comment "Source - https://droughtmonitor.unl.edu/DmData/GISData.aspx"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:DroughtIntensity .
+
+ns1:DroughtZoneOverlapObservationCollection rdfs:label "Drought Zone Overlap Observation Collection"^^xsd:string ;
+    rdfs:comment "Source - https://droughtmonitor.unl.edu/DmData/GISData.aspx"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:S2Cell ;
+    sosa:hasMember ns1:DroughtZoneOverlapObservation .
+
+ns1:EarthquakeObservationCollection rdfs:label "Earthquake Observation Collection"^^xsd:string ;
+    rdfs:comment "Source - USGS (https://earthquake.usgs.gov/earthquakes/search/)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:Earthquake ;
+    sosa:hasMember sosa:EarthquakeObservation ;
+    sosa:phenomenonTime time:Instant .
+
+ns1:EventSegment rdfs:label "NOAA Hazard Event Segment"^^xsd:string ;
+    ns1:endsAt ns1:Fix ;
+    ns1:startsFrom ns1:Fix ;
+    owl2vec:superClassOf ns1:RoadSegment ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string .
+
+ns1:FEMADisaster rdfs:label "Disaster from FEMA"^^xsd:string ;
+    ns1:hasDeclaration ns1:Declaration ;
+    ns1:hasProgram ns1:Program ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string,
+        "The class that is used to represent all emergency, fire and major disasters from the OpemFEMA dataset"^^xsd:string ;
+    rdfs:subClassOf ns1:Hazard,
+        geo:Feature .
+
+ns1:Fix rdfs:label "NOAA Hazard Fix"^^xsd:string ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string .
+
+ns1:Hospital rdfs:label "Hospital"^^xsd:string ;
+    ns1:helipadAvailability ns1:HelipadAvailability ;
+    ns1:hospitalStatus ns1:HospitalStatus ;
+    ns1:hospitalType ns1:HospitalType ;
+    ns1:traumaCareLevel ns1:TraumaCareLevel ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    owl2vec:superClassOf ns1:TraumaCenter ;
+    rdfs:comment "Source - https://hifld-geoplatform.opendata.arcgis.com/datasets/hospitals-2/about"^^xsd:string ;
+    rdfs:subClassOf ns1:HealthCareFacility .
+
+ns1:ImpactObservation rdfs:label "Impact Observation"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:ImpactObservableProperty .
+
+ns1:ImpactObservationCollection rdfs:label "Impact Observation Collection"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:NOAAHazardEvent ;
+    sosa:hasMember ns1:ImpactObservation ;
+    sosa:phenomenonTime time:TemporalEntity .
+
+ns1:JudgeInfo rdfs:label "Judge Info"^^xsd:string ;
+    ns1:hasChiefJudge ns1:ChiefJudge ;
+    ns1:nominatedBy ns1:USPresident ;
+    ns1:nominatedTime time:TemporalEntity ;
+    owl2vec:superClassOf ns1:FederalJudicalDistrict ;
+    rdfs:comment "Source - HIFLD (https://hifld-geoplatform.opendata.arcgis.com/datasets/us-district-court-jurisdictions/explore?location=40.830482%2C-90.571266%2C4.68, https://www.uscourts.gov/about-federal-courts/federal-courts-public/court-website-links)"^^xsd:string .
+
+ns1:MTBSComplexFire rdfs:label "MTBS Complex Fire"^^xsd:string ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string ;
+    rdfs:subClassOf ns1:ComplexFire,
+        ns1:MTBSFire .
+
+ns1:MTBSFireObservation rdfs:label "MTBS Fire Observation"^^xsd:string ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:MTBSFireObservableProperty .
+
+ns1:MTBSFireObservationCollection rdfs:label "MTBS Fire Observation Collection"^^xsd:string ;
+    ns1:hasMappingProgram ns1:MappingProgram ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasMember ns1:MTBSFireObservation ;
+    sosa:phenomenonTime time:TemporalEntity .
+
+ns1:MTBSOutOfAreaResponseFire rdfs:label "MTBS Out Of Area Response Fire"^^xsd:string ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string ;
+    rdfs:subClassOf ns1:MTBSFire,
+        ns1:OutOfAreaResponseFire .
+
+ns1:MTBSPrescribedFire rdfs:label "MTBS Prescribed Fire"^^xsd:string ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string ;
+    rdfs:subClassOf ns1:MTBSFire,
+        ns1:PrescribedFire .
+
+ns1:MTBSWildfire rdfs:label "MTBS Wildfire"^^xsd:string ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string ;
+    rdfs:subClassOf ns1:MTBSFire,
+        ns1:Wildfire .
+
+ns1:MTBSWildlandFireUse rdfs:label "MTBS Wildland Fire"^^xsd:string ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string ;
+    rdfs:subClassOf ns1:MTBSFire,
+        ns1:WildlandFireUse .
+
+ns1:MagnitudeObservation rdfs:label "Magnitude Observation"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:MagnitudeObservableProperty .
+
+ns1:NIFCIncidentComplexFire rdfs:label "NIFC Incident Complex Fire"^^xsd:string ;
+    rdfs:comment "An incident consisting of multiple fires."^^xsd:string,
+        "Source - NIFC (https://data-nifc.opendata.arcgis.com/ )"^^xsd:string ;
+    rdfs:subClassOf ns1:ComplexFire,
+        ns1:NIFCFire .
+
+ns1:NIFCPrescribedFire rdfs:label "NIFC Prescribed Fire"^^xsd:string ;
+    rdfs:comment "An intentionally-set fire."^^xsd:string,
+        "Source - NIFC (https://data-nifc.opendata.arcgis.com/ )"^^xsd:string ;
+    rdfs:subClassOf ns1:NIFCFire,
+        ns1:PrescribedFire .
+
+ns1:NIFCWildfire rdfs:label "NIFC Wildfire"^^xsd:string ;
+    rdfs:comment "An unintentional fire or a fire that is declared a wildfire"^^xsd:string,
+        "Source - NIFC (https://data-nifc.opendata.arcgis.com/ )"^^xsd:string ;
+    rdfs:subClassOf ns1:NIFCFire,
+        ns1:Wildfire .
+
+ns1:NOAAWildfire rdfs:label "NOAA Wildfire"^^xsd:string ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:NOAAHazardEvent,
+        ns1:Wildfire .
+
+ns1:NWZone rdfs:label "National Weather Zone"^^xsd:string ;
+    ns1:spatialRelation ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - https://www.weather.gov/gis/PublicZones"^^xsd:string ;
+    rdfs:subClassOf ns1:Region,
+        geo:Feature .
+
+ns1:NielsenMarketZone rdfs:label "Nielsen Market Zone"^^xsd:string ;
+    ns1:spatialRelation ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "DMA (Designated Market Area) regions are the geographic areas in the U.S. in which local television viewing is measured by Nielsen."^^xsd:string,
+        "Source - Nielsen (https://www.nielsen.com/us/en/contact-us/intl-campaigns/dma-maps/)"^^xsd:string ;
+    rdfs:subClassOf ns1:Region,
+        geo:Feature .
+
+ns1:OutOfAreaResponseFire rdfs:label "Out Of Area Response Fire"^^xsd:string ;
+    owl2vec:superClassOf ns1:MTBSOutOfAreaResponseFire ;
+    rdfs:subClassOf ns1:Fire .
+
+ns1:Pharmacy rdfs:label "Pharmacy"^^xsd:string ;
+    ns1:pharmacyType ns1:PharmacyType ;
+    ns1:sfWithin ns1:AdministrativeRegion ;
+    ns1:spatialRelation ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "https://hifld-geoplatform.opendata.arcgis.com/documents/geoplatform::pharmacies/about"^^xsd:string ;
+    rdfs:subClassOf ns1:HealthCareFacility .
+
+ns1:PublicHealthDepartment rdfs:label "Public Health Department"^^xsd:string ;
+    ns1:administrativeLevel ns1:AdministrativeLevel ;
+    ns1:sfWithin ns1:AdministrativeRegion ;
+    ns1:spatialRelation ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "https://hifld-geoplatform.opendata.arcgis.com/datasets/geoplatform::public-health-departments/about"^^xsd:string ;
+    rdfs:subClassOf ns1:HealthCareFacility .
+
+ns1:PublicHealthObservation rdfs:label "Public Health Observation"^^xsd:string ;
+    rdfs:comment "Source - https://nccd.cdc.gov/DHDSPAtlas/?state=County"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:PublicHealthObservableProperty .
+
+ns1:PublicHealthObservationCollection rdfs:label "Public Health Observation Collection"^^xsd:string ;
+    rdfs:comment "Source - https://nccd.cdc.gov/DHDSPAtlas/?state=County"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:AdministrativeRegion_3 ;
+    sosa:hasMember ns1:PublicHealthObservation ;
+    sosa:phenomenonTime time:TemporalEntity .
+
+ns1:Quantity rdfs:label "Quantity"^^xsd:string ;
+    rdfs:subClassOf <http://qudt.org/2.1/schema/qudt#QuantityValue> .
+
+ns1:SmokePlumeObservation rdfs:label "Smoke Plume Observation"^^xsd:string ;
+    rdfs:comment "Source - https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:hasFeatureOfInterest ns1:SmokePlumeSnapshot ;
+    sosa:observedProperty ns1:SmokePlumeObservableProperty .
+
+ns1:SoilMapUnitObservation rdfs:label "Soil Map Unit Observation"^^xsd:string ;
+    rdfs:comment "Source - NRCS-USDA (https://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/survey/?cid=nrcs142p2_053627)"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:SoilMapUnitObservableProperty .
+
+ns1:SoilMapUnitObservationCollection rdfs:label "Soil Map Unit Observation Collection"^^xsd:string ;
+    rdfs:comment "Source - NRCS-USDA (https://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/survey/?cid=nrcs142p2_053627)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:SoilMapUnit ;
+    sosa:hasMember ns1:SoilMapUnitObservation,
+        ns1:SoilMapUnitOverlapObservation .
+
+ns1:SoilMapUnitOverlapObservation rdfs:label "Soil Map Unit Overlap Observation"^^xsd:string ;
+    rdfs:comment "Source - NRCS-USDA (https://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/survey/?cid=nrcs142p2_053627)"^^xsd:string,
+        "This is a computed value within KWG"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation .
+
+ns1:StormTrackObservation rdfs:label "Storm Track Observation"^^xsd:string ;
+    rdfs:comment "Source: https://coast.noaa.gov/hurricanes"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:StormTrackObservableProperty .
+
+ns1:StormTrackObservationCollection rdfs:label "Storm Track Observation Collection"^^xsd:string ;
+    rdfs:comment "Source: https://coast.noaa.gov/hurricanes"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:StormTrack ;
+    sosa:hasMember ns1:StormTrackObservation ;
+    sosa:phenomenonTime time:Interval .
+
+ns1:StormTrackletObservation rdfs:label "Storm Tracklet Observation"^^xsd:string ;
+    rdfs:comment "Source: https://coast.noaa.gov/hurricanes"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:StormTrackletObservableProperty .
+
+ns1:StormTrackletObservationCollection rdfs:label "Storm Tracklet Observation Collection"^^xsd:string ;
+    rdfs:comment "Source: https://coast.noaa.gov/hurricanes"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:StormTracklet ;
+    sosa:hasMember ns1:StormTrackletObservation ;
+    sosa:phenomenonTime time:Instant .
+
+ns1:USPresident rdfs:label "US President"^^xsd:string ;
+    rdfs:comment "Source - HIFLD (https://hifld-geoplatform.opendata.arcgis.com/datasets/us-district-court-jurisdictions/explore?location=40.830482%2C-90.571266%2C4.68, https://www.uscourts.gov/about-federal-courts/federal-courts-public/court-website-links)"^^xsd:string .
+
+ns1:WildlandFireUse rdfs:label "Wildland Fire"^^xsd:string ;
+    owl2vec:superClassOf ns1:MTBSWildlandFireUse ;
+    rdfs:subClassOf ns1:Fire .
+
+ns1:ZipCodeArea rdfs:label "Zip Code Area"^^xsd:string ;
+    ns1:spatialRelation ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - https://gadm.org/data.html"^^xsd:string,
+        "Source - https://www.openstreetmap.org/"^^xsd:string ;
+    rdfs:subClassOf ns1:Region,
+        geo:Feature .
+
+time:Duration rdfs:label "Time duration"@en ;
+    rdfs:comment "Duration of a temporal extent expressed as a number scaled by a temporal unit"@en ;
+    rdfs:subClassOf time:TemporalDuration .
+
+time:Interval rdfs:label "Time interval"@en ;
+    rdfs:comment "A temporal entity with an extent or duration"@en ;
+    rdfs:subClassOf time:TemporalEntity .
+
+sosa:EarthquakeObservation rdfs:label "Earthquake Observation"^^xsd:string ;
+    rdfs:comment "Source - USGS (https://earthquake.usgs.gov/earthquakes/search/)"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:observedProperty ns1:EarthquakeObservableProperty .
+
+sosa:Result owl2vec:superClassOf ns1:ClimateDivisionObservationResult,
+        ns1:CroplandResult .
+
+sosa:Sensor rdfs:label "Sensor"^^xsd:string ;
+    owl2vec:superClassOf ns1:AirQualityInstrument,
+        ns1:BlueskyModel .
+
+<http://gnis-ld.org/lod/usgs/ontology/Basin> rdfs:label "Basin"@en ;
+    owl2vec:superClassOf <http://gnis-ld.org/lod/usgs/ontology/Crater> ;
+    rdfs:comment "A bowl-shaped depression in the surface of the land or ocean floor"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater>,
+        <http://gnis-ld.org/lod/usgs/ontology/Terrain> .
+
+<http://gnis-ld.org/lod/usgs/ontology/Hospital> rdfs:label "GNIS Hospital"@en ;
+    ns1:sfWithin ns1:AdministrativeRegion,
+        ns1:S2Cell ;
+    rdfs:comment "Building where the sick or injured may receive medical or surgical attention"@en ;
+    rdfs:subClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> .
+
+ns1:AirQualitySite rdfs:label "EPA Air Quality Site"^^xsd:string ;
+    ns1:sfWithin ns1:AdministrativeRegion,
+        ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - EPA (https://www.epa.gov/outdoor-air-quality-data)"^^xsd:string ;
+    rdfs:subClassOf sosa:Platform ;
+    sosa:hosts ns1:AirQualityInstrument .
+
+ns1:BlueskyModeledWildfire rdfs:label "Bluesky Modeled Wildfire"^^xsd:string ;
+    ns1:hasTemporalScope time:Instant ;
+    ns1:spatialRelation ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - Bluesky forecast (https://tools.airfire.org/websky/v1/#status)"^^xsd:string ;
+    rdfs:subClassOf geo:Feature,
+        sosa:FeatureOfInterest ;
+    sosa:isFeatureOfInterestOf ns1:BlueskyWildfireObservation .
+
+ns1:BlueskyWildfireObservation rdfs:label "Blueky Wildfire Observation"^^xsd:string ;
+    rdfs:comment "Source - Bluesky forecast (https://tools.airfire.org/websky/v1/#status)"^^xsd:string ;
+    rdfs:subClassOf sosa:Observation ;
+    sosa:hasFeatureOfInterest ns1:BlueskyModeledWildfire ;
+    sosa:observedProperty ns1:BlueskyWildfireObservableProperty .
+
+ns1:ComplexFire rdfs:label "Complex Fire"^^xsd:string ;
+    owl2vec:superClassOf ns1:MTBSComplexFire,
+        ns1:NIFCIncidentComplexFire ;
+    rdfs:subClassOf ns1:Fire .
+
+ns1:DroughtZone rdfs:label "Drought Zone"^^xsd:string ;
+    ns1:hasTemporalScope time:TemporalEntity ;
+    ns1:spatialRelation ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - https://droughtmonitor.unl.edu/DmData/GISData.aspx"^^xsd:string ;
+    rdfs:subClassOf ns1:Hazard,
+        geo:Feature,
+        <https://undrr.org/hazard/hip/Drought> .
+
+ns1:FederalJudicalDistrict rdfs:label "Federal Judicial District"^^xsd:string ;
+    ns1:hasJudgeInfo ns1:JudgeInfo ;
+    ns1:inCircuit ns1:RegionalCircuit ;
+    ns1:nominatedBy ns1:USPresident ;
+    ns1:nominatedTime time:TemporalEntity ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    geo:spatialRelation ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    rdfs:comment "Source - HIFLD (https://hifld-geoplatform.opendata.arcgis.com/datasets/us-district-court-jurisdictions/explore?location=40.830482%2C-90.571266%2C4.68, https://www.uscourts.gov/about-federal-courts/federal-courts-public/court-website-links)"^^xsd:string ;
+    rdfs:subClassOf ns1:JudgeInfo,
+        ns1:Region,
+        geo:Feature .
+
+ns1:GeometryCollection rdfs:label "Geometry Collection"^^xsd:string ;
+    ns1:hasGeometryMember geo:Feature ;
+    rdfs:subClassOf geo:SpatialObject .
+
+ns1:HelipadAvailability rdfs:label "Helipad Availability"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/no>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/yes> ;
+    rdfs:comment "Source - https://hifld-geoplatform.opendata.arcgis.com/datasets/hospitals-2/about"^^xsd:string .
+
+ns1:HospitalStatus rdfs:label "Hospital Status"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/closed>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/open> ;
+    rdfs:comment "Source - https://hifld-geoplatform.opendata.arcgis.com/datasets/hospitals-2/about"^^xsd:string .
+
+ns1:LSADArea rdfs:label "Legal/Statistical Area Description (LSAD)"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/LSADArea.M1>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/LSADArea.M2> ;
+    rdfs:comment "For legal entities, the LSAD reflects the term that appears in legal documentation pertaining to the entity, such as a treaty, charter, legislation, resolution, or ordinance. For statistical entities, the LSAD is the term assigned by the Census Bureau or other agency defining the entity. The LSAD code is a two-character field that corresponds to a description of the legal or statistical type of entity and identifies whether the LSAD term should be capitalized and should precede or follow the name of the geographic entity."^^xsd:string,
+        "Source - US Census Bureau (https://www.census.gov/data/datasets.html)"^^xsd:string .
+
+ns1:PharmacyType rdfs:label "Pharmacy Type"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/pharmacyType.Dialysis_Center>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/pharmacyType.Pharmacy> ;
+    rdfs:comment "https://hifld-geoplatform.opendata.arcgis.com/documents/geoplatform::pharmacies/about"^^xsd:string .
+
+ns1:PrescribedFire rdfs:label "Prescribed Fire"^^xsd:string ;
+    owl2vec:superClassOf ns1:MTBSPrescribedFire,
+        ns1:NIFCPrescribedFire ;
+    rdfs:subClassOf ns1:Fire .
+
+ns1:RoadSegment rdfs:label "Road Segment"^^xsd:string ;
+    ns1:endsAt ns1:RoadSegmentNode ;
+    ns1:hasRoadType ns1:RoadType ;
+    ns1:sfTouches ns1:RoadSegment ;
+    ns1:spatialRelation ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    ns1:startsFrom ns1:RoadSegmentNode ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - https://data-usdot.opendata.arcgis.com/datasets/usdot::national-highway-planning-network/about"^^xsd:string ;
+    rdfs:subClassOf ns1:EventSegment,
+        geo:Feature .
+
+ns1:RoadSegmentNode rdfs:label "Road Segment Node"^^xsd:string ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - https://data-usdot.opendata.arcgis.com/datasets/usdot::national-highway-planning-network/about"^^xsd:string ;
+    rdfs:subClassOf geo:Feature .
+
+ns1:SmokePlumeObservableProperty rdfs:label "Smoke Plume Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/smokePlumeObservableProperty.smokeDensity> ;
+    rdfs:comment "Source - https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:SoilMapUnit rdfs:label "Soil Map Unit"^^xsd:string ;
+    ns1:hasGeometry ns1:GeometryCollection ;
+    rdfs:comment "Source - NRCS-USDA (https://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/survey/?cid=nrcs142p2_053627)"^^xsd:string ;
+    rdfs:subClassOf geo:Feature,
+        sosa:FeatureOfInterest ;
+    sosa:isFeatureOfInterestOf ns1:SoilMapUnitObservationCollection .
+
+ns1:VulnerabilityObservableProperty rdfs:label "Vulnerability Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/vulnerabilityObservableProperty.socialVulnerabilityIndex> ;
+    rdfs:comment "Source - https://www.atsdr.cdc.gov/placeandhealth/svi/data_documentation_download.html"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:Declaration rdfs:label "FEMA Declaration"^^xsd:string ;
+    ns1:hasDeclarationDate time:TemporalEntity ;
+    owl2vec:superClassOf ns1:EmergencyDeclaration,
+        ns1:FireManagementDeclaration,
+        ns1:MajorDisasterDeclaration ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string,
+        "The class that is used to represent all instances of declaration from the OpenFEMA dataset"^^xsd:string .
+
+ns1:HealthCareFacility rdfs:label "Health Care Facility"^^xsd:string ;
+    owl2vec:superClassOf ns1:Hospital,
+        ns1:Pharmacy,
+        ns1:PublicHealthDepartment ;
+    rdfs:subClassOf geo:Feature .
+
+ns1:MagnitudeObservationCollection rdfs:label "Magnitude Observation Collection"^^xsd:string ;
+    owl2vec:superClassOf ns1:TornadoMagnitudeObservationCollection,
+        ns1:WindMagnitudeObservationCollection ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservationCollection ;
+    sosa:hasFeatureOfInterest ns1:NOAAHazardEvent ;
+    sosa:hasMember ns1:MagnitudeObservation ;
+    sosa:phenomenonTime time:TemporalEntity .
+
+ns1:StormTracklet rdfs:label "Storm Tracklet"^^xsd:string ;
+    ns1:hasTemporalScope time:TemporalEntity ;
+    ns1:spatialRelation ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source: https://coast.noaa.gov/hurricanes"^^xsd:string ;
+    rdfs:subClassOf geo:Feature,
+        sosa:FeatureOfInterest ;
+    sosa:isFeatureOfInterestOf ns1:StormTrackletObservationCollection .
+
+ns1:USCensusMSA rdfs:label "Metropolitan and micropolitan statistical areas"^^xsd:string ;
+    ns1:hasTemporalScope time:Instant ;
+    ns1:spatialRelation ns1:AdministrativeRegion_2,
+        ns1:S2Cell ;
+    ns1:typeOfLSAD ns1:LSADArea ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - US Census Bureau (https://www.census.gov/data/datasets.html)"^^xsd:string,
+        "The general concept of a metropolitan or micropolitan statistical area is that of a core area containing a substantial population nucleus, together with adjacent communities having a high degree of economic and social integration with that core."^^xsd:string ;
+    rdfs:subClassOf ns1:Region,
+        geo:Feature,
+        sosa:FeatureOfInterest ;
+    sosa:isFeatureOfInterestOf ns1:CensusACS5YearEstimatesObservationCollection .
+
+ns1:USClimateDivision rdfs:label "US Climate Division"^^xsd:string ;
+    ns1:spatialRelation ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - NOAA (https://psl.noaa.gov/data/usclimdivs/boundaries.html)"^^xsd:string ;
+    rdfs:subClassOf ns1:Region,
+        geo:Feature,
+        sosa:FeatureOfInterest ;
+    sosa:isFeatureOfInterestOf ns1:ClimateDivisionObservationCollection .
+
+<http://gnis-ld.org/lod/usgs/ontology/Division> rdfs:label "Division"^^xsd:string ;
+    owl2vec:superClassOf <http://gnis-ld.org/lod/gnis/ontology/County>,
+        <http://gnis-ld.org/lod/gnis/ontology/State>,
+        <http://gnis-ld.org/lod/usgs/ontology/Census>,
+        <http://gnis-ld.org/lod/usgs/ontology/Locale>,
+        <http://gnis-ld.org/lod/usgs/ontology/Reserve> ;
+    rdfs:comment "Source - https://gnis-ld.org/"^^xsd:string .
+
+ns1:AdministrativeLevel rdfs:label "Administrative Level"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeLevel.LOCAL>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeLevel.OTHER>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeLevel.STATE>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeLevel.TRIBAL> .
+
+ns1:FireCause rdfs:label "NIFC Fire Cause"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireHumanCause>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireNaturalCause>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireUndeterminedCause>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireUnknownCause> ;
+    rdfs:comment "A classification of an event that causes a fire, e.g. \"human-caused\""^^xsd:string,
+        "Source - NIFC (https://data-nifc.opendata.arcgis.com/ )"^^xsd:string .
+
+ns1:MTBSFireObservableProperty rdfs:label "MTBS Fire Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/mtbsFireObservableProperty.MeandNBRValue>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/mtbsFireObservableProperty.NumberOfAcresBurned>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/mtbsFireObservableProperty.StandardDeviationOfMeandNBRValue> ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:NIFCFireObservableProperty rdfs:label "NIFC Fire Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireObservableProperty.calculatedAcres>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireObservableProperty.fireDiscoveryDateTime>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/nifcFireObservableProperty.fireOutDateTime> ;
+    rdfs:comment "Source - NIFC (https://data-nifc.opendata.arcgis.com/ )"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:SmokePlumeSnapshot rdfs:label "Smoke Plume Snapshot"^^xsd:string ;
+    ns1:hasTemporalScope time:TemporalEntity ;
+    ns1:spatialRelation ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/"^^xsd:string ;
+    rdfs:subClassOf ns1:Hazard,
+        geo:Feature,
+        sosa:FeatureOfInterest,
+        <https://undrr.org/hazard/hip/Smoke> ;
+    sosa:isFeatureOfInterestOf ns1:SmokePlumeObservation .
+
+ns1:StormTrack rdfs:label "Storm Track"^^xsd:string ;
+    ns1:hasStormTracklet ns1:StormTracklet ;
+    ns1:hasTemporalScope time:TemporalEntity ;
+    owl2vec:superClassOf ns1:NOAAHazard ;
+    rdfs:comment "Source: https://coast.noaa.gov/hurricanes"^^xsd:string ;
+    rdfs:subClassOf geo:Feature,
+        sosa:FeatureOfInterest ;
+    sosa:isFeatureOfInterestOf ns1:StormTrackObservationCollection .
+
+ns1:StormTrackObservableProperty rdfs:label "Storm Track Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackObservableProperty.category>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackObservableProperty.maxWindSpeed>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackObservableProperty.minPressure> ;
+    rdfs:comment "Source: https://coast.noaa.gov/hurricanes"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:StormTrackletObservableProperty rdfs:label "Storm Tracklet Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackletObservableProperty.category>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackletObservableProperty.maxWindSpeed>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/stormTrackletObservableProperty.minPressure> ;
+    rdfs:comment "Source: https://coast.noaa.gov/hurricanes"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:Wildfire rdfs:label "Wildfire"^^xsd:string ;
+    owl2vec:superClassOf ns1:MTBSWildfire,
+        ns1:NIFCWildfire,
+        ns1:NOAAWildfire ;
+    rdfs:subClassOf ns1:Fire,
+        <https://undrr.org/hazard/hip/Wildfires> .
+
+ns1:BlueskyWildfireObservableProperty rdfs:label "Bluesky Wildfire Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/blueskyObservableProperty.PM10ModeledDailyEmission>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/blueskyObservableProperty.PM25ModeledDailyEmission>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/blueskyObservableProperty.modeledGrowthArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/blueskyObservableProperty.modeledGrowthNumLocation> ;
+    rdfs:comment "Source - Bluesky forecast (https://tools.airfire.org/websky/v1/#status)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:CensusObservableProperty rdfs:label "American Community Survey 5-Year Estimate Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/censusObservableProperty.femalePopulation>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/censusObservableProperty.householdUnits>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/censusObservableProperty.malePopulation>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/censusObservableProperty.totalPopulation> ;
+    rdfs:comment "American Community Survey 5-Year Estimate Observed Property"^^xsd:string,
+        "Source - US Census Bureau (https://www.census.gov/data/datasets.html)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:Hazard rdfs:label "Hazard"^^xsd:string ;
+    owl2vec:superClassOf ns1:DroughtZone,
+        ns1:Earthquake,
+        ns1:FEMADisaster,
+        ns1:Fire,
+        ns1:NOAAHazardEvent,
+        ns1:SmokePlumeSnapshot ;
+    rdfs:comment "Hazard"^^xsd:string,
+        "The general hazard event class in KWG"^^xsd:string,
+        "event"^^xsd:string .
+
+ns1:NIFCFire rdfs:label "NIFC Fire"^^xsd:string ;
+    ns1:hasFireCause ns1:FireCause ;
+    owl2vec:superClassOf ns1:NIFCIncidentComplexFire,
+        ns1:NIFCPrescribedFire,
+        ns1:NIFCWildfire ;
+    rdfs:comment "Any fire that covers a geographically-significant amount of land."^^xsd:string,
+        "Source - NIFC (https://data-nifc.opendata.arcgis.com/ )"^^xsd:string ;
+    rdfs:subClassOf ns1:Fire,
+        geo:Feature,
+        sosa:FeatureOfInterest .
+
+ns1:DroughtIntensity rdfs:label "Drought Intensity"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/droughtObservableProperty.DroughtIntensity.D0>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/droughtObservableProperty.DroughtIntensity.D1>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/droughtObservableProperty.DroughtIntensity.D2>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/droughtObservableProperty.DroughtIntensity.D3>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/droughtObservableProperty.DroughtIntensity.D4> ;
+    rdfs:comment "Source - https://droughtmonitor.unl.edu/DmData/GISData.aspx"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:Earthquake rdfs:label "Earthquake"^^xsd:string ;
+    ns1:hasTemporalScope time:Instant ;
+    ns1:sfWithin ns1:AdministrativeRegion_3,
+        ns1:S2Cell ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Source - USGS (https://earthquake.usgs.gov/earthquakes/search/)"^^xsd:string ;
+    rdfs:subClassOf ns1:Hazard,
+        geo:Feature,
+        sosa:FeatureOfInterest,
+        <https://undrr.org/hazard/hip/EarthquakeSurfaceRupture> ;
+    sosa:isFeatureOfInterestOf ns1:EarthquakeObservationCollection .
+
+ns1:Region rdfs:label "Region"^^xsd:string ;
+    owl2vec:superClassOf ns1:AdministrativeRegion,
+        ns1:FederalJudicalDistrict,
+        ns1:NWZone,
+        ns1:NielsenMarketZone,
+        ns1:USCensusMSA,
+        ns1:USClimateDivision,
+        ns1:ZipCodeArea ;
+    rdfs:comment "A geographic entity created by the selection of characteristics that are relevant to an area of interest. It can have geometries including point, polyline and polygon."^^xsd:string .
+
+ns1:RoadType rdfs:label "Road Type"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.C>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.I>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.M>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.O>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.S>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/roadType.U> ;
+    rdfs:comment "Source - https://www.census.gov/library/reference/code-lists/route-type-codes.html"^^xsd:string .
+
+geo:SpatialObject rdfs:label "Spatial Object"^^xsd:string ;
+    owl2vec:superClassOf <http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea>,
+        <http://gnis-ld.org/lod/usgs/ontology/SurfaceWater>,
+        <http://gnis-ld.org/lod/usgs/ontology/Terrain>,
+        ns1:Cell,
+        ns1:GeometryCollection,
+        geo:Feature,
+        geo:Geometry ;
+    skos:prefLabel "Spatial Object"@en .
+
+rdfs:Datatype owl2vec:typeOf <http://ld.iospress.nl/rdf/datatype/artifactId>,
+        <http://w3id.org/lindt/custom_datatypes#ucum>,
+        geo:wktLiteral,
+        xsd:date,
+        xsd:duration,
+        xsd:gYear,
+        <http://www.w3.org/2003/01/geo/wgs84_pos#wktLiteral> .
+
+ns1:Fire rdfs:label "Fire"^^xsd:string ;
+    owl2vec:superClassOf ns1:ComplexFire,
+        ns1:MTBSFire,
+        ns1:NIFCFire,
+        ns1:OutOfAreaResponseFire,
+        ns1:PrescribedFire,
+        ns1:Wildfire,
+        ns1:WildlandFireUse ;
+    rdfs:subClassOf ns1:Hazard .
+
+ns1:ImpactObservableProperty rdfs:label "Impact Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.damageCrop>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.damageProperty>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.deathDirect>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.deathIndirect>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.injuryDirect>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/impactObservableProperty.injuryIndirect> ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+time:Instant rdfs:label "Time instant"@en ;
+    rdfs:comment "A temporal entity with zero extent or duration"@en ;
+    rdfs:subClassOf time:TemporalEntity .
+
+ns1:MagnitudeObservableProperty rdfs:label "Magnitude Obervable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.estimateSustainedWidth>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.fujitaScale>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.length>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.measuredSustainedWind>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.measuredWind>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.width>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/magnitudeObservableProperty.windEstimatedGust> ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:AirPollutant rdfs:label "EPA Air Pollutant Type"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.CO>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.NO2>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.Ozone>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.PM10>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.PM25>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.Pb>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/airQualityObservableProperty.SO2> ;
+    rdfs:comment "Source - EPA (https://www.epa.gov/outdoor-air-quality-data)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:MTBSFire rdfs:label "MTBS Fire"^^xsd:string ;
+    ns1:hasFireMappingAssessmentLabel ns1:FireMappingAssessmentLabel ;
+    owl2vec:superClassOf ns1:MTBSComplexFire,
+        ns1:MTBSOutOfAreaResponseFire,
+        ns1:MTBSPrescribedFire,
+        ns1:MTBSUnknownFire,
+        ns1:MTBSWildfire,
+        ns1:MTBSWildlandFireUse ;
+    rdfs:comment "Source - MTBS (https://mtbs.gov/direct-downloadhttps://mtbs.gov/direct-download)"^^xsd:string ;
+    rdfs:subClassOf ns1:Fire,
+        geo:Feature,
+        sosa:FeatureOfInterest .
+
+ns1:PublicAssistance rdfs:label "Public Assistance"^^xsd:string ;
+    owl2vec:superClassOf ns1:DebrisRemoval-PA-A,
+        ns1:FireManagementAssistance-PA-I,
+        ns1:IndividualAssistance-PA-C,
+        ns1:ProtectiveMeasures-PA-B,
+        ns1:PublicBuildings-PA-F,
+        ns1:PublicUtilitiesPA-G,
+        ns1:RecreationalOrOther-PA-H,
+        ns1:RoadsAndBridges-PA-D,
+        ns1:WaterControlFacilities-PA-E ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string ;
+    rdfs:subClassOf ns1:Program .
+
+ns1:HospitalType rdfs:label "Hospital Type"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/children>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/chronicDisease>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/criticalAccess>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/generalAcuteCare>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/longTermCare>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/military>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/psychiatric>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/rehabilitation>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/special>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/women> ;
+    rdfs:comment "Source - https://hifld-geoplatform.opendata.arcgis.com/datasets/hospitals-2/about"^^xsd:string .
+
+ns1:SoilMapUnitObservableProperty rdfs:label "Soil Map Unit Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/overlapArea.squareMeter>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.aws0150wta>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.castorieindex>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.farmlndcl>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.ffd_r>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.flodfreqdcd>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.iccdcd>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.nccpi3all>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.niccdcd>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/soilMapUnitObservableProperty.pondfreqprs> ;
+    rdfs:comment "Source - NRCS-USDA (https://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/survey/?cid=nrcs142p2_053627)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+ns1:AdministrativeRegion rdfs:label "Administrative Region"^^xsd:string ;
+    ns1:sfContains <http://gnis-ld.org/lod/usgs/ontology/Hospital>,
+        ns1:AirQualitySite,
+        ns1:Pharmacy,
+        ns1:PublicHealthDepartment ;
+    owl2vec:superClassOf ns1:AdministrativeRegion_0,
+        ns1:AdministrativeRegion_1,
+        ns1:AdministrativeRegion_2,
+        ns1:AdministrativeRegion_3,
+        ns1:AdministrativeRegion_4,
+        ns1:AdministrativeRegion_5,
+        ns1:AdministrativeRegion_6 ;
+    rdfs:comment "Source - Global Administrative area database (GADM) (https://gadm.org/data.html)"^^xsd:string ;
+    rdfs:subClassOf ns1:Region,
+        geo:Feature .
+
+ns1:ClimateObservableProperty rdfs:label "Climate Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.CDD>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.HDD>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.PDSI>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.PHDI>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.PMDI>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.PZI>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.avgTemp>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.maxTemp>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.minTemp>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/climateObservableProperty.precipitation> ;
+    rdfs:comment "Climate Properties measured by NOAA for their Climate Division Boundaries"^^xsd:string,
+        "Source - NOAA (https://www.ncdc.noaa.gov/cag/divisional/mapping)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+sosa:FeatureOfInterest rdfs:label "Feature Of Interest"^^xsd:string ;
+    owl2vec:superClassOf ns1:AdministrativeRegion_3,
+        ns1:BlueskyModeledWildfire,
+        ns1:Earthquake,
+        ns1:MTBSFire,
+        ns1:NIFCFire,
+        ns1:NOAAHazardEvent,
+        ns1:S2Cell,
+        ns1:SmokePlumeSnapshot,
+        ns1:SoilMapUnit,
+        ns1:StormTrack,
+        ns1:StormTracklet,
+        ns1:USCensusMSA,
+        ns1:USClimateDivision .
+
+ns1:AdministrativeRegion_3 rdfs:label "Administrative Region Level 3"^^xsd:string ;
+    ns1:sfContains ns1:Earthquake ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    rdfs:comment "Administrative Region Level 3 - county/district/equivalent level"^^xsd:string,
+        "Source - Global Administrative area database (GADM) (https://gadm.org/data.html)"^^xsd:string ;
+    rdfs:subClassOf ns1:AdministrativeRegion,
+        sosa:FeatureOfInterest ;
+    sosa:isFeatureOfInterestOf ns1:PublicHealthObservationCollection .
+
+ns1:Program rdfs:label "Program"^^xsd:string ;
+    ns1:hasProgramDesignatedDate time:TemporalEntity ;
+    owl2vec:superClassOf ns1:403C,
+        ns1:CrisisCounselling,
+        ns1:DirectFederalAssistance,
+        ns1:DisasterHousing,
+        ns1:DisasterUnemploymentAssistance,
+        ns1:DoD,
+        ns1:HazardMitigation,
+        ns1:HousingAssistance,
+        ns1:IndividualAndFamilyGrant,
+        ns1:IndividualAssistance,
+        ns1:IndividualsAndHouseholds,
+        ns1:Other,
+        ns1:PublicAssistance,
+        ns1:SmallBusinessAdministration ;
+    rdfs:comment "Source - OpenFEMA (https://www.fema.gov/about/openfema/data-sets)"^^xsd:string,
+        "The class that is used to denote all relief/assistance programs in the OpenFEMA dataset"^^xsd:string .
+
+time:TemporalEntity rdfs:label "Temporal entity"@en ;
+    owl2vec:superClassOf time:Instant,
+        time:Interval ;
+    rdfs:comment "A temporal interval or instant."@en .
+
+sosa:ObservationCollection rdfs:label "Observation Collection"^^xsd:string ;
+    owl2vec:superClassOf ns1:AirQualityObservationCollection,
+        ns1:BlueskyWildfireObservationCollection,
+        ns1:CensusACS5YearEstimatesObservationCollection,
+        ns1:ClimateDivisionObservationCollection,
+        ns1:ClimateDivisionPropertyObservationCollection,
+        ns1:CroplandObservationCollection,
+        ns1:DroughtZoneOverlapObservationCollection,
+        ns1:EarthquakeObservationCollection,
+        ns1:ImpactObservationCollection,
+        ns1:MTBSFireObservationCollection,
+        ns1:MagnitudeObservationCollection,
+        ns1:PublicHealthObservationCollection,
+        ns1:SoilMapUnitObservationCollection,
+        ns1:StormTrackObservationCollection,
+        ns1:StormTrackletObservationCollection .
+
+sosa:ObservableProperty rdfs:label "Observable Property"^^xsd:string ;
+    owl2vec:superClassOf ns1:AirPollutant,
+        ns1:BlueskyWildfireObservableProperty,
+        ns1:CensusObservableProperty,
+        ns1:ClimateObservableProperty,
+        ns1:CroplandObservableProperty,
+        ns1:DroughtIntensity,
+        ns1:EarthquakeObservableProperty,
+        ns1:ImpactObservableProperty,
+        ns1:MTBSFireObservableProperty,
+        ns1:MagnitudeObservableProperty,
+        ns1:NIFCFireObservableProperty,
+        ns1:PublicHealthObservableProperty,
+        ns1:SmokePlumeObservableProperty,
+        ns1:SoilMapUnitObservableProperty,
+        ns1:StormTrackObservableProperty,
+        ns1:StormTrackletObservableProperty,
+        ns1:VulnerabilityObservableProperty .
+
+<http://gnis-ld.org/lod/usgs/ontology/SurfaceWater> rdfs:label "Surface Water"@en ;
+    owl2vec:superClassOf <http://gnis-ld.org/lod/usgs/ontology/Arroyo>,
+        <http://gnis-ld.org/lod/usgs/ontology/Basin>,
+        <http://gnis-ld.org/lod/usgs/ontology/Bay>,
+        <http://gnis-ld.org/lod/usgs/ontology/Beach>,
+        <http://gnis-ld.org/lod/usgs/ontology/Bend>,
+        <http://gnis-ld.org/lod/usgs/ontology/Canal>,
+        <http://gnis-ld.org/lod/usgs/ontology/Channel>,
+        <http://gnis-ld.org/lod/usgs/ontology/Dam>,
+        <http://gnis-ld.org/lod/usgs/ontology/Glacier>,
+        <http://gnis-ld.org/lod/usgs/ontology/Gut>,
+        <http://gnis-ld.org/lod/usgs/ontology/Lake>,
+        <http://gnis-ld.org/lod/usgs/ontology/Rapids>,
+        <http://gnis-ld.org/lod/usgs/ontology/Reservoir>,
+        <http://gnis-ld.org/lod/usgs/ontology/Spring>,
+        <http://gnis-ld.org/lod/usgs/ontology/Stream>,
+        <http://gnis-ld.org/lod/usgs/ontology/Swamp>,
+        <http://gnis-ld.org/lod/usgs/ontology/Waterfall> ;
+    rdfs:subClassOf geo:SpatialObject .
+
+ns1:EarthquakeObservableProperty rdfs:label "Earthquake Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.depth>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.depthError>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.dmin>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.gap>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.horizontalError>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.locationSource>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.mag>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.magError>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.magNst>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.magSource>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.magType>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.net>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.nst>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.rms>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.status>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/earthquakeObservableProperty.type> ;
+    rdfs:comment "Source - USGS (https://earthquake.usgs.gov/earthquakes/search/)"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+sosa:Observation rdfs:label "Observation"^^xsd:string ;
+    owl2vec:superClassOf ns1:AirQualityObservation,
+        ns1:BlueskyWildfireObservation,
+        ns1:CensusACS5YearEstimatesObservation,
+        ns1:ClimateObservation,
+        ns1:CroplandObservation,
+        ns1:DroughtZoneOverlapObservation,
+        ns1:ImpactObservation,
+        ns1:MTBSFireObservation,
+        ns1:MagnitudeObservation,
+        ns1:NIFCFireObservation,
+        ns1:PublicHealthObservation,
+        ns1:SmokePlumeObservation,
+        ns1:SoilMapUnitObservation,
+        ns1:SoilMapUnitOverlapObservation,
+        ns1:StormTrackObservation,
+        ns1:StormTrackletObservation,
+        ns1:VulnerabilityObservation,
+        sosa:EarthquakeObservation .
+
+<http://gnis-ld.org/lod/usgs/ontology/Terrain> rdfs:label "Terrain"@en ;
+    owl2vec:superClassOf <http://gnis-ld.org/lod/usgs/ontology/Arch>,
+        <http://gnis-ld.org/lod/usgs/ontology/Bar>,
+        <http://gnis-ld.org/lod/usgs/ontology/Basin>,
+        <http://gnis-ld.org/lod/usgs/ontology/Beach>,
+        <http://gnis-ld.org/lod/usgs/ontology/Bench>,
+        <http://gnis-ld.org/lod/usgs/ontology/Cape>,
+        <http://gnis-ld.org/lod/usgs/ontology/Cliff>,
+        <http://gnis-ld.org/lod/usgs/ontology/Crater>,
+        <http://gnis-ld.org/lod/usgs/ontology/Flat>,
+        <http://gnis-ld.org/lod/usgs/ontology/Gap>,
+        <http://gnis-ld.org/lod/usgs/ontology/Island>,
+        <http://gnis-ld.org/lod/usgs/ontology/Isthmus>,
+        <http://gnis-ld.org/lod/usgs/ontology/Lava>,
+        <http://gnis-ld.org/lod/usgs/ontology/MountainRange>,
+        <http://gnis-ld.org/lod/usgs/ontology/Plain>,
+        <http://gnis-ld.org/lod/usgs/ontology/Ridge>,
+        <http://gnis-ld.org/lod/usgs/ontology/Rock>,
+        <http://gnis-ld.org/lod/usgs/ontology/Slope>,
+        <http://gnis-ld.org/lod/usgs/ontology/Summit>,
+        <http://gnis-ld.org/lod/usgs/ontology/Valley> ;
+    rdfs:subClassOf geo:SpatialObject .
+
+ns1:TraumaCareLevel rdfs:label "Trauma Care Level"^^xsd:string ;
+    ns1:hasTraumaDescription ns1:TraumaDescription ;
+    owl2vec:superClassOf ns1:ATH,
+        ns1:CTH,
+        ns1:Level_I,
+        ns1:Level_II,
+        ns1:Level_III,
+        ns1:Level_III_Pediatric,
+        ns1:Level_II_Pediatric,
+        ns1:Level_II_Rehab,
+        ns1:Level_IV,
+        ns1:Level_I_Pediatric,
+        ns1:Level_I_Pediatric_Rehab,
+        ns1:Level_I_Rehab,
+        ns1:Level_Pediatric,
+        ns1:Level_V,
+        ns1:PARC,
+        ns1:RPTC,
+        ns1:RTC,
+        ns1:RTH,
+        ns1:TRF,
+        ns1:TRH ;
+    rdfs:comment "Source - https://hifld-geoplatform.opendata.arcgis.com/datasets/geoplatform::trauma-levels-1/explore"^^xsd:string .
+
+<http://gnis-ld.org/lod/usgs/ontology/BuiltUpArea> rdfs:label "Built Up Area"@en ;
+    owl2vec:superClassOf <http://gnis-ld.org/lod/usgs/ontology/Airport>,
+        <http://gnis-ld.org/lod/usgs/ontology/Arch>,
+        <http://gnis-ld.org/lod/usgs/ontology/Bar>,
+        <http://gnis-ld.org/lod/usgs/ontology/Bridge>,
+        <http://gnis-ld.org/lod/usgs/ontology/Building>,
+        <http://gnis-ld.org/lod/usgs/ontology/Canal>,
+        <http://gnis-ld.org/lod/usgs/ontology/Cemetery>,
+        <http://gnis-ld.org/lod/usgs/ontology/Church>,
+        <http://gnis-ld.org/lod/usgs/ontology/Crossing>,
+        <http://gnis-ld.org/lod/usgs/ontology/Dam>,
+        <http://gnis-ld.org/lod/usgs/ontology/Harbor>,
+        <http://gnis-ld.org/lod/usgs/ontology/Hospital>,
+        <http://gnis-ld.org/lod/usgs/ontology/Mine>,
+        <http://gnis-ld.org/lod/usgs/ontology/OilField>,
+        <http://gnis-ld.org/lod/usgs/ontology/Park>,
+        <http://gnis-ld.org/lod/usgs/ontology/PopulatedPlace>,
+        <http://gnis-ld.org/lod/usgs/ontology/PostOffice>,
+        <http://gnis-ld.org/lod/usgs/ontology/School>,
+        <http://gnis-ld.org/lod/usgs/ontology/Tower>,
+        <http://gnis-ld.org/lod/usgs/ontology/Trail>,
+        <http://gnis-ld.org/lod/usgs/ontology/Tunnel>,
+        <http://gnis-ld.org/lod/usgs/ontology/Well> ;
+    rdfs:comment "An area of intensive use, with much of the land covered by structures"@en ;
+    rdfs:subClassOf geo:SpatialObject .
+
+geo:Feature rdfs:label "Feature"^^xsd:string ;
+    ns1:hasGeometryMemberInverse ns1:GeometryCollection ;
+    owl2vec:superClassOf ns1:AdministrativeRegion,
+        ns1:BlueskyModeledWildfire,
+        ns1:DroughtZone,
+        ns1:Earthquake,
+        ns1:FEMADisaster,
+        ns1:FederalJudicalDistrict,
+        ns1:HealthCareFacility,
+        ns1:MTBSFire,
+        ns1:NIFCFire,
+        ns1:NOAAHazardEvent,
+        ns1:NWZone,
+        ns1:NielsenMarketZone,
+        ns1:RoadSegment,
+        ns1:RoadSegmentNode,
+        ns1:SmokePlumeSnapshot,
+        ns1:SoilMapUnit,
+        ns1:StormTrack,
+        ns1:StormTracklet,
+        ns1:USCensusMSA,
+        ns1:USClimateDivision,
+        ns1:ZipCodeArea ;
+    rdfs:subClassOf geo:SpatialObject ;
+    skos:prefLabel "Feature"@en .
+
+ns1:S2Cell rdfs:label "S2 Cell"^^xsd:string ;
+    ns1:sfContains <http://gnis-ld.org/lod/usgs/ontology/Hospital>,
+        ns1:AirQualitySite,
+        ns1:Earthquake ;
+    geo:hasDefaultGeometry geo:Geometry ;
+    geo:hasGeometry geo:Geometry ;
+    owl2vec:superClassOf ns1:KWGCellLevel11,
+        ns1:KWGCellLevel13,
+        ns1:KWGCellLevel9,
+        ns1:S2CellLevelX ;
+    rdfs:comment "S2 Cell"^^xsd:string,
+        "Source - https://s2geometry.io/"^^xsd:string ;
+    rdfs:subClassOf ns1:Cell,
+        sosa:FeatureOfInterest ;
+    sosa:isFeatureOfInterestOf ns1:CroplandObservationCollection,
+        ns1:DroughtZoneOverlapObservationCollection .
+
+ns1:PublicHealthObservableProperty rdfs:label "Public Health Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.belowPovertyLevelPercent>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.diabetesAgeAdjusted20PlusPercent>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination-americanIndian-alaskanNative>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination-asian-pacificIslander>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination-black>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination-hispanic>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.fluVaccination-white>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.foodEnvironmentIndex>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths-americanIndian-alaskanNative>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths-asian-pacificIslander>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths-black>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths-hispanic>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.injuryAndDeaths-white>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight-americanIndian-alaskanNative>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight-asian-pacificIslander>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight-black>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight-hispanic>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.lowBirthWeight-white>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening-americanIndian-alaskanNative>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening-asian-pacificIslander>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening-black>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening-hispanic>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mammographyScreening-white>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.mentalHealthProviders>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.obesityAgeAdjusted20PlusPercent>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.poorMentalHealthDays>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.ratioOfPopulationToMentalHealthProviders>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.uninsuredAdults>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/publicHealthObservableProperty.uninsuredChildren> ;
+    rdfs:comment "Source - https://nccd.cdc.gov/DHDSPAtlas/?state=County"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+
+geo:Geometry owl2vec:superClassOf <http://www.opengis.net/ont/sf#LineString>,
+        <http://www.opengis.net/ont/sf#Point> ;
+    rdfs:subClassOf geo:SpatialObject ;
+    skos:prefLabel "Geometry"@en .
+
+ns1:NOAAHazardEvent rdfs:label "NOAA Hazard Event"^^xsd:string ;
+    ns1:hasSegment ns1:EventSegment ;
+    owl2vec:superClassOf ns1:NOAAAstronomicalLowTide,
+        ns1:NOAAAvalanche,
+        ns1:NOAABlizzard,
+        ns1:NOAACoastalFlood,
+        ns1:NOAAColdWindChill,
+        ns1:NOAADebrisFlow,
+        ns1:NOAADenseFog,
+        ns1:NOAADenseSmoke,
+        ns1:NOAADrought,
+        ns1:NOAADustDevil,
+        ns1:NOAADustStorm,
+        ns1:NOAAExcessiveHeat,
+        ns1:NOAAExtremeColdWindChill,
+        ns1:NOAAFlashFlood,
+        ns1:NOAAFlood,
+        ns1:NOAAFreezingFog,
+        ns1:NOAAFrostFreeze,
+        ns1:NOAAFunnelCloud,
+        ns1:NOAAHail,
+        ns1:NOAAHeat,
+        ns1:NOAAHeavyRain,
+        ns1:NOAAHeavySnow,
+        ns1:NOAAHighSurf,
+        ns1:NOAAHighWind,
+        ns1:NOAAHurricane,
+        ns1:NOAAIceStorm,
+        ns1:NOAALake-EffectSnow,
+        ns1:NOAALakeshoreFlood,
+        ns1:NOAALightning,
+        ns1:NOAAMarineHail,
+        ns1:NOAAMarineHighWind,
+        ns1:NOAAMarineHurricaneTyphoon,
+        ns1:NOAAMarineStrongWind,
+        ns1:NOAAMarineThunderstormWind,
+        ns1:NOAAMarineTropicalDepression,
+        ns1:NOAAMarineTropicalStorm,
+        ns1:NOAARipCurrent,
+        ns1:NOAASleet,
+        ns1:NOAASneakerwave,
+        ns1:NOAAStormSurgeTide,
+        ns1:NOAAStrongWind,
+        ns1:NOAAThunderstormWind,
+        ns1:NOAATornado,
+        ns1:NOAATropicalDepression,
+        ns1:NOAATropicalStorm,
+        ns1:NOAAWaterspout,
+        ns1:NOAAWildfire,
+        ns1:NOAAWinterStorm,
+        ns1:NOAAWinterWeather ;
+    rdfs:comment "Source - NOAA (https://www.ncdc.noaa.gov/stormevents/ftp.jsp)"^^xsd:string ;
+    rdfs:subClassOf ns1:Hazard,
+        geo:Feature,
+        sosa:FeatureOfInterest,
+        <https://undrr.org/hazard/hip/MetereologicalAndHydrological> ;
+    sosa:isFeatureOfInterestOf ns1:ImpactObservationCollection,
+        ns1:MagnitudeObservationCollection .
+
+ns1:CroplandObservableProperty rdfs:label "Cropland Observable Property"^^xsd:string ;
+    owl2vec:typeOf <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.alfalfaArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.almondsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.applesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.apricotsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.aquacultureArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.asparagusArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.avocadosArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.backgroundArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.barleyArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.barrenArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.blueberriesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.broccoliArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.buckwheatArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cabbageArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.camelinaArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.caneberriesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.canolaArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cantaloupesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.carrotsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cauliflowerArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.celeryArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cherriesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.chickPeasArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.christmasTreesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.citrusArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cloudsNoDataArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cloverWildflowersArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cornArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cottonArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cranberriesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.cucumbersArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropBarleyCornArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropBarleySorghumArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropBarleySoybeansArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropCornSoybeansArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropDurumWhtSorghumArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropLettuceBarleyArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropLettuceCantaloupeArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropLettuceCottonArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropLettuceDurumWhtArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropOatsCornArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropSoybeansCottonArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropSoybeansOatsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropTriticaleCornArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropWinwhtCornArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropWinwhtCottonArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropWinwhtSorghumArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dblCropWinwhtSoybeansArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.deciduousForestArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.developedArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.developedHighIntensityArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.developedLowIntensityArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.developedMedIntensityArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.developedOpenSpaceArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.dryBeansArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.durumWheatArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.eggplantsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.evergreenForestArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.fallowIdleCroplandArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.flaxseedArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.forestArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.garlicArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.gourdsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.grapesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.grasslandPastureArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.greensArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.herbaceousWetlandsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.herbsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.honeydewMelonsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.hopsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.lentilsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.lettuceArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.milletArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.mintArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.miscVegsAndFruitsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.mixedForestArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.mustardArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.nectarinesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.nonagUndefinedArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.oatsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.olivesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.onionsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.openWaterArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.orangesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.otherCropsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.otherHayNonAlfalfaArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.otherSmallGrainsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.otherTreeCropsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.peachesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.peanutsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.pearsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.peasArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.pecansArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.peppersArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.perennialIceSnowArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.pistachiosArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.plumsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.pomegranatesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.popOrOrnCornArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.potatoesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.prunesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.pumpkinsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.radishesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.rapeSeedArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.riceArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.ryeArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.safflowerArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.shrublandArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sodGrassSeedArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sorghumArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.soybeansArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.speltzArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.springWheatArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.squashArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.strawberriesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sugarbeetsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sugarcaneArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sunflowerArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sweetCornArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.sweetPotatoesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.switchgrassArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.tobaccoArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.tomatoesArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.triticaleArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.turnipsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.vetchArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.walnutsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.waterArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.watermelonsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.wetlandsArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.winterWheatArea>,
+        <http://stko-kwg.geog.ucsb.edu/lod/resource/croplandObservableProperty.woodyWetlandsArea> ;
+    rdfs:comment "Source - https://nassgeodata.gmu.edu/CropScape/"^^xsd:string ;
+    rdfs:subClassOf sosa:ObservableProperty .
+

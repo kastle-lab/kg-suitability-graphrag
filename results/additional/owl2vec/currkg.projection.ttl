@@ -1,0 +1,407 @@
+@prefix ns1: <https://edugate.cs.wright.edu/lod/ontology/currKG/> .
+@prefix owl2vec: <http://www.semanticweb.org/owl2vec#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ns1:Person rdfs:label "Person"@en ;
+    rdfs:comment "Represents Person is an Agent (from Agent Role pattern) who may assume roles such as persona or author."@en ;
+    ns1:assumesAuthorship ns1:Author ;
+    ns1:assumesPersona ns1:Persona .
+
+ns1:asString rdfs:label "as string"@en ;
+    rdfs:comment "Provides a string lexicalization or label for a resource."@en .
+
+ns1:assumesAuthorship rdfs:label "assumes authorship"@en ;
+    rdfs:comment "Represents the relation of a person to an author role they assume."@en .
+
+ns1:assumesPersona rdfs:label "assumes persona"@en ;
+    rdfs:comment "Represents the relation of a person to a persona role they assume."@en .
+
+ns1:belongTo rdfs:label "belongs to"@en ;
+    rdfs:comment "Represents the relation of a module to the category it belongs to."@en .
+
+ns1:broaderThan rdfs:label "broader than"@en ;
+    rdfs:comment "Represents the relation of a topic to a broader (more general) topic."@en .
+
+ns1:coversTopic rdfs:label "covers topic"@en ;
+    rdfs:comment "Represents the relation of a module or media resource to a topic it covers."@en .
+
+ns1:determines rdfs:label "determines"@en ;
+    rdfs:comment "Represents the relation of a persona to the learning path it determines."@en .
+
+ns1:hasAuthor rdfs:label "has author"@en ;
+    rdfs:comment "Represents the relation of a media resource to its author."@en .
+
+ns1:hasLanguage rdfs:label "has language"@en ;
+    rdfs:comment "Represents the relation of a media resource to the language it is in."@en .
+
+ns1:hasLearningStep rdfs:label "has learning step"@en ;
+    rdfs:comment "Represents the relation of a learning path to a learning step that it contains."@en .
+
+ns1:hasLevel rdfs:label "has level"@en ;
+    rdfs:comment "Represents the relation of a module to its difficulty level."@en .
+
+ns1:hasMediaSourceLink rdfs:label "has media source link"@en ;
+    rdfs:comment "Provides the source link or URL string for a media resource."@en .
+
+ns1:hasModule rdfs:label "has module"@en ;
+    rdfs:comment "Represents the relation of referring a curriculum to a module that is part of that curriculum."@en .
+
+ns1:hasName rdfs:label "has name"@en ;
+    rdfs:comment "Provides a human-readable name string for a resource."@en .
+
+ns1:hasNextLearningStep rdfs:label "has next learning step"@en ;
+    rdfs:comment "Represents the relation of a learning step to the next learning step in the sequence."@en .
+
+ns1:hasPreviousLearningStep rdfs:label "has previous learning step"@en ;
+    rdfs:comment "Represents the relation of a learning step to the previous learning step in the sequence."@en .
+
+ns1:hasProfession rdfs:label "has profession"@en ;
+    rdfs:comment "Represents the relation of a persona to its profession."@en .
+
+ns1:hasRecomended rdfs:label "has recommended audience"@en ;
+    rdfs:comment "Represents the relation of a media resource to an intended audience it is recommended for."@en .
+
+ns1:hasSubEvent rdfs:label "has sub-event"@en ;
+    rdfs:comment "Represents the relation of an event to a sub-event that is part of it."@en .
+
+ns1:hasTitle rdfs:label "has title"@en ;
+    rdfs:comment "Provides a title string for a resource."@en .
+
+ns1:hasType rdfs:label "has type"@en ;
+    rdfs:comment "Represents the relation of a persona to its persona type."@en .
+
+ns1:narrowerThan rdfs:label "narrower than"@en ;
+    rdfs:comment "Represents the relation of a topic to a narrower (more specific) topic."@en .
+
+ns1:provides rdfs:label "provides"@en ;
+    rdfs:comment "Represents the relation of an event to media resources it provides."@en .
+
+ns1:references rdfs:label "references"@en ;
+    rdfs:comment "Represents the relation of a module (or other entity) to media resources that it references."@en .
+
+ns1:refersTo rdfs:label "refers to"@en ;
+    rdfs:comment "Represents the relation of a learning step to the module it refers to."@en .
+
+ns1:scopedBy rdfs:label "scoped by"@en ;
+    rdfs:comment "Represents the relation of a learning path to the curriculum that scopes it."@en .
+
+<https://edugate.cs.wright.edu/lod/ontology/Ontology/VocabularyExpert> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/ontology/SecurityAnalyst/DeveloperTrainer> a ns1:PersonaType .
+
+ns1:Article rdfs:label "Article"@en ;
+    rdfs:comment "Represents an Article is a written media resource, typed as a sub-class."@en ;
+    rdfs:subClassOf ns1:Media .
+
+ns1:Audience rdfs:label "Audience"@en ;
+    rdfs:comment "Represents audience as a controlled vocabulary that is used to indicate intended audience for a media resource."@en .
+
+ns1:Curriculum rdfs:label "Curriculum"@en ;
+    rdfs:comment "Represents a Curriculum as a curated course of study that groups modules into a coherent educational offering."@en ;
+    ns1:hasModule ns1:Module .
+
+ns1:FirstLearningStep rdfs:label "First Learning Step"@en ;
+    rdfs:comment "Represents a First Learning Step that marks the starting step of a learning path."@en ;
+    rdfs:subClassOf ns1:LearningStep ;
+    ns1:hasPreviousLearningStep ns1:LearningStep ;
+    ns1:refersTo ns1:Module .
+
+ns1:Foundations rdfs:label "Foundations"@en ;
+    rdfs:comment "Represents Foundations as a category subclass for modules covering fundamental concepts and principles."@en ;
+    rdfs:subClassOf ns1:Category .
+
+ns1:Language rdfs:label "Language"@en ;
+    rdfs:comment "Represents a Language indicating the language of a media resource."@en .
+
+ns1:LastLearningStep rdfs:label "Last Learning Step"@en ;
+    rdfs:comment "Represents a Last Learning Step that marks the ending step of a learning path."@en ;
+    rdfs:subClassOf ns1:LearningStep ;
+    ns1:hasNextLearningStep ns1:LearningStep ;
+    ns1:refersTo ns1:Module .
+
+ns1:LearningPath rdfs:label "Learning Path"@en ;
+    rdfs:comment "Represents a Learning Path as an ordered sequence of learning steps tailored to a persona and scoped by a curriculum."@en ;
+    ns1:hasLearningStep ns1:LearningStep ;
+    ns1:scopedBy ns1:Curriculum .
+
+ns1:Level rdfs:label "Level"@en ;
+    rdfs:comment "Represents Level as a controlled vocabulary indicating the difficulty of a module."@en .
+
+ns1:Podcast rdfs:label "Podcast"@en ;
+    rdfs:comment "Represents a Podcast as an audio media resource, typed as a sub-class."@en ;
+    rdfs:subClassOf ns1:Media .
+
+ns1:Presentation rdfs:label "Presentation"@en ;
+    rdfs:comment "Represents a Presentationas an event type focused on delivering content to an audience, typed as a sub-class."@en ;
+    rdfs:subClassOf ns1:Event .
+
+ns1:Profession rdfs:label "Profession"@en ;
+    rdfs:comment "Represents Profession indicating the professional role associated with a persona."@en .
+
+ns1:Standards rdfs:label "Standards"@en ;
+    rdfs:comment "Represents Standards as a category subclass for modules covering formal specifications and recommendations."@en ;
+    rdfs:subClassOf ns1:Category .
+
+ns1:Transcript rdfs:label "Transcript"@en ;
+    rdfs:comment "Represents Transcript as a text rendering of spoken media content, typed as a sub-class."@en ;
+    rdfs:subClassOf ns1:Media .
+
+ns1:Tutorial rdfs:label "Tutorial"@en ;
+    rdfs:comment "Represents a Tutorial as an event type (through sub-class) focused on guided instruction."@en ;
+    rdfs:subClassOf ns1:Event .
+
+ns1:Video rdfs:label "Video"@en ;
+    rdfs:comment "Represents Video as an audiovisual media resource., typed as a sub-class."@en ;
+    rdfs:subClassOf ns1:Media .
+
+ns1:Workshop rdfs:label "Workshop"@en ;
+    rdfs:comment "Represents a Workshop as an event type (through sub-class) focused on hands-on learning."@en ;
+    rdfs:subClassOf ns1:Event .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Cameron> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Carla> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Chris> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Collaborator> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Connie> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Consultant> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Contributor> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Courtney> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/CurriculumDeveloper> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Darwin> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Debbie> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Developer> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/EducationalFacilitator> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Edward> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Elias> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Ella> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Enthusiast> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Ethan> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Executive> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/ExecutiveEngagementSpecialist> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/KGResearcher> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Kai> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Oratius> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/ResourceDeveloper> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Ronnie> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Silas> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Stella> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/SupplyChainManagementSpecialist> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/UserEngagementFacilitator> a ns1:PersonaType .
+
+<https://edugate.cs.wright.edu/lod/resource/currKG/Usman> a ns1:Persona ;
+    rdfs:comment "Represents an example Persona instance used in the ontology."@en .
+
+ns1:Author rdfs:label "Author"@en ;
+    rdfs:comment "Represents an author that is a person who creates or is credited for media resources."@en .
+
+ns1:Category rdfs:label "Category"@en ;
+    owl2vec:superClassOf ns1:Foundations,
+        ns1:Standards ;
+    rdfs:comment "Represents a category is a high-level grouping used to organize modules (e.g., foundations, survey, methodology, standards)."@en .
+
+ns1:Event rdfs:label "Event"@en ;
+    owl2vec:superClassOf ns1:Presentation,
+        ns1:Tutorial,
+        ns1:Workshop ;
+    rdfs:comment "Represents an event as a structured learning activity (e.g., workshop, tutorial, presentation) that can provide media and have sub-events."@en ;
+    ns1:hasSubEvent ns1:Event ;
+    ns1:provides ns1:Media .
+
+ns1:Module rdfs:label "Module"@en ;
+    rdfs:comment "Represents Module as a unit of learning content that covers one or more topics and references supporting media."@en ;
+    ns1:belongTo ns1:Category ;
+    ns1:coversTopic ns1:Topic ;
+    ns1:hasLevel ns1:Level ;
+    ns1:references ns1:Media .
+
+ns1:Topic rdfs:label "Topic"@en ;
+    rdfs:comment "Represents Topic as a subject or concept covered by modules and media, and can be arranged hierarchically."@en ;
+    ns1:broaderThan ns1:Topic ;
+    ns1:narrowerThan ns1:Topic .
+
+ns1:Media rdfs:label "Media"@en ;
+    owl2vec:superClassOf ns1:Article,
+        ns1:Podcast,
+        ns1:Transcript,
+        ns1:Video ;
+    rdfs:comment "Represents a Media that is a learning resource (e.g., article, video, podcast, transcript) and can be referenced by modules or provided by events."@en ;
+    ns1:coversTopic ns1:Topic ;
+    ns1:hasAuthor ns1:Author ;
+    ns1:hasLanguage ns1:Language ;
+    ns1:hasRecomended ns1:Audience .
+
+ns1:LearningStep rdfs:label "Learning Step"@en ;
+    owl2vec:superClassOf ns1:FirstLearningStep,
+        ns1:LastLearningStep ;
+    rdfs:comment "Represents a Learning Step as an ordered step within a Learning Path that refers to exactly one module."@en ;
+    ns1:hasNextLearningStep ns1:LearningStep ;
+    ns1:hasPreviousLearningStep ns1:LearningStep ;
+    ns1:refersTo ns1:Module .
+
+ns1:PersonaType rdfs:label "Persona Type"@en ;
+    owl2vec:typeOf <https://edugate.cs.wright.edu/lod/ontology/Ontology/VocabularyExpert>,
+        <https://edugate.cs.wright.edu/lod/ontology/SecurityAnalyst/DeveloperTrainer>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Collaborator>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Consultant>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Contributor>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/CurriculumDeveloper>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Developer>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/EducationalFacilitator>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Enthusiast>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Executive>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/ExecutiveEngagementSpecialist>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/KGResearcher>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/ResourceDeveloper>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/SupplyChainManagementSpecialist>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/UserEngagementFacilitator> ;
+    rdfs:comment "Represents Persona Type as a controlled vocabulary used to classify personas (e.g., developer, executive)."@en .
+
+ns1:Persona rdfs:label "Persona"@en ;
+    owl2vec:typeOf <https://edugate.cs.wright.edu/lod/resource/currKG/Cameron>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Carla>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Chris>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Connie>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Courtney>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Darwin>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Debbie>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Edward>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Elias>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Ella>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Ethan>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Kai>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Oratius>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Ronnie>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Silas>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Stella>,
+        <https://edugate.cs.wright.edu/lod/resource/currKG/Usman> ;
+    rdfs:comment "Represents Persona as an audience profile (role/background) used to tailor a learning path.e"@en ;
+    ns1:determines ns1:LearningPath ;
+    ns1:hasProfession ns1:Profession ;
+    ns1:hasType ns1:PersonaType .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+
+[] rdfs:comment "This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view."@en .
+

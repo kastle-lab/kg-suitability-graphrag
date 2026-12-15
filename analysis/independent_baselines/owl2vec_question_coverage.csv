@@ -1,0 +1,3 @@
+task,n,mean_cq_token_coverage,total_content_tokens,in_vocab_tokens,micro_token_coverage,zero_coverage_questions
+multi,122,0.5786466603783129,1453,848,0.5836200963523744,0
+single,105,0.5192188499331356,541,281,0.5194085027726433,4

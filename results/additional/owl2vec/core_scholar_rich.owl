@@ -1,0 +1,1551 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:terms="http://purl.org/dc/terms/"
+>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/dateOfPublication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:comment>Specifies the publication date of a publication.</rdfs:comment>
+    <rdfs:label>dateOfPublication</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b44">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/issueNumber"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/City">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/College"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Location"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdfs:comment>A city associated with a state.</rdfs:comment>
+    <rdfs:label>City</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/stateAsString">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/ProcessState"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment>Provides the textual value of a process state.</rdfs:comment>
+    <rdfs:label>stateAsString</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Issue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b42"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b43"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b44"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Volume"/>
+    <rdfs:comment>An issue of a periodical literature resource.</rdfs:comment>
+    <rdfs:label>Issue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Publication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b56"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b57"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b58"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b59"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b60"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b61"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b62"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b63"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b64"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b65"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b66"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b67"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b68"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b69"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b70"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b71"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b72"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b73"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b74"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/PublicationType"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Volume"/>
+    <rdfs:comment>A scholarly publication with metadata, identifiers, and state.</rdfs:comment>
+    <rdfs:label>Publication</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b81">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasPart"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/College"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b66">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/submittedBy"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/core_scholar_rich/Author"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b158">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/doiAsString"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Location">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/SpatialExtent"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b45"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b46"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/ProcessState"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/State"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdfs:comment>A location associated with a university.</rdfs:comment>
+    <rdfs:label>Location</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b100">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasTitle"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/PhoneNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/ContactInformation"/>
+    <rdfs:comment>A phone number as contact information.</rdfs:comment>
+    <rdfs:label>PhoneNumber</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasNumericIdentifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Article"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:comment>Provides a numeric identifier for an article.</rdfs:comment>
+    <rdfs:label>hasNumericIdentifier</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b7">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/Department"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b152">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isAbstractOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/ProcessState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b51"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b52"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b53"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b54"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b55"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:comment>A process state associated with a publication lifecycle.</rdfs:comment>
+    <rdfs:label>ProcessState</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/submits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/submittedBy"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Author"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:comment>Relates an author to a publication submitted by that author.</rdfs:comment>
+    <rdfs:label>submits</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b84">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isVolumeOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/PeriodicalLiterature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b146">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b149"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/State"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b27">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/submits"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b48">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/nameAsString"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b28">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasPart"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/partOf"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/core_scholar_rich/University"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasPublicationType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/isPublicationTypeOf"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/PublicationType"/>
+    <rdfs:comment>Relates a publication to its publication type.</rdfs:comment>
+    <rdfs:label>hasPublicationType</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasVolume">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/isVolumeOf"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/PeriodicalLiterature"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Volume"/>
+    <rdfs:comment>Relates periodical literature to one of its volumes.</rdfs:comment>
+    <rdfs:label>hasVolume</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b31">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/contributedTo"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasPart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/partOf"/>
+    <rdfs:domain rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b1"/>
+    <rdfs:range rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b5"/>
+    <rdfs:comment>Relates an entity to another entity that forms one of its parts.</rdfs:comment>
+    <rdfs:label>hasPart</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isPublicationTypeOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/PublicationType"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:comment>Relates a publication type to a publication categorized by it.</rdfs:comment>
+    <rdfs:label>isPublicationTypeOf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b124">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b122"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b125"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b142">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasPart"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b161">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b164"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Issue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/inCity"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/City"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/State"/>
+    <rdfs:comment>Relates a city to a state associated with it.</rdfs:comment>
+    <rdfs:label>hasState</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment>Provides the title of a publication.</rdfs:comment>
+    <rdfs:label>hasTitle</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasAbstract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/isAbstractOf"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Abstract"/>
+    <rdfs:comment>Relates a publication to its abstract.</rdfs:comment>
+    <rdfs:label>hasAbstract</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/atState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/isStateOf"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Location"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/State"/>
+    <rdfs:comment>Relates a location to the state in which it is situated.</rdfs:comment>
+    <rdfs:label>atState</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/submittedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Author"/>
+    <rdfs:comment>Relates a publication to the author who submitted it.</rdfs:comment>
+    <rdfs:label>submittedBy</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b97">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/partOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Article"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b116">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b119"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b115">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b112"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b76">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/typeAsString"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/dateOfSubmission">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:comment>Specifies the submission date of a publication.</rdfs:comment>
+    <rdfs:label>dateOfSubmission</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b106">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b98"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b107"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isPublicationStateOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/publicationState"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/ProcessState"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:comment>Relates a process state to a publication in that state.</rdfs:comment>
+    <rdfs:label>isPublicationStateOf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasContributor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Contributor"/>
+    <rdfs:comment>Relates a publication to a contributor role associated with it.</rdfs:comment>
+    <rdfs:label>hasContributor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Role">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b78"/>
+    <rdfs:comment>A role performed by an agent in the scholarly domain.</rdfs:comment>
+    <rdfs:label>Role</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/dateOfPost">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:comment>Specifies the posting date of a publication.</rdfs:comment>
+    <rdfs:label>dateOfPost</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/performsRole"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Role"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b157">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isIdentifierFor"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b42">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isIssueOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/PeriodicalLiterature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasNumericIdentifier"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b103">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b95"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b104"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/associatedWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/hasAssociatedAgent"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Department"/>
+    <rdfs:comment>Relates an agent to a department with which the agent is associated.</rdfs:comment>
+    <rdfs:label>associatedWith</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b86">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/volumeNumber"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasIdentifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/isIdentifierFor"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/DOI"/>
+    <rdfs:comment>Relates a publication to its DOI identifier.</rdfs:comment>
+    <rdfs:label>hasIdentifier</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Agent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b21"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b22"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b23"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/College"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/DOI"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Department"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Location"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/ProcessState"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/PublicationType"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdfs:comment>An actor participating in scholarly activity.</rdfs:comment>
+    <rdfs:label>Agent</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b80">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isStateOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Contributor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Role"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b31"/>
+    <rdfs:comment>A role representing contribution to a publication.</rdfs:comment>
+    <rdfs:label>Contributor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b54">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/atTime"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/SpatialExtent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A spatial extent used to contextualize locations.</rdfs:comment>
+    <rdfs:label>SpatialExtent</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b99">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/submittedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Author"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b171">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b168"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b172"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b62">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/submittedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Author"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b69">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/dateOfSubmission"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b138">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/locatedAt"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b121">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b124"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Contributor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasContactInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/isContactInformationFor"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/ContactInformation"/>
+    <rdfs:comment>Relates an agent to contact information for that agent.</rdfs:comment>
+    <rdfs:label>hasContactInformation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b61">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/publicationState"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/ProcessState"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b125">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b123"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b147">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/inCity"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/City"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b34">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/doiAsString"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/DOI">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b32"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b33"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b34"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Location"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:comment>A DOI identifier associated with a publication.</rdfs:comment>
+    <rdfs:label>DOI</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b65">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/publicationState"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/core_scholar_rich/ProcessState"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/College">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b28"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b29"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b30"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/ContactInformation"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Department"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Location"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/State"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdfs:comment>A college within a university.</rdfs:comment>
+    <rdfs:label>College</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b177">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b175"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/State">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b79"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b80"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdfs:comment>A state associated with a location.</rdfs:comment>
+    <rdfs:label>State</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b164">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b162"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b165"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/advises">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Advisor"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Author"/>
+    <rdfs:comment>Relates an advisor to an author advised by that advisor.</rdfs:comment>
+    <rdfs:label>advises</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/advises"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Author"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b70">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasTitle"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/performsRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Role"/>
+    <rdfs:comment>Relates an agent to a role that the agent performs.</rdfs:comment>
+    <rdfs:label>performsRole</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b95">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasIdentifier"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/DOI"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b131">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b134"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/PeriodicalLiterature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b71">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/dateOfPost"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b52">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/atTime"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b169">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/stateAsString"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Discipline">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/FieldOfStudy"/>
+    <rdfs:comment>A discipline within a broader field of study.</rdfs:comment>
+    <rdfs:label>Discipline</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasDescription"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/publicationState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/ProcessState"/>
+    <rdfs:comment>Relates a publication to its current process state.</rdfs:comment>
+    <rdfs:label>publicationState</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/PublicationType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b75"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b76"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b77"/>
+    <rdfs:comment>A category describing the type of a publication.</rdfs:comment>
+    <rdfs:label>PublicationType</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b64">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasPublicationType"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/core_scholar_rich/PublicationType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b105">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b97"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b106"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isIdentifierFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/DOI"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:comment>Relates a DOI identifier to the publication it identifies.</rdfs:comment>
+    <rdfs:label>isIdentifierFor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b170">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b167"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b171"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasDescription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Abstract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment>Provides the description text of an abstract.</rdfs:comment>
+    <rdfs:label>hasDescription</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b12">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b94">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasAbstract"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Abstract"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b45">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/atState"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/State"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Author">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Role"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b26"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b27"/>
+    <rdfs:comment>A role representing authorship.</rdfs:comment>
+    <rdfs:label>Author</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b112">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/performsRole"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Role"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Article">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b24"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b25"/>
+    <rdfs:comment>An article-level publication component.</rdfs:comment>
+    <rdfs:label>Article</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b141">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b144"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/College"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b122">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/contributedTo"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b14">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/Article"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b15"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b3">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/College"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <terms:contributor>Anmol Saini</terms:contributor>
+    <terms:contributor>Antrea Christou</terms:contributor>
+    <terms:contributor>Brandon Dave</terms:contributor>
+    <terms:contributor>Chris Davis Jaldi</terms:contributor>
+    <terms:contributor>Cogan Shimizu</terms:contributor>
+    <terms:contributor>Elham Ghiasi</terms:contributor>
+    <terms:description>A rich ontology for the Core Scholar domain capturing publications, scholarly roles, identifiers, publication structure, contact information, and academic organizational context.</terms:description>
+    <terms:title>Core Scholar Rich Ontology</terms:title>
+    <rdfs:label>Core Scholar Rich Ontology</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasVolume"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Volume"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b14"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/University">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b81"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b82"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b83"/>
+    <rdfs:comment>A university associated with a location and containing colleges.</rdfs:comment>
+    <rdfs:label>University</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b110">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/associatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b145">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b143"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b32">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isIdentifierFor"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Abstract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b17"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b18"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b19"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:comment>An abstract associated with a publication.</rdfs:comment>
+    <rdfs:label>Abstract</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b134">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b132"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b135"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/locatedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Location"/>
+    <rdfs:comment>Relates a university to a location.</rdfs:comment>
+    <rdfs:label>locatedAt</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/inCity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/State"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/City"/>
+    <rdfs:comment>Relates a state to a city associated with it.</rdfs:comment>
+    <rdfs:label>inCity</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b4">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/FirstName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Name"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b40"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b41"/>
+    <rdfs:comment>A first or given name component of a name.</rdfs:comment>
+    <rdfs:label>FirstName</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b91">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b89"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b180">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/volumeNumber"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    <rdfs:domain rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b9"/>
+    <rdfs:range rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b13"/>
+    <rdfs:comment>Relates an entity to a larger entity of which it is a part.</rdfs:comment>
+    <rdfs:label>partOf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b60">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/partOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Article"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isPerformedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/performsRole"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Role"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+    <rdfs:comment>Relates a role to the agent that performs it.</rdfs:comment>
+    <rdfs:label>isPerformedBy</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/issueNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Issue"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:comment>Provides the issue number of an issue.</rdfs:comment>
+    <rdfs:label>issueNumber</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/nameAsString"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#int">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b26">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/advisedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Advisor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b93">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/associatedFieldOfStudy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/FieldOfStudy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Advisor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Role"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b20"/>
+    <rdfs:comment>A scholarly advisory role.</rdfs:comment>
+    <rdfs:label>Advisor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isFieldOfStudyOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/FieldOfStudy"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:comment>Relates a field of study to a publication associated with it.</rdfs:comment>
+    <rdfs:label>isFieldOfStudyOf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b167">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isPublicationStateOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b174">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isPublicationTypeOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasIssue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/isIssueOf"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/PeriodicalLiterature"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Issue"/>
+    <rdfs:comment>Relates periodical literature to one of its issues.</rdfs:comment>
+    <rdfs:label>hasIssue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b37">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/partOf"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/core_scholar_rich/College"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b38">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/nameAsString"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b41">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/nameAsString"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b90">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b88"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b91"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b166">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b170"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/ProcessState"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b83">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/locatedAt"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/core_scholar_rich/Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b33">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/doiAsString"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/EmailAddress">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/ContactInformation"/>
+    <rdfs:comment>An email address as contact information.</rdfs:comment>
+    <rdfs:label>EmailAddress</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Volume">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b84"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b85"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b86"/>
+    <rdfs:comment>A volume of a periodical literature resource.</rdfs:comment>
+    <rdfs:label>Volume</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b132">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasIssue"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Issue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b143">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/partOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/University"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b15">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/College"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/partOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/University"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/ContactInformation"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b47"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b48"/>
+    <rdfs:comment>A name represented as contact information.</rdfs:comment>
+    <rdfs:label>Name</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b17">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isAbstractOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b79">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/inCity"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/City"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b82">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/locatedAt"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b148">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isStateOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b144">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b142"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b145"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b18">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasDescription"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b72">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/dateOfPublication"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/hasAssociatedAgent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Department"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+    <rdfs:comment>Relates a department to an agent associated with it.</rdfs:comment>
+    <rdfs:label>hasAssociatedAgent</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b56">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/associatedFieldOfStudy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/FieldOfStudy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/ContactInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Department"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdfs:comment>Contact information associated with an agent.</rdfs:comment>
+    <rdfs:label>ContactInformation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b126">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b129"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b49">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasIssue"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Issue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b89">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/submits"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/PeriodicalLiterature">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Article"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b49"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b50"/>
+    <rdfs:comment>A periodical literature resource composed of issues and volumes.</rdfs:comment>
+    <rdfs:label>PeriodicalLiterature</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b108">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b100"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b21">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/associatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/AcademicConcentration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/FieldOfStudy"/>
+    <rdfs:comment>A specialized academic concentration within a field of study.</rdfs:comment>
+    <rdfs:label>AcademicConcentration</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b87">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b90"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Author"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b102">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b94"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b103"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/atTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/ProcessState"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:comment>Specifies the date associated with a process state.</rdfs:comment>
+    <rdfs:label>atTime</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b10">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/College"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b11"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b63">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasIdentifier"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/core_scholar_rich/DOI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isStateOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/State"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Location"/>
+    <rdfs:comment>Relates a state to a location situated in it.</rdfs:comment>
+    <rdfs:label>isStateOf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b85">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/volumeNumber"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b123">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isPerformedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b35">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasAssociatedAgent"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b74">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasTitle"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isVolumeOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Volume"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/PeriodicalLiterature"/>
+    <rdfs:comment>Relates a volume to the periodical literature it belongs to.</rdfs:comment>
+    <rdfs:label>isVolumeOf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b175">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/typeAsString"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b181">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b179"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b182"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isContactInformationFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/ContactInformation"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+    <rdfs:comment>Relates contact information to the agent it describes.</rdfs:comment>
+    <rdfs:label>isContactInformationFor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b39">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/nameAsString"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b109">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b113"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b75">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isPublicationTypeOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b128">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/partOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/College"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b68">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/dateOfPublication"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b6">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/College"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b51">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isPublicationStateOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b55">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/stateAsString"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b43">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/issueNumber"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b133">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasVolume"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Volume"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b104">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b96"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b105"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b67">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/dateOfPost"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b163">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/issueNumber"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/doiAsString">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/DOI"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment>Provides the literal DOI string.</rdfs:comment>
+    <rdfs:label>doiAsString</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b77">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/typeAsString"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b159">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b157"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b160"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b22">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasContactInformation"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/ContactInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b178">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b181"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Volume"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b114">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b111"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b115"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b151">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b154"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Abstract"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b153">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasDescription"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b129">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b127"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b130"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b150">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b148"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/advisedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/advises"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Author"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Advisor"/>
+    <rdfs:comment>Relates an author to the advisor associated with that author.</rdfs:comment>
+    <rdfs:label>advisedBy</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/volumeNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Volume"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:comment>Provides the volume number of a volume.</rdfs:comment>
+    <rdfs:label>volumeNumber</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b120">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b118"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b35"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b36"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b37"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <owl:disjointWith rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdfs:comment>An academic department within a college.</rdfs:comment>
+    <rdfs:label>Department</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b139">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b137"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b140"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b73">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/dateOfSubmission"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isLocationOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/locatedAt"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Location"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdfs:comment>Relates a location to a university located there.</rdfs:comment>
+    <rdfs:label>isLocationOf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b57">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasAbstract"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Abstract"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isAbstractOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Abstract"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:comment>Relates an abstract to the publication it describes.</rdfs:comment>
+    <rdfs:label>isAbstractOf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b53">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/stateAsString"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b162">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isIssueOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/PeriodicalLiterature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b156">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b159"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/DOI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/nameAsString">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Name"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment>Provides the lexical string of a name.</rdfs:comment>
+    <rdfs:label>nameAsString</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b130">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b128"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b47">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/nameAsString"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b118">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isLocationOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/University"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b113">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b110"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b114"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/FieldOfStudy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A field of scholarly study.</rdfs:comment>
+    <rdfs:label>FieldOfStudy</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/associatedFieldOfStudy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/isFieldOfStudyOf"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/FieldOfStudy"/>
+    <rdfs:comment>Relates a publication to a field of study associated with it.</rdfs:comment>
+    <rdfs:label>associatedFieldOfStudy</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b149">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b147"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b150"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b46">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isLocationOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/University"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b78">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isPerformedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/contributedTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/core_scholar_rich/hasContributor"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Contributor"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdfs:comment>Relates a contributor role to a publication it contributed to.</rdfs:comment>
+    <rdfs:label>contributedTo</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b59">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasPublicationType"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/PublicationType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b36">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/partOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/College"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/isIssueOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/Issue"/>
+    <rdfs:range rdf:resource="http://example.org/core_scholar_rich/PeriodicalLiterature"/>
+    <rdfs:comment>Relates an issue to the periodical literature it belongs to.</rdfs:comment>
+    <rdfs:label>isIssueOf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b176">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b174"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b177"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b101">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b93"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b102"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b179">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/isVolumeOf"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/PeriodicalLiterature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b16">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/University"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b88">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/advisedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Advisor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b155">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b153"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b160">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b158"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b92">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b101"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b127">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasAssociatedAgent"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/typeAsString">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/core_scholar_rich/PublicationType"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment>Provides the textual value of a publication type.</rdfs:comment>
+    <rdfs:label>typeAsString</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b172">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b169"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b2">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/Article"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b107">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b99"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b108"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b111">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasContactInformation"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/ContactInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b154">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b152"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b155"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b25">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasNumericIdentifier"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b8">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/Publication"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b173">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b176"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/PublicationType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/core_scholar_rich/FamilyName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/Name"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b38"/>
+    <rdfs:subClassOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b39"/>
+    <rdfs:comment>A family name component of a name.</rdfs:comment>
+    <rdfs:label>FamilyName</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b98">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/publicationState"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/ProcessState"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b135">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b133"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b117">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/atState"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/State"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#date">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b137">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasPart"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/College"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b136">
+    <owl:intersectionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b139"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/core_scholar_rich/University"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b182">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b180"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b11">
+    <rdf:first rdf:resource="http://example.org/core_scholar_rich/Department"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b12"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#string">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/contributor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b58">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasIdentifier"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/DOI"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b168">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/atTime"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b119">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b117"/>
+    <rdf:rest rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b120"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b165">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b163"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b96">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/core_scholar_rich/hasPublicationType"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/core_scholar_rich/PublicationType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b140">
+    <rdf:first rdf:nodeID="nbb04f03c542d4e94a9e0067161a2db33b138"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+</rdf:RDF>

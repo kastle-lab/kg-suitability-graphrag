@@ -1,0 +1,1895 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:opla="http://ontologydesignpatterns.org/opla#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:terms="http://purl.org/dc/terms/"
+>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasLicenseInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/LicenseInformation"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasDescriptionText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b4"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Description"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Agent</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Place</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ResearchProject</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b49">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b50"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://enslaved.org/ontology/1.0.0"/>
+    <dc:title>The Enslaved Ontology</dc:title>
+    <terms:creator>Alicia M. Sheill</terms:creator>
+    <terms:creator>Catherine Foley</terms:creator>
+    <terms:creator>Cogan Shimizu</terms:creator>
+    <terms:creator>Dean Rehberger</terms:creator>
+    <terms:creator>Duncan Tarr</terms:creator>
+    <terms:creator>Ethan Watrall</terms:creator>
+    <terms:creator>Jeff Mixter</terms:creator>
+    <terms:creator>Pascal Hitzler</terms:creator>
+    <terms:creator>Quinn Hirt</terms:creator>
+    <terms:creator>Ryan Carty</terms:creator>
+    <terms:creator>Seila Gonzalez Estrecha</terms:creator>
+    <terms:creator>Walter Hawthorne</terms:creator>
+    <terms:license rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://creativecommons.org/licenses/by/4.0/</terms:license>
+    <terms:license>CC by 4.0</terms:license>
+    <terms:rights>CC by 4.0</terms:rights>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/reportsOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Event"/>
+    <owl:propertyChainAxiom rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b43"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b22">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b23"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b163">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasDescriptionText"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Description"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/SexTypes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/SexRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b33">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/SexTypes"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/occursBefore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/TemporalExtent</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b201">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/OriginRecord"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b202"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b212">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasStatusGeneratedEvent"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/PersonStatusRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b113">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasEventType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/EventTypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasExternalReference">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b8"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/ExternalReference"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Agent</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ResearchProject</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/Coordinates">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/SpatialExtent"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b93"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b94"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b61">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasTemporalExtent"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b111">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasExternalReference"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/ExternalReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b139">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/fullNameAsString"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/PersonRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b158"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/PersonRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b122">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b125"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b84">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasDescriptionText"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Description"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b177">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasAlternateName"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/TimeSpan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b193"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b194"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/TemporalExtent</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b99">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasLicenseInformation"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/LicenseInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b60">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasSpatialExtent"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/SpatialExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b63">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/refersToEvent"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/isRelationshipFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/InterAgentRelationshipRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/ParticipantRoleRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b153"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b154"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b156"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasOriginalSourceType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/DocumentTypes"/>
+    <owl:propertyChainAxiom rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b11"/>
+    <owl:propertyChainAxiom rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b15"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b202">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/PersonStatusRecord"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b203"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b25">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/AgeRecord"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b26"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b52"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Place</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ResearchProject</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/PSCategories">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/PersonStatusRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b207">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasAgentRecord"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b166">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isSpatiallyLocatedIn"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b220">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/occursAfter"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b109">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasEventType"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/EventTypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasParticipantRoleRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasAgentRecord"/>
+    <owl:inverseOf rdf:resource="https://enslaved.org/ontology/roleProvidedBy"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/ParticipantRoleRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/AgentRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b86"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b87"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b89"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b90"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b91"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b92"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/AgentRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b181">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/asText"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b124">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/withID"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/Event">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b108"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b109"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b110"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b111"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b112"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b113"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b114"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b115"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b116"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/PlaceCV">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b172"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b173"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b174"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b175"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b176"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b177"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b178"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b154">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b155"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b179">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/performedBy"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b100">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasOriginalSourceType"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/DocumentTypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/ProvenanceActivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b179"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b180"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b195">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:complementOf rdf:resource="https://enslaved.org/ontology/Person"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b196"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b216">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/subeventOf"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b186">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/SexTypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/fullNameAsString">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/NameRecord"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/NameRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b126">
+    <rdf:first rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b124"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b148">
+    <rdf:first rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b146"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/TemporalExtent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b187"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b188"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b189"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b190"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b191"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b192"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/TemporalExtent</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b23">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/LicenseInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasSpatialExtent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/SpatialExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b34">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b35"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasOriginRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasPersonRecord"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Person"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/OriginRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Thing">
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b55"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b56"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b57"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b58"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b59"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b60"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b61"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b62"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b63"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b64"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b65"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b67"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b69"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b70"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b71"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b72"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b73"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b74"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b75"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasMatchType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Match"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/MatchType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasNameVariant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/NameRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/NameVariant"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/NameRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/PersonStatusRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b160"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b161"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/PersonStatusRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/asText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b46"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Description</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/RaceRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/AgentRole</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b131">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isRelationshipTo"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b170">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasAlternateName"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/generatedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/ProvenanceActivity"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasECVO">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/OriginRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/ECVO"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/OriginRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b115">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/eventSelfProperty"/>
+    <owl:hasSelf rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasSelf>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b176">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasPlaceTypeCV"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/PlaceTypeCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasAlternateName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b49"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Place</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b5">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/InterAgentRelationshipRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b129"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b130"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b131"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b132"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b133"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b134"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/InterAgentRelationshipRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b130">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isRelationshipFrom"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b164">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isAdministrativePartOf"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b146">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/refersToPlaceOfOrigin"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/Place"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b143">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasDescriptiveOccupation"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/Place">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b162"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b163"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b164"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b165"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b166"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b167"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b168"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b169"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b170"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b171"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Place</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasInterAgentRelationshipType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipTypes"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/InterAgentRelationshipRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b11">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/isDirectlyBasedOn"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b12"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b83">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasAgentRecord"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b38">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b39"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b153">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasParticipantRoleType"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/ParticipantRoleTypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b110">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasDescriptionText"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Description"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b94">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasLongitude"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/elements/1.1/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b79">
+    <rdf:first rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b77"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b80"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b171">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasNameRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasAgentRecord"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/NameRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b219">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/endsAt"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b208">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasEventType"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/EventTypes"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b132">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isRelationshipFrom"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasAgeRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasPersonRecord"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Person"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/AgeRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b105">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/availableFrom"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b114">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasTemporalExtent"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasEventType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/EventTypes"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b39">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasPersonStatusRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasPersonRecord"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Person"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/PersonStatusRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/endsAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/TemporalExtent</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b190">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/occursAfter"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/isAdministrativePartOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b34"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b69">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/fullNameAsString"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b21"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b112">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/providesParticipantRole"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/ParticipantRoleRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b157"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/AgentRole</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasStatusGeneratedEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/refersToEvent"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/PersonStatusRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Event"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/PersonStatusRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b62">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/providesParticipantRole"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/ParticipantRoleRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/Match">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b135"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b136"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b89">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isDirectlyBasedOn"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b161">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/PSCategories"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b169">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasTemporalExtent"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/InterAgentRelationshipTypes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/InterAgentRelationshipRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b87">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b88"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/MatchType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b2">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b162">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasBroader"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b101">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isDirectlyBasedOn"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b104">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasOriginalSourceType"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/DocumentTypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b194">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/startsAt"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasPreferredNameVariant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasNameVariant"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/NameRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/NameVariant"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/NameRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b44">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/recordedAt"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b45"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/atPlace">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Place"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b167">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasPlaceTypeCV"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/PlaceTypeCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b137">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasNameVariant"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/NameVariant"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/asPlaceCV">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Place</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b123">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/refersTo"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/ExternalReferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/withID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/ExternalReference"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ExternalReference</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b151">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasECVO"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/ECVO"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b127">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/refersTo"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/ExternalReferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b193">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/endsAt"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b50">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b51"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/refersTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/ExternalReference"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/ExternalReferent"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ExternalReference</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b72">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasLatitude"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasTemporalExtent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b20"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/AgentRecord</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/Agent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b83"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b84"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b85"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/AgentRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b71">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasFirstNameAsString"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b215">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/performedBy"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/ProvenanceActivity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/refersToPlaceOfOrigin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/OriginRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Place"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/OriginRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b141">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasSurnameAsString"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b211">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasParticipantRoleType"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/ParticipantRoleTypes"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/ParticipantRoleRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasBroader">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b1"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasAgentRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Agent</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/isSpatiallyLocatedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b37"/>
+    <rdfs:range rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b40"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Place</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b213">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isRelationshipFrom"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasDescriptiveOccupation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/OccupationRecord"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b209">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasInterAgentRelationshipType"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipTypes"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b95">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/asText"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b178">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasName"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b160">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasStatusGeneratedEvent"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/AgeCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/AgeRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b81">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasValue"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/AgeCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b58">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasExternalReference"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/ExternalReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/isDirectlyBasedOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b116">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasName"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/isRelationshipTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/InterAgentRelationshipRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b182">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b183"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/ResearchProject"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b74">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasName"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/fallsWithin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/TimeSpan"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/TemporalExtent</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/ParticipantRoleTypes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b30"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b210">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasOriginalSourceType"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/DocumentTypes"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/recordedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Event"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/AgentRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b80">
+    <rdf:first rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b78"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b144">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b147"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b56">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasCoordinates"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Coordinates"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b175">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isSpatiallyLocatedIn"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/Researcher">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ResearchProject</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasLongitude">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Coordinates"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Place</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b21">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b22"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b108">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/atPlace"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/Place"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b155">
+    <owl:inverseOf rdf:resource="https://enslaved.org/ontology/providesParticipantRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b199">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/AgeRecord"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b200"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b217">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/used"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/ProvenanceActivity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b78">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasAgeValue"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b156">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasParticipantRoleType"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/ParticipantRoleTypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasDescriptiveEthnonym">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/OriginRecord"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b136">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasMatchType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/MatchType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b64">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/subeventOf"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b128">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/withID"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b218">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/contains"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasCoordinates">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Coordinates"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Place</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/ResearchProject">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/ProvenanceActivity"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ResearchProject</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b85">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasExternalReference"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/ExternalReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/RaceRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b181"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/RaceRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b14">
+    <owl:inverseOf rdf:resource="https://enslaved.org/ontology/hasOriginalSourceType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/ECVO">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/OriginRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b70">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasAlternateName"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b180">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/used"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b174">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isAdministrativePartOf"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b91">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/reportsOn"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b73">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasLongitude"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/roleProvidedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/ParticipantRoleRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ParticipantRoleRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/SexRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b186"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/SexRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b86">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasTemporalExtent"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/EntityWithProvenance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b96"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b97"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b98"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b99"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b100"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b101"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b102"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b103"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b104"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b105"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b106"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b107"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b93">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasLatitude"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b107">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasReferenceURI"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasSexRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasPersonRecord"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Person"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/SexRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasReferenceURI">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/eventSelfProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Event"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/matches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Match"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/contains">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/TemporalExtent</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b119">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/withID"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b142">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Occupations"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b10">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b140">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasFirstNameAsString"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/NameRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b137"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b138"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b139"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b140"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b141"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/NameRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/attributedTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b48">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/RaceRecord"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b197">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasAgentRecord"/>
+    <owl:allValuesFrom rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b198"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b133">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isRelationshipTo"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasParticipantRoleType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/ParticipantRoleRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/ParticipantRoleTypes"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ParticipantRoleRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/ExternalReference">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b117"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b122"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b127"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b128"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ExternalReference</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/OriginRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b144"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b149"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b150"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b151"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b152"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/OriginRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasAgeValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/AgeRecord"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/AgeRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b173">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasDescriptionText"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Description"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b200">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/OccupationRecord"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b201"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b117">
+    <owl:intersectionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b120"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b103">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/reportsOn"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b198">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b199"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b47">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Description"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b48"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b24"/>
+    <rdfs:range rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b29"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/AgeRecord</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/OccupationRecord</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/PersonStatusRecord</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/SexRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b18">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b19"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b19">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b106">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/availableFrom"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b26">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/OccupationRecord"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b27"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasPersonRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasAgentRecord"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Person"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/PersonRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b97">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/attributedTo"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/Occupations">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/OccupationRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b196">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:complementOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b197"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b43">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/agentRecordSelfProperty"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b44"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasPlaceTypeCV">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b17"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/PlaceTypeCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ontologydesignpatterns.org/opla#isNativeTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/ResearchProjectContributorRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/Researcher"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b182"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ResearchProject</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b221">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/occursBefore"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b36">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/subeventOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Event"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b189">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/endsAt"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b90">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/recordedAt"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b96">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasLicenseInformation"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/LicenseInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b188">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/contains"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/used">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/ProvenanceActivity"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b6">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b214">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isRelationshipTo"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasOccupationRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasPersonRecord"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Person"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/OccupationRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b35">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b36"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b152">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasDescriptiveEthnonym"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b121">
+    <rdf:first rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b119"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b102">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/used"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b15">
+    <rdf:first rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b13"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b205">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/fallsWithin"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/TimeSpan"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b134">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasInterAgentRelationshipType"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipTypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b135">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/matches"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b37">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b38"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b82">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasAgeValue"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b92">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/agentRecordSelfProperty"/>
+    <owl:hasSelf rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasSelf>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasFirstNameAsString">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/NameRecord"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/NameRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b65">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b66"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b222">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/startsAt"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b172">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasBroader"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b46">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b47"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasLatitude">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Coordinates"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Place</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b118">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/refersTo"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/ExternalReferent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b165">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/isSpatiallyLocatedIn"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Place"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b30">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/AgeCategory"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b31"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b88">
+    <owl:inverseOf rdf:resource="https://enslaved.org/ontology/hasAgentRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b147">
+    <rdf:first rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b145"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b148"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b98">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/generatedBy"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/ProvenanceActivity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/Description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b95"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Description</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b41"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b138">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasPreferredNameVariant"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/NameVariant"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b150">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/refersToPlaceOfOrigin"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Place"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b57">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasDescriptionText"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Description"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/rights">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/providesParticipantRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/ParticipantRoleRecord"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ResearchProject</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b41">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b42"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b52">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b53"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b157">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasPersonRecord"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/PersonRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b183">
+    <owl:inverseOf rdf:resource="https://enslaved.org/ontology/providesParticipantRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b120">
+    <rdf:first rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b118"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b121"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b55">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/atPlace"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/Place"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/SpatialExtent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b9">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b10"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b191">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/occursBefore"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/agentRecordSelfProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/refersToEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/PersonStatusRecord"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Event"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/PersonStatusRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b158">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b159"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b31">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Occupations"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b32"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/AgeRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b76"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b81"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b82"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/AgeRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b149">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasECVO"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/ECVO"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/occursAfter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/TemporalExtent</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/availableFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/EventTypes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/Event</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b76">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b79"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/OccupationRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/AgentRecord"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b142"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b143"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/OccupationRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b51">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b125">
+    <rdf:first rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b123"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b126"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b3">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b16">
+    <rdf:first rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b14"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b32">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/PSCategories"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b33"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b42">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/PlaceCV"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b187">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/fallsWithin"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/TimeSpan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasSurnameAsString">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/NameRecord"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/NameRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b27">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/PersonStatusRecord"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b28"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b184">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b185"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/ResearchProject"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b28">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/SexRecord"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b17">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b18"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/performedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/ProvenanceActivity"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasRaceRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasPersonRecord"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Person"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/RaceRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b203">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/RaceRecord"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b204"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b45">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/eventSelfProperty"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b7">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b25"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b67">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b68"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/ExternalReferent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ExternalReference</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b192">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/startsAt"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b54">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Place"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b145">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasECVO"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/ECVO"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/DocumentTypes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/EntityWithProvenance</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/startsAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/TemporalExtent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/TemporalExtent</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b129">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasInterAgentRelationshipType"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipTypes"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b59">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasNameVariant"/>
+    <owl:allValuesFrom rdf:resource="https://enslaved.org/ontology/NameVariant"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/hasInterAgentRelationshipRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://enslaved.org/ontology/hasAgentRecord"/>
+    <rdfs:domain rdf:resource="https://enslaved.org/ontology/Agent"/>
+    <rdfs:range rdf:resource="https://enslaved.org/ontology/InterAgentRelationshipRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b77">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasValue"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/AgeCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b168">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasSpatialExtent"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://enslaved.org/ontology/SpatialExtent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b12">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/hasOriginalSourceType"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b68">
+    <owl:inverseOf rdf:resource="https://enslaved.org/ontology/hasExternalReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/NameVariant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/NameRecord</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b204">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/SexRecord"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b13">
+    <owl:inverseOf rdf:resource="https://enslaved.org/ontology/isDirectlyBasedOn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#date">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b53">
+    <rdf:first rdf:resource="https://enslaved.org/ontology/Event"/>
+    <rdf:rest rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b54"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b206">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/generatedBy"/>
+    <owl:someValuesFrom rdf:resource="https://enslaved.org/ontology/ProvenanceActivity"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/EntityWithProvenance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b75">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://enslaved.org/ontology/hasSurnameAsString"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/ResearchProjectPIRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://enslaved.org/ontology/Researcher"/>
+    <rdfs:subClassOf rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b184"/>
+    <opla:isNativeTo rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://enslaved.org/ontology/ResearchProject</opla:isNativeTo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b185">
+    <owl:inverseOf rdf:resource="https://enslaved.org/ontology/providesParticipantRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b66">
+    <owl:inverseOf rdf:resource="https://enslaved.org/ontology/hasDescriptionText"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://enslaved.org/ontology/PlaceTypeCV">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n5a11ae51142a4e698fb40154a342e612b159">
+    <owl:inverseOf rdf:resource="https://enslaved.org/ontology/hasPersonRecord"/>
+  </rdf:Description>
+</rdf:RDF>

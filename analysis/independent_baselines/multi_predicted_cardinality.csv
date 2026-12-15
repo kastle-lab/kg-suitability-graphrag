@@ -1,0 +1,13 @@
+method,predicted_set_size,count
+OWL2Vec* cosine,0,12
+OWL2Vec* cosine,1,19
+OWL2Vec* cosine,2,21
+OWL2Vec* cosine,3,14
+OWL2Vec* cosine,4,45
+OWL2Vec* cosine,5,11
+TF-IDF cosine,0,0
+TF-IDF cosine,1,23
+TF-IDF cosine,2,47
+TF-IDF cosine,3,45
+TF-IDF cosine,4,7
+TF-IDF cosine,5,0

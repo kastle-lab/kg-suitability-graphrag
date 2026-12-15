@@ -1,0 +1,228 @@
+task,record_id,fold,question,expected,stratum
+multi,multi_001,5,"For each hazard-affected region, which cruises, vessels, sponsoring organizations, and physical samples are recorded?","gmo, kwg",2
+multi,multi_002,1,"For each region, how do cruise trajectories, sample locations, hazard geometries, and hazard temporal scopes overlap?","gmo, kwg",2
+multi,multi_003,1,"For each shared place, how do enslaved population records by gender, ethnicity, or age align with hazard events and damage observations over time?","enslaved, kwg",2
+multi,multi_004,2,"For each shared place, what enslaved population counts and hazard event counts are available by year or period?","enslaved, kwg",2
+multi,multi_005,4,What authors are associated with both learning media resources and scholarly publications?,"core_scholar_rich, currkg",2
+multi,multi_006,1,What authors are associated with learning media or publications about enslaved individuals or historical slavery?,"core_scholar_rich, currkg, enslaved",3
+multi,multi_007,2,What authors or departments are associated with publications about places connected to enslaved individuals and hazards?,"core_scholar_rich, enslaved, kwg",3
+multi,multi_008,4,What authors or departments are associated with publications about places connected to enslaved-person records?,"core_scholar_rich, enslaved",2
+multi,multi_009,3,What cruises or expeditions occurred in places that also have recorded hazard events?,"gmo, kwg",2
+multi,multi_010,4,"What curriculum modules cover climate, hazard, damage, health, demographic, or geographical-place topics?","currkg, kwg",2
+multi,multi_011,1,"What curriculum modules cover topics related to enslaved people, historical events, occupations, family relationships, or locations?","currkg, enslaved",2
+multi,multi_012,2,What curriculum modules reference media resources about oceanographic cruises or sampling?,"currkg, gmo",2
+multi,multi_013,5,"What curriculum topics correspond to fields of study about enslaved-person records, historical events, locations, or occupations?","core_scholar_rich, currkg, enslaved",3
+multi,multi_014,1,"What curriculum topics correspond to fields of study about hazards, climate, health, demographics, or geographical places?","core_scholar_rich, currkg, kwg",3
+multi,multi_015,3,What curriculum topics correspond to fields of study represented by oceanographic cruises or datasets?,"core_scholar_rich, currkg, gmo",3
+multi,multi_016,2,What curriculum topics correspond to fields of study represented in scholarly publications?,"core_scholar_rich, currkg",2
+multi,multi_017,4,"What fields of study correspond to cruises, samples, datasets, and hazard-affected places?","core_scholar_rich, gmo, kwg",3
+multi,multi_018,2,What fields of study cover historical places that also have enslaved-person records and hazard records?,"core_scholar_rich, enslaved, kwg",3
+multi,multi_019,1,What geographical places are recorded in both enslaved-person records and hazard records?,"enslaved, kwg",2
+multi,multi_020,2,What hazard types are recorded for places associated with enslaved individuals?,"enslaved, kwg",2
+multi,multi_021,4,"What hazard types are recorded for regions where cruises, expeditions, samples, or datasets are available?","gmo, kwg",2
+multi,multi_022,3,What hazard types are represented by topics covered in learning paths or media resources?,"currkg, kwg",2
+multi,multi_023,5,What learning media resources and scholarly publications cover hazard-related topics?,"core_scholar_rich, currkg, kwg",3
+multi,multi_024,5,What learning media resources and scholarly publications share the same or related topics?,"core_scholar_rich, currkg",2
+multi,multi_025,1,"What learning media resources cover topics related to cruises, vessels, expeditions, samples, or datasets?","currkg, gmo",2
+multi,multi_026,2,What learning media resources cover topics related to enslaved individuals or historical slavery?,"currkg, enslaved",2
+multi,multi_027,5,What learning media resources cover topics related to hazards?,"currkg, kwg",2
+multi,multi_028,2,What learning paths include topics about enslaved individuals or historical records?,"currkg, enslaved",2
+multi,multi_029,5,"What learning resources and scholarly publications cover topics related to cruises, vessels, samples, or datasets?","core_scholar_rich, currkg, gmo",3
+multi,multi_030,4,What learning resources and scholarly publications cover topics related to enslaved individuals?,"core_scholar_rich, currkg, enslaved",3
+multi,multi_031,5,"What learning topics correspond to cruise types, vessels, platforms, organizations, or physical samples?","currkg, gmo",2
+multi,multi_032,5,"What organizations involved in cruises are also associated with universities, departments, or publications?","core_scholar_rich, gmo",2
+multi,multi_033,2,What people are associated with both cruises or expeditions and scholarly publications?,"core_scholar_rich, gmo",2
+multi,multi_034,5,"What people are associated with learning media, scholarly publications, and cruises or expeditions?","core_scholar_rich, currkg, gmo",3
+multi,multi_035,3,"What people or organizations connected to cruises also appear in publications about hazards, climate, or geographical places?","core_scholar_rich, gmo, kwg",3
+multi,multi_036,4,"What publication fields of study are related to enslaved individuals, historical events, occupations, or family relationships?","core_scholar_rich, enslaved",2
+multi,multi_037,2,"What publications and DOI values correspond to research topics involving enslaved individuals by location, time period, or event type?","core_scholar_rich, enslaved",2
+multi,multi_038,2,What publications and learning modules are associated with hazard types represented in the KG?,"core_scholar_rich, currkg, kwg",3
+multi,multi_039,1,"What research topics or fields of study correspond to cruises, samples, datasets, or expeditions?","core_scholar_rich, gmo",2
+multi,multi_040,4,What scholarly publications are associated with places where enslaved individuals and hazard events are both recorded?,"core_scholar_rich, enslaved, kwg",3
+multi,multi_041,1,What scholarly publications are associated with topics about cruises in hazard-affected regions?,"core_scholar_rich, gmo, kwg",3
+multi,multi_042,5,What scholarly publications mention or are associated with topics about enslaved individuals?,"core_scholar_rich, enslaved",2
+multi,multi_043,5,What vessels or platforms are associated with cruises in hazard-affected places?,"gmo, kwg",2
+multi,multi_044,3,What years or time periods are available for places that appear in both enslaved-person records and hazard records?,"enslaved, kwg",2
+multi,multi_045,4,Which authors of media resources or publications are associated with hazard-related topics linked to geographical places?,"core_scholar_rich, currkg, kwg",3
+multi,multi_046,2,Which authors or contributors are associated with both educational media and scholarly publications about oceanographic cruise topics?,"core_scholar_rich, currkg, gmo",3
+multi,multi_047,1,"Which authors, advisors, departments, or universities are linked to publications about places and periods represented in enslaved-person records?","core_scholar_rich, enslaved",2
+multi,multi_048,3,"Which authors, departments, or universities are connected to publications and media resources about topics represented in enslaved-person records?","core_scholar_rich, currkg, enslaved",3
+multi,multi_049,1,"Which authors, departments, universities, cruise participants, vessels, organizations, samples, hazard events, places, and time periods are connected through marine research in hazard-affected regions?","core_scholar_rich, gmo, kwg",3
+multi,multi_050,5,"Which authors, departments, universities, publications, enslaved individuals, historical events, places, hazard events, and temporal scopes are connected through shared historical geography?","core_scholar_rich, enslaved, kwg",3
+multi,multi_051,2,"Which cruise events, funding awards, agent roles, organizations, datasets, samples, publications, authors, departments, universities, and publication dates are connected through shared scientific participation?","core_scholar_rich, gmo",2
+multi,multi_052,5,Which cruise participants or sponsoring organizations are linked to publications about fields of study associated with hazard-affected regions?,"core_scholar_rich, gmo, kwg",3
+multi,multi_053,2,Which cruises have temporal information that overlaps with hazard events in the same or nearby places?,"gmo, kwg",2
+multi,multi_054,3,"Which cruises involved people or organizations that also appear in scholarly publications by publication type, field of study, or date?","core_scholar_rich, gmo",2
+multi,multi_055,2,"Which cruises or expeditions collected samples in places with climate, flood, storm, fire, or earthquake attributes?","gmo, kwg",2
+multi,multi_056,1,"Which cruises or expeditions occurred in regions and time periods affected by hazards, and what vessels, organizations, or samples were associated with those cruises?","gmo, kwg",2
+multi,multi_057,4,"Which curriculum modules and scholarly publications cover hazard topics with temporal, damage, impact, or climate details?","core_scholar_rich, currkg, kwg",3
+multi,multi_058,5,"Which curriculum modules or media resources teach hazard-related topics that are also represented in scholarly publications, and what real hazard events or places support those topics?","core_scholar_rich, currkg, kwg",3
+multi,multi_059,1,"Which curriculum modules reference media resources about hazard types that also have damage observations, impact observations, climate attributes, or demographic attributes for affected places?","currkg, kwg",2
+multi,multi_060,1,"Which curriculum paths and publication networks connect learner personas, media authors, publication authors, departments, universities, cruise participants, agent roles, vessels, sponsoring organizations, datasets, samples, places, and time periods?","core_scholar_rich, currkg, gmo",3
+multi,multi_061,2,"Which curriculum paths connect learner personas to media resources about cruises, vessels, samples, datasets, people, organizations, places, and time periods represented in oceanographic KGs?","currkg, gmo",2
+multi,multi_062,3,"Which curriculum paths connect learner personas to media resources and scholarly publications about hazard events, including authors, fields of study, places, temporal intervals, impact observations, damage details, and health or demographic attributes?","core_scholar_rich, currkg, kwg",3
+multi,multi_063,4,"Which curriculum resources teach topics connected to enslaved individuals, including their names, relationships, occupations, events, owners, locations, and temporal records?","currkg, enslaved",2
+multi,multi_064,1,"Which curriculum topics are supported by both learning resources and scholarly publications, and how do authors, contributors, departments, and publication dates relate to those topics?","core_scholar_rich, currkg",2
+multi,multi_065,3,"Which departments or universities are linked to people, organizations, or fields of study connected to oceanographic cruises?","core_scholar_rich, gmo",2
+multi,multi_066,4,Which enslaved-person locations have both demographic details and hazard damage details within matching temporal ranges?,"enslaved, kwg",2
+multi,multi_067,4,"Which geographical places associated with enslaved individuals also experienced hazards during overlapping time periods, and what were the hazard types and recorded enslaved populations?","enslaved, kwg",2
+multi,multi_068,1,"Which learning media resources cover topics that also appear as fields of study in scholarly publications, and which authors or contributors are associated with both?","core_scholar_rich, currkg",2
+multi,multi_069,4,Which learning media resources explain topics associated with cruises conducted by specific vessels or sponsored by specific organizations?,"currkg, gmo",2
+multi,multi_070,5,"Which learning media resources reference topics, datasets, cruises, vessels, or samples represented in oceanographic cruise knowledge graphs?","currkg, gmo",2
+multi,multi_071,4,"Which learning modules and publications cover topics linked to cruises that have vessels, organizations, samples, or datasets?","core_scholar_rich, currkg, gmo",3
+multi,multi_072,2,Which learning modules and scholarly publications cover topics linked to enslaved-person records by place or time period?,"core_scholar_rich, currkg, enslaved",3
+multi,multi_073,2,Which learning modules cover topics that also appear in publications submitted by authors from specific departments?,"core_scholar_rich, currkg",2
+multi,multi_074,1,"Which learning modules or media resources cover hazard-related topics, and which hazard events, places, or climate attributes from the KG correspond to those topics?","currkg, kwg",2
+multi,multi_075,5,"Which learning modules reference media resources about topics connected to enslaved-person locations, ages, genders, occupations, relationships, or historical periods?","currkg, enslaved",2
+multi,multi_076,2,"Which learning paths and scholarly publication networks connect learner personas, media authors, publication authors, departments, fields of study, enslaved individuals, owners, relatives, occupations, events, places, and temporal extents?","core_scholar_rich, currkg, enslaved",3
+multi,multi_077,3,"Which learning paths cover historical topics that can be linked to enslaved-person records by place, time period, demographic category, event type, and participant role?","currkg, enslaved",2
+multi,multi_078,5,"Which learning paths include media resources about topics that also appear in publications about enslaved individuals, relationships, occupations, or historical events?","core_scholar_rich, currkg, enslaved",3
+multi,multi_079,2,"Which learning paths include modules about hazards that have temporal, damage, impact, or climate details in the KG?","currkg, kwg",2
+multi,multi_080,3,"Which learning paths include modules about topics represented by cruises, expeditions, datasets, or physical samples?","currkg, gmo",2
+multi,multi_081,4,Which learning paths include modules about topics represented in publications by people or organizations involved in cruises?,"core_scholar_rich, currkg, gmo",3
+multi,multi_082,1,Which learning paths include modules about topics that also appear in publications and hazard-event records?,"core_scholar_rich, currkg, kwg",3
+multi,multi_083,5,Which learning paths include modules whose topics match fields of study with publications from universities in specific cities or states?,"core_scholar_rich, currkg",2
+multi,multi_084,3,"Which learning paths or media resources cover topics related to enslaved individuals, historical events, locations, occupations, or family relationships?","currkg, enslaved",2
+multi,multi_085,3,"Which learning paths recommend media resources authored by people who also submitted scholarly publications in matching fields of study, including department, university, and publication-type details?","core_scholar_rich, currkg",2
+multi,multi_086,2,"Which learning paths teach hazard-related topics in an order that can be linked to real hazard events, affected places, temporal intervals, damage details, health concerns, and demographic attributes?","currkg, kwg",2
+multi,multi_087,2,"Which learning resources and scholarly publications are associated with oceanographic cruises, vessels, organizations, samples, or research topics?","core_scholar_rich, currkg, gmo",3
+multi,multi_088,2,"Which learning resources and scholarly publications cover hazard types that have real event records, affected places, climate observations, damage details, or demographic attributes?","core_scholar_rich, currkg, kwg",3
+multi,multi_089,4,"Which learning resources and scholarly publications cover topics related to enslaved individuals, including locations, time periods, occupations, relationships, or historical events?","core_scholar_rich, currkg, enslaved",3
+multi,multi_090,4,"Which media resources and publications are associated with the same topic, author name, publication type, or field of study?","core_scholar_rich, currkg",2
+multi,multi_091,1,Which media resources cover topics associated with cruises that have spatial and temporal information?,"currkg, gmo",2
+multi,multi_092,4,"Which media resources cover topics that correspond to enslaved-person records by location, time period, occupation, or event type?","currkg, enslaved",2
+multi,multi_093,4,Which modules or media resources cover topics corresponding to hazard events recorded for specific geographical places?,"currkg, kwg",2
+multi,multi_094,3,"Which organizations or people participated in cruises that collected samples in hazard-affected regions, and what hazard details, damage observations, or climate attributes are linked to those regions?","gmo, kwg",2
+multi,multi_095,4,"Which people or organizations involved in cruises also appear as authors, contributors, departments, or universities in scholarly publications?","core_scholar_rich, gmo",2
+multi,multi_096,3,Which personas are associated with learning paths that include media resources about hazard types affecting geographical places?,"currkg, kwg",2
+multi,multi_097,5,"Which personas are associated with learning paths that include modules about enslaved individuals, historical events, or demographic records?","currkg, enslaved",2
+multi,multi_098,4,"Which personas are linked to learning paths that include oceanographic cruise, vessel, sampling, or dataset topics?","currkg, gmo",2
+multi,multi_099,1,"Which personas, learning paths, media resources, topics, publications, authors, departments, enslaved individuals, locations, events, occupations, and relationships are connected?","core_scholar_rich, currkg, enslaved",3
+multi,multi_100,3,"Which personas, learning paths, modules, media resources, topics, authors, publications, departments, hazard events, places, and temporal scopes are connected through hazard-related subject matter?","core_scholar_rich, currkg, kwg",3
+multi,multi_101,1,"Which personas, learning paths, modules, media resources, topics, publications, authors, departments, cruises, vessels, organizations, samples, and datasets are connected?","core_scholar_rich, currkg, gmo",3
+multi,multi_102,5,"Which places and time periods link enslaved individuals, recorded owners or events, hazard types, and hazard impact details?","enslaved, kwg",2
+multi,multi_103,3,Which places associated with enslaved individuals experienced hazards during the same century as the enslaved-person records?,"enslaved, kwg",2
+multi,multi_104,1,"Which publication networks, fields of study, authors, departments, enslaved-person records, owner or relationship records, historical events, hazard types, affected places, temporal extents, and damage or impact details are connected?","core_scholar_rich, enslaved, kwg",3
+multi,multi_105,2,"Which publication networks, institutional affiliations, cruise roles, vessels, funding organizations, datasets, physical samples, hazard geometries, temporal scopes, and damage or climate observations are connected for hazard-affected marine regions?","core_scholar_rich, gmo, kwg",3
+multi,multi_106,5,Which publications are associated with authors or contributors who also participated in cruises or expeditions?,"core_scholar_rich, gmo",2
+multi,multi_107,3,"Which publications are associated with fields of study that match enslaved-person demographic, location, occupation, or event records?","core_scholar_rich, enslaved",2
+multi,multi_108,4,Which publications discuss fields of study related to places or periods where enslaved-person records overlap with hazard events?,"core_scholar_rich, enslaved, kwg",3
+multi,multi_109,5,Which publications involve authors or departments connected to cruises that occurred in places with recorded hazard events?,"core_scholar_rich, gmo, kwg",3
+multi,multi_110,5,"Which publications or fields of study are associated with research about enslaved individuals, their locations, events, or demographic records?","core_scholar_rich, enslaved",2
+multi,multi_111,4,"Which publications, cruises, vessels, organizations, and hazard events share overlapping places, regions, or time periods?","core_scholar_rich, gmo, kwg",3
+multi,multi_112,3,"Which publications, places, time periods, enslaved-person records, and hazard events are connected through shared location or temporal scope?","core_scholar_rich, enslaved, kwg",3
+multi,multi_113,4,Which scholarly fields of study are represented by publications from people who participated in cruises that collected samples or produced datasets?,"core_scholar_rich, gmo",2
+multi,multi_114,1,"Which scholarly publications align with places and periods where enslaved individuals are recorded by demographic category and where hazards include damage, impact, or climate observations?","core_scholar_rich, enslaved, kwg",3
+multi,multi_115,3,"Which scholarly publications and curriculum resources cover historical topics that align with enslaved-person records by demographic category, event type, participant role, place, and period?","core_scholar_rich, currkg, enslaved",3
+multi,multi_116,3,"Which scholarly publications and curriculum resources cover topics associated with cruises conducted by specific vessels, sponsored by specific organizations, or linked to specific datasets and samples?","core_scholar_rich, currkg, gmo",3
+multi,multi_117,3,"Which scholarly publications are associated with people, organizations, or fields of study connected to cruises that occurred in places and time periods affected by hazards?","core_scholar_rich, gmo, kwg",3
+multi,multi_118,2,"Which scholarly publications describe fields of study related to samples or datasets collected by cruises in places with climate, storm, flood, fire, or earthquake records?","core_scholar_rich, gmo, kwg",3
+multi,multi_119,5,Which scholarly publications study places or periods where enslaved individuals are recorded and where hazard events also occurred?,"core_scholar_rich, enslaved, kwg",3
+multi,multi_120,1,"Which scholarly publications, authors, departments, fields of study, and submission or publication dates align with enslaved-person records by location, demographic category, occupation, relationship, and historical period?","core_scholar_rich, enslaved",2
+multi,multi_121,3,"Which universities or departments produce publications about locations where enslaved individuals are recorded, and how do those publications relate to time periods and event types?","core_scholar_rich, enslaved",2
+multi,multi_122,3,Which universities or departments publish work about locations that have both enslaved-population records and hazard details?,"core_scholar_rich, enslaved, kwg",3
+single,single_001,1,Are there Personas that have overlapping Learning Paths?,currkg,complex
+single,single_002,5,How does Robot X handle a sudden change?,no_kg,complex
+single,single_003,4,How does robot X handle individualism in human behaviors?,no_kg,complex
+single,single_004,5,How does the robot reason about the behaviors of its human agent?,no_kg,complex
+single,single_005,5,How many modules belong to each category?,currkg,moderate
+single,single_006,2,"If scenario Y happens, what is robot X’s response?",no_kg,complex
+single,single_007,1,What agents are required to complete task x?,no_kg,moderate
+single,single_008,1,What agents work in or are associated with which departments?,core_scholar_rich,moderate
+single,single_009,4,What archetype does agent A fulfill?,no_kg,simple
+single,single_010,2,What are all available authors?,core_scholar_rich,simple
+single,single_011,1,What are all available cruises or expeditions?,gmo,simple
+single,single_012,3,What are all available departments?,core_scholar_rich,simple
+single,single_013,1,What are all available publications and their DOI values?,core_scholar_rich,simple
+single,single_014,3,What are all available publications and their submission dates?,core_scholar_rich,simple
+single,single_015,3,What are all available universities and their city values?,core_scholar_rich,simple
+single,single_016,4,What are all the available climate-specific attributes related to all geographical places?,kwg,moderate
+single,single_017,1,What are all the available damage details that have been impacted by a hazard?,kwg,complex
+single,single_018,4,"What are all the available demographic attributes like population, household units, etc., associated with all geographical places?",kwg,simple
+single,single_019,1,What are all the available earthquake hazards and how many are there?,kwg,simple
+single,single_020,5,"What are all the available earthquake hazards, their details, and their types?",kwg,moderate
+single,single_021,3,What are all the available flood-specific hazard attributes and their details related to all geographical places?,kwg,moderate
+single,single_022,5,What are all the available geographical places and their names?,kwg,simple
+single,single_023,2,What are all the available health-related concerns or attributes of all geographical places?,kwg,simple
+single,single_024,2,What are all the available impact factor details for all hazard events?,kwg,complex
+single,single_025,2,What are all the available learning media?,currkg,simple
+single,single_026,1,What are all the available population counts of enslaved people by place and year?,enslaved,simple
+single,single_027,3,What are all the available records about individuals identified as enslaved or formerly enslaved according to locations and periods?,enslaved,moderate
+single,single_028,3,What are all the available storm-specific hazard attributes and their details related to all geographical places?,kwg,moderate
+single,single_029,2,What are all the available tornado-specific hazard attributes related to all geographical places and how many are there?,kwg,moderate
+single,single_030,1,What are all the common names of enslaved children during the Revolutionary War era?,enslaved,simple
+single,single_031,3,What are all the covered topics?,currkg,simple
+single,single_032,1,What are all the damage details available done by storm-specific hazards that are related to a geographical place within a certain temporal extent?,kwg,complex
+single,single_033,5,What are all the damage details available done by tornado-specific hazards that are related to a geographical place within a certain temporal extent?,kwg,complex
+single,single_034,5,"What are all the documented skill categories associated with enslaved individuals, broken down by ethnic group, and their percentages?",enslaved,complex
+single,single_035,2,What are all the enslaved children recorded according to locations and time periods?,enslaved,moderate
+single,single_036,4,"What are all the enslaved individuals and who enslaved them, including locations?",enslaved,moderate
+single,single_037,3,"What are all the enslaved individuals categorized by gender, ethnicity, and location (e.g., on plantation X or of XXXX ethnicity)?",enslaved,simple
+single,single_038,4,"What are all the enslaved individuals who contributed labor to construction projects, such as the state capitol, and what were their roles?",enslaved,moderate
+single,single_039,2,What are all the enslaved individuals who lived in each location in each time period?,enslaved,complex
+single,single_040,5,"What are all the enslaved people associated with each owner in each place and time, and how many were there?",enslaved,moderate
+single,single_041,4,What are all the enslaved people by county and by century?,enslaved,simple
+single,single_042,5,What are all the geographical places associated with enslaved people and their relationships to those places?,enslaved,simple
+single,single_043,3,"What are all the hurricane-specific hazard attributes available that are related to a geographical place, and all the damage impact details available and their temporal data if available?",kwg,complex
+single,single_044,1,"What are all the known relatives of enslaved individuals, including their relationships and locations?",enslaved,complex
+single,single_045,3,What are all the median ages of enslaved individuals who escaped by location and time periods?,enslaved,complex
+single,single_046,2,"What are all the recorded marriage events between enslaved individuals, categorized by same or different ethnic groupings, and their percentages?",enslaved,complex
+single,single_047,4,"What are any and all available hazards, their details, and when did they happen?",kwg,simple
+single,single_048,2,"What are the ""prerequisite chains"" in learning paths?",currkg,complex
+single,single_049,5,What are the classifications/categories of a set of objects?,no_kg,simple
+single,single_050,1,What are the dependent tasks for task z?,no_kg,simple
+single,single_051,3,What are the different types of media resources?,currkg,simple
+single,single_052,4,What are the different workplace behaviors?,no_kg,simple
+single,single_053,2,What are the media resources linked to multiple topics?,currkg,complex
+single,single_054,4,What are the most common relationships?,currkg,moderate
+single,single_055,3,What are the task(s) that can be achieved by the presence of object o?,no_kg,moderate
+single,single_056,5,What are the top 10 most referenced media resources?,currkg,moderate
+single,single_057,5,What authors are advised by which advisors?,core_scholar_rich,moderate
+single,single_058,1,What capabilities are missing to achieve goal g?,no_kg,complex
+single,single_059,5,What colleges are associated with universities in each city?,core_scholar_rich,moderate
+single,single_060,4,What formats are available for digital objects?,gmo,simple
+single,single_061,4,What goals can be achieved from task X?,no_kg,moderate
+single,single_062,1,"What identifiers are assigned to each vessel, platform, or cruise?",gmo,simple
+single,single_063,5,What is an alternative path from task x to task y?,no_kg,complex
+single,single_064,4,What is the sequence/task list of tasks required to complete primary goal g?,no_kg,moderate
+single,single_065,3,What knowledge is in the database about X behavior?,no_kg,moderate
+single,single_066,3,What knowledge is in the database about behavior?,no_kg,simple
+single,single_067,4,What levels are assigned to each module?,currkg,simple
+single,single_068,2,What names or titles are associated with each cruise?,gmo,simple
+single,single_069,2,What objects are required for goal g?,no_kg,complex
+single,single_070,2,What objects are required to complete task x?,no_kg,simple
+single,single_071,3,"What people participated in each cruise, and what roles did they have?",gmo,moderate
+single,single_072,4,What publication types have the longest average time between submission and publication?,core_scholar_rich,complex
+single,single_073,4,What publications are associated with each field of study?,core_scholar_rich,moderate
+single,single_074,5,What publications belong to which publication type?,core_scholar_rich,moderate
+single,single_075,2,What publications involve people from more than one department?,core_scholar_rich,complex
+single,single_076,3,What set of agents are required to complete primary goal y?,no_kg,simple
+single,single_077,1,What tasks are decomposable?,no_kg,simple
+single,single_078,4,What tasks are the atomic level tasks?,no_kg,moderate
+single,single_079,2,What tasks consist of at least X tasks?,no_kg,moderate
+single,single_080,1,What tasks require a given capability c?,no_kg,moderate
+single,single_081,5,What type or category is assigned to each cruise?,gmo,simple
+single,single_082,5,What were the states of the agent following a failed task?,no_kg,complex
+single,single_083,1,Which agent can perform task z?,no_kg,moderate
+single,single_084,2,Which archetypes are required across all tasks in goal g?,no_kg,complex
+single,single_085,1,Which authors have advisors and also submitted publications by each field?,core_scholar_rich,complex
+single,single_086,3,Which authors have co-authored the most media resources?,currkg,complex
+single,single_087,1,Which authors have contributed to multiple media resources?,currkg,moderate
+single,single_088,3,"Which cruises are missing vessel, date, place, or identifier information?",gmo,complex
+single,single_089,2,Which cruises have both temporal and spatial information?,gmo,moderate
+single,single_090,4,"Which cruises involved the same PI, vessel, and sponsoring organization?",gmo,complex
+single,single_091,2,Which departments have the highest number of agents missing family name information?,core_scholar_rich,complex
+single,single_092,2,Which objects satisfy the requirements of task x?,no_kg,moderate
+single,single_093,3,Which organizations sponsored or funded each cruise?,gmo,moderate
+single,single_094,5,Which organizations sponsored the most cruises?,gmo,complex
+single,single_095,4,"Which people participated in multiple cruises, and did their roles change across cruises?",gmo,complex
+single,single_096,5,"Which persona is associated with which learning path, and what are the learning steps within that path?",currkg,moderate
+single,single_097,2,Which samples are associated with a given place or feature?,gmo,moderate
+single,single_098,3,Which tasks directly follow task x?,no_kg,simple
+single,single_099,5,Which tasks directly precede task x?,no_kg,simple
+single,single_100,3,Which tasks share common dependent tasks across different goals?,no_kg,complex
+single,single_101,1,Which topics have the most cross-references?,currkg,complex
+single,single_102,4,Which universities in each state are associated with the most publications?,core_scholar_rich,complex
+single,single_103,5,Which vessel or platform was used for each cruise?,gmo,moderate
+single,single_104,1,Which vessels conducted the most cruises?,gmo,complex
+single,single_105,4,Who are all the available authors?,currkg,simple
