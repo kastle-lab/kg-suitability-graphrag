@@ -67,6 +67,30 @@ Output: one held-out predicted KG set P(r) for every r in R
 
 ## Final baseline results
 
+### Table. Independent baselines and NEN zero-shot LLM selection (%)
+
+| Method | Single accuracy | Single macro F1 | Answerable accuracy | No-match recall | Multi exact match | Multi set F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| TF-IDF cosine | 71.43 | 73.17 | 76.00 | 60.00 | 29.51 | 77.22 |
+| OWL2Vec* cosine | 38.10 | 43.89 | 48.00 | 13.33 | 1.64 | 50.58 |
+| Gemini | 71.43 | 72.64 | 96.00 | 10.00 | 64.34 | 88.89 |
+| GPT-6 Luna | 84.76 | 86.60 | 90.00 | 71.67 | 57.79 | 75.52 |
+| GPT-6 Sol | 88.57 | 89.60 | 92.00 | 80.00 | 64.34 | 75.27 |
+| GPT-OSS | 85.71 | 87.25 | 94.00 | 65.00 | 35.66 | 46.49 |
+| Mistral | 58.57 | 64.60 | 72.00 | 25.00 | 23.77 | 44.17 |
+| Qwen | 85.71 | 87.37 | 96.00 | 60.00 | 79.51 | 92.42 |
+
+### Best interaction by task versus independent baselines (%)
+
+| Method / setting | Single accuracy | Single macro F1 | Answerable accuracy | No-match recall | Multi exact match | Multi set F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| TF-IDF cosine | 71.43 | 73.17 | 76.00 | 60.00 | 29.51 | 77.22 |
+| OWL2Vec* cosine | 38.10 | 43.89 | 48.00 | 13.33 | 1.64 | 50.58 |
+| Best single-KG: NEN, zero-shot, T=0 | 80.00 | 82.98 | 89.78 | 55.56 | — | — |
+| Best multi-KG: NEN, ROP, T=1 | — | — | — | — | 87.30 | 91.69 |
+
+### Independent baseline details
+
 | Method | Single exact | Answerable accuracy | No-match recall | No-match F1 | Macro F1 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | TF-IDF cosine | 71.43% | 76.00% | 60.00% | 60.00% | 73.17% |
